@@ -1,6 +1,6 @@
 {
   "game": "deadlock",
-  "updated": "2026-11-29T07:47:05Z",
+  "updated": "2026-11-30T08:13:08Z",
   "latest": {
     "version": "11-04-2026",
     "date": "2026-11-04",
@@ -101,10 +101,19 @@
   },
   "markers": [
     {
-      "date": "2026-11-28",
+      "date": "2026-11-30",
       "version": null,
-      "title": "Minor Update - 11-27-2026",
-      "url": "https://store.steampowered.com/news/app/1422450/view/680768104678033231",
+      "title": "Minor Update - 11-29-2026",
+      "url": "https://store.steampowered.com/news/app/1422450/view/680768104678033485",
+      "changes": {},
+      "curated": false,
+      "big": false
+    },
+    {
+      "date": "2026-11-26",
+      "version": null,
+      "title": "Minor Update - 11-26-2026",
+      "url": "https://store.steampowered.com/news/app/1422450/view/680768104678032838",
       "changes": {},
       "curated": false,
       "big": false
