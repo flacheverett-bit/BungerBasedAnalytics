@@ -1,320 +1,320 @@
 game,patch_date,hero,change_type,did_wr,did_pr,noise_sd_wr,q_wr,significant
-deadlock,2026-10-30,Abrams,buff,0.327,4.163,0.515,0.577,false
-deadlock,2026-10-30,Billy,buff,0.501,3.204,0.701,0.441,false
-deadlock,2026-10-30,Calico,buff,0.555,0.828,0.788,0.417,false
-deadlock,2026-10-30,Drifter,buff,0.376,6.187,0.524,0.511,false
-deadlock,2026-10-30,Graves,nerf,-0.774,-3.847,0.45,0.288,false
-deadlock,2026-10-30,Grey Talon,buff,0.814,2.561,0.478,0.249,false
-deadlock,2026-10-30,Infernus,buff,-0.223,1.09,0.504,0.783,false
-deadlock,2026-10-30,Kelvin,buff,1.324,0.738,0.7,0.117,false
-deadlock,2026-10-30,Lady Geist,buff,1.263,1.354,0.951,0.248,false
-deadlock,2026-10-30,Lash,buff,0.543,-0.271,0.476,0.314,false
-deadlock,2026-10-30,McGinnis,buff,2.223,1.397,0.715,0.054,true
-deadlock,2026-10-30,Mirage,rework,-1.26,2.014,0.592,0.166,false
-deadlock,2026-10-30,Paige,adjustment,1.039,0.248,1.005,0.314,false
-deadlock,2026-10-30,Paradox,buff,0.83,1.946,0.612,0.259,false
-deadlock,2026-10-30,Seven,buff,0.773,-1.356,0.598,0.297,false
-deadlock,2026-10-30,Shiv,adjustment,-0.72,0.63,0.688,0.351,false
-deadlock,2026-10-30,Silver,buff,0.096,1.343,0.552,0.812,false
-deadlock,2026-10-30,Solomon,adjustment,1.265,-3.31,,,false
-deadlock,2026-10-30,The Doorman,buff,0.146,0.68,0.712,0.825,false
-deadlock,2026-10-30,Venator,adjustment,-1.074,1.169,0.409,0.117,false
-deadlock,2026-10-30,Victor,buff,-0.72,-1.301,0.852,0.326,false
-deadlock,2026-10-30,Violet,nerf,-5.905,-18.044,,,false
-deadlock,2026-10-30,Viscous,buff,0.892,0.857,0.805,0.351,false
-deadlock,2026-10-30,Warden,buff,2.818,4.529,0.752,0.06,true
-deadlock,2026-10-30,Wraith,nerf,-1.256,-2.483,1.039,0.301,false
-deadlock,2026-10-30,Yamato,nerf,-0.336,-1.309,0.623,0.67,false
-deadlock,2026-10-14,Baba,nerf,0.105,-39.123,,,false
-deadlock,2026-10-05,Sinclair,nerf,-2.563,-2.688,0.577,0.054,true
-deadlock,2026-09-16,Abrams,adjustment,1.38,1.547,0.515,0.112,false
-deadlock,2026-09-16,Celeste,nerf,-2.242,-7.767,0.561,0.105,false
-deadlock,2026-09-16,Graves,buff,0.249,2.02,0.45,0.647,false
-deadlock,2026-09-16,Haze,buff,1.54,10.698,0.874,0.259,false
-deadlock,2026-09-16,Holliday,buff,0.012,4.439,0.856,1.0,false
-deadlock,2026-09-16,Ivy,nerf,-1.052,-0.47,0.432,0.115,false
-deadlock,2026-09-16,Kelvin,buff,0.557,1.363,0.7,0.322,false
-deadlock,2026-09-16,Lady Geist,buff,2.285,9.045,0.951,0.14,false
-deadlock,2026-09-16,Lash,adjustment,-0.675,5.222,0.476,0.268,false
-deadlock,2026-09-16,Paige,buff,1.244,5.173,1.005,0.273,false
-deadlock,2026-09-16,Paradox,nerf,-0.873,-4.042,0.612,0.239,false
-deadlock,2026-09-16,Shiv,buff,-1.172,9.742,0.688,0.263,false
-deadlock,2026-09-16,Silver,buff,2.361,13.178,0.552,0.074,true
-deadlock,2026-09-16,Venator,buff,0.863,11.105,0.409,0.117,false
-deadlock,2026-09-16,Viscous,nerf,-2.828,-3.272,0.805,0.054,true
-deadlock,2026-09-16,Vyper,nerf,-1.816,-1.518,0.674,0.112,false
-deadlock,2026-09-16,Warden,nerf,-5.573,-20.239,0.752,0.054,true
-deadlock,2026-09-16,Wraith,nerf,-1.652,-4.392,1.039,0.219,false
-deadlock,2026-09-16,Yamato,buff,1.643,5.421,0.623,0.098,true
-deadlock,2026-08-22,Celeste,nerf,-0.539,-5.805,0.561,0.441,false
-deadlock,2026-08-12,Apollo,buff,0.134,5.975,0.501,0.879,false
-deadlock,2026-08-12,Billy,nerf,-1.63,-4.42,0.701,0.15,false
-deadlock,2026-08-12,Drifter,nerf,-1.471,-4.397,0.524,0.089,true
-deadlock,2026-08-12,Holliday,adjustment,-2.017,-0.671,0.856,0.115,false
-deadlock,2026-08-12,Ivy,nerf,-0.675,-0.964,0.432,0.273,false
-deadlock,2026-08-12,Lash,nerf,-0.381,-0.475,0.476,0.423,false
-deadlock,2026-08-12,McGinnis,nerf,-4.71,-6.645,0.715,0.054,true
-deadlock,2026-08-12,Paige,buff,-0.122,1.16,1.005,0.979,false
-deadlock,2026-08-12,Seven,buff,-0.222,1.09,0.598,0.753,false
-deadlock,2026-08-12,The Doorman,nerf,-0.204,-1.202,0.712,0.792,false
-deadlock,2026-08-12,Vindicta,nerf,-0.651,1.428,0.53,0.329,false
-deadlock,2026-08-12,Vyper,buff,0.958,4.415,0.674,0.262,false
-deadlock,2026-08-12,Wraith,nerf,-0.006,-0.177,1.039,1.0,false
-deadlock,2026-07-28,Apollo,buff,0.489,1.596,0.501,0.393,false
-deadlock,2026-07-28,Billy,nerf,-1.649,-0.793,0.701,0.13,false
-deadlock,2026-07-28,Calico,nerf,0.076,-0.571,0.788,0.956,false
-deadlock,2026-07-28,Celeste,buff,1.292,4.021,0.561,0.199,false
-deadlock,2026-07-28,Drifter,nerf,0.154,-1.76,0.524,0.8,false
-deadlock,2026-07-28,Dynamo,buff,-1.271,-2.042,0.613,0.166,false
-deadlock,2026-07-28,Haze,nerf,-4.029,-15.019,0.874,0.054,true
-deadlock,2026-07-28,Ivy,nerf,-0.926,-2.994,0.432,0.16,false
-deadlock,2026-07-28,Kelvin,buff,-0.463,0.185,0.7,0.435,false
-deadlock,2026-07-28,Lady Geist,adjustment,-2.369,-2.203,0.951,0.14,false
-deadlock,2026-07-28,Mina,buff,0.014,2.333,0.672,0.991,false
-deadlock,2026-07-28,Mirage,nerf,-4.395,-7.603,0.592,0.054,true
-deadlock,2026-07-28,Mo & Krill,buff,-0.117,7.382,1.123,0.879,false
-deadlock,2026-07-28,Paige,buff,0.137,-0.231,1.005,0.963,false
-deadlock,2026-07-28,Pocket,nerf,-1.199,1.212,0.494,0.105,false
-deadlock,2026-07-28,Shiv,nerf,0.004,-3.937,0.688,1.0,false
-deadlock,2026-07-28,Silver,nerf,-1.917,-2.116,0.552,0.074,true
-deadlock,2026-07-28,The Doorman,nerf,-4.058,-5.269,0.712,0.054,true
-deadlock,2026-07-28,Venator,adjustment,-0.877,-2.521,0.409,0.117,false
-deadlock,2026-07-28,Viscous,adjustment,0.17,-3.205,0.805,0.869,false
-deadlock,2026-07-28,Yamato,nerf,-2.188,-3.179,0.623,0.098,true
-deadlock,2026-07-09,Billy,nerf,0.068,0.393,0.701,0.979,false
-deadlock,2026-07-09,Drifter,nerf,-3.365,-8.226,0.524,0.054,true
-deadlock,2026-07-09,Graves,buff,2.33,6.899,0.45,0.057,true
-deadlock,2026-07-09,Haze,adjustment,1.861,13.745,0.874,0.157,false
-deadlock,2026-07-09,Holliday,nerf,-0.875,-3.803,0.856,0.355,false
-deadlock,2026-07-09,Mirage,adjustment,-0.318,-0.102,0.592,0.645,false
-deadlock,2026-07-09,Pocket,nerf,-0.671,1.175,0.494,0.304,false
-deadlock,2026-07-09,Shiv,nerf,-2.156,-13.436,0.688,0.061,true
-deadlock,2026-07-09,Silver,buff,1.481,4.644,0.552,0.166,false
-deadlock,2026-07-09,The Doorman,nerf,-1.391,-0.303,0.712,0.231,false
-deadlock,2026-07-09,Victor,buff,3.273,2.764,0.852,0.074,true
-deadlock,2026-07-09,Viscous,nerf,-0.6,0.627,0.805,0.507,false
-deadlock,2026-07-09,Yamato,nerf,-0.048,1.147,0.623,0.963,false
-deadlock,2026-06-30,Abrams,nerf,-0.5,-3.369,0.515,0.351,false
-deadlock,2026-06-30,Apollo,buff,0.402,4.206,0.501,0.555,false
-deadlock,2026-06-30,Billy,nerf,-0.58,-9.073,0.701,0.423,false
-deadlock,2026-06-30,Celeste,buff,2.213,8.13,0.561,0.105,false
-deadlock,2026-06-30,Drifter,buff,5.082,17.204,0.524,0.054,true
-deadlock,2026-06-30,Dynamo,buff,-0.114,0.71,0.613,0.841,false
-deadlock,2026-06-30,Grey Talon,nerf,-1.987,-5.022,0.478,0.054,true
-deadlock,2026-06-30,Haze,buff,-0.608,-2.366,0.874,0.448,false
-deadlock,2026-06-30,Holliday,nerf,-2.615,-6.127,0.856,0.056,true
-deadlock,2026-06-30,Ivy,buff,1.765,6.928,0.432,0.054,true
-deadlock,2026-06-30,Lash,buff,2.461,5.868,0.476,0.054,true
-deadlock,2026-06-30,Mina,buff,-0.392,7.36,0.672,0.505,false
-deadlock,2026-06-30,Mo & Krill,buff,1.775,3.8,1.123,0.261,false
-deadlock,2026-06-30,Paige,buff,1.182,5.36,1.005,0.31,false
-deadlock,2026-06-30,Paradox,buff,0.699,2.382,0.612,0.322,false
-deadlock,2026-06-30,Pocket,nerf,-0.048,-0.741,0.494,0.944,false
-deadlock,2026-06-30,Rem,nerf,-1.928,-1.529,0.57,0.065,true
-deadlock,2026-06-30,Seven,buff,-0.916,-2.177,0.598,0.257,false
-deadlock,2026-06-30,The Doorman,nerf,0.712,1.083,0.712,0.344,false
-deadlock,2026-06-30,Vindicta,buff,0.912,4.882,0.53,0.199,false
-deadlock,2026-06-30,Viscous,buff,-0.039,1.593,0.805,0.984,false
-deadlock,2026-06-30,Vyper,buff,0.545,1.323,0.674,0.421,false
-deadlock,2026-06-30,Warden,buff,0.363,-1.793,0.752,0.709,false
-deadlock,2026-06-11,Apollo,buff,-0.693,10.73,0.501,0.311,false
-deadlock,2026-06-11,Bebop,buff,0.589,3.777,0.553,0.322,false
-deadlock,2026-06-11,Calico,buff,-0.294,13.36,0.788,0.701,false
-deadlock,2026-06-11,Graves,nerf,-3.01,-7.103,0.45,0.057,true
-deadlock,2026-06-11,Grey Talon,nerf,-2.319,-5.517,0.478,0.054,true
-deadlock,2026-06-11,Holliday,adjustment,3.644,23.249,0.856,0.056,true
-deadlock,2026-06-11,Infernus,buff,0.216,2.428,0.504,0.786,false
-deadlock,2026-06-11,Ivy,nerf,-0.29,0.287,0.432,0.625,false
-deadlock,2026-06-11,McGinnis,nerf,-0.801,-3.116,0.715,0.417,false
-deadlock,2026-06-11,Paige,buff,0.328,2.405,1.005,0.833,false
-deadlock,2026-06-11,Pocket,nerf,-1.032,-2.447,0.494,0.117,false
-deadlock,2026-06-11,Seven,nerf,-1.843,-6.309,0.598,0.087,true
-deadlock,2026-06-11,Silver,nerf,-3.479,-13.823,0.552,0.074,true
-deadlock,2026-06-11,The Doorman,nerf,-1.465,-1.464,0.712,0.196,false
-deadlock,2026-06-11,Victor,adjustment,-1.901,-4.271,0.852,0.144,false
-deadlock,2026-06-11,Vindicta,buff,0.537,3.044,0.53,0.423,false
-deadlock,2026-06-11,Viscous,buff,-0.087,2.728,0.805,0.956,false
-deadlock,2026-06-11,Warden,adjustment,0.524,1.333,0.752,0.533,false
-deadlock,2026-05-31,Apollo,buff,2.112,5.958,0.501,0.065,true
-deadlock,2026-05-31,Graves,nerf,-4.017,-13.482,0.45,0.057,true
-deadlock,2026-05-31,McGinnis,nerf,-2.477,-4.75,0.715,0.054,true
-deadlock,2026-05-31,Pocket,nerf,-0.148,-0.068,0.494,0.812,false
-deadlock,2026-05-31,Silver,nerf,-0.414,2.199,0.552,0.51,false
-deadlock,2026-05-31,Victor,nerf,-0.708,2.886,0.852,0.351,false
-deadlock,2026-05-31,Yamato,nerf,-1.012,-13.159,0.623,0.157,false
-deadlock,2026-05-22,Abrams,buff,1.498,9.895,0.515,0.112,false
-deadlock,2026-05-22,Apollo,nerf,-4.033,-15.586,0.501,0.065,true
-deadlock,2026-05-22,Bebop,nerf,0.189,-3.473,0.553,0.737,false
-deadlock,2026-05-22,Billy,adjustment,2.95,11.965,0.701,0.06,true
-deadlock,2026-05-22,Calico,adjustment,-0.212,1.623,0.788,0.8,false
-deadlock,2026-05-22,Celeste,buff,-0.677,0.4,0.561,0.273,false
-deadlock,2026-05-22,Drifter,buff,-0.635,-1.463,0.524,0.351,false
-deadlock,2026-05-22,Dynamo,nerf,-2.761,-3.664,0.613,0.054,true
-deadlock,2026-05-22,Graves,buff,7.523,21.807,0.45,0.057,true
-deadlock,2026-05-22,Grey Talon,buff,1.209,4.301,0.478,0.105,false
-deadlock,2026-05-22,Haze,buff,-0.643,0.919,0.874,0.433,false
-deadlock,2026-05-22,Holliday,buff,-2.15,1.15,0.856,0.115,false
-deadlock,2026-05-22,Infernus,buff,2.247,4.565,0.504,0.054,true
-deadlock,2026-05-22,Kelvin,nerf,-1.772,-2.746,0.7,0.112,false
-deadlock,2026-05-22,Lash,buff,-0.553,-1.365,0.476,0.311,false
-deadlock,2026-05-22,McGinnis,buff,1.657,4.561,0.715,0.098,true
-deadlock,2026-05-22,Mina,adjustment,-4.463,-11.464,0.672,0.054,true
-deadlock,2026-05-22,Mo & Krill,buff,-1.295,-0.629,1.123,0.325,false
-deadlock,2026-05-22,Paige,buff,0.932,1.348,1.005,0.335,false
-deadlock,2026-05-22,Paradox,buff,-0.263,5.36,0.612,0.705,false
-deadlock,2026-05-22,Pocket,nerf,-0.691,-0.73,0.494,0.297,false
-deadlock,2026-05-22,Rem,buff,2.417,12.119,0.57,0.054,true
-deadlock,2026-05-22,Seven,adjustment,1.009,4.438,0.598,0.215,false
-deadlock,2026-05-22,Shiv,adjustment,0.205,-4.298,0.688,0.879,false
-deadlock,2026-05-22,Silver,adjustment,0.044,-0.963,0.552,0.956,false
-deadlock,2026-05-22,The Doorman,nerf,-2.85,-6.919,0.712,0.054,true
-deadlock,2026-05-22,Venator,buff,3.33,5.807,0.409,0.056,true
-deadlock,2026-05-22,Victor,nerf,1.021,-8.8,0.852,0.294,false
-deadlock,2026-05-22,Viscous,buff,0.235,1.331,0.805,0.801,false
-deadlock,2026-05-22,Vyper,buff,-2.016,0.243,0.674,0.092,true
-deadlock,2026-05-22,Warden,nerf,-1.819,-9.388,0.752,0.13,false
-deadlock,2026-05-22,Yamato,buff,0.169,17.594,0.623,0.804,false
-deadlock,2026-04-30,Abrams,nerf,-1.12,-2.473,0.515,0.13,false
-deadlock,2026-04-30,Apollo,nerf,-1.027,-2.152,0.501,0.196,false
-deadlock,2026-04-30,Billy,buff,0.15,0.41,0.701,0.891,false
-deadlock,2026-04-30,Celeste,buff,1.724,5.786,0.561,0.105,false
-deadlock,2026-04-30,Drifter,buff,-0.738,3.847,0.524,0.322,false
-deadlock,2026-04-30,Dynamo,nerf,-0.711,-6.003,0.613,0.273,false
-deadlock,2026-04-30,Haze,buff,0.656,3.638,0.874,0.423,false
-deadlock,2026-04-30,Holliday,buff,-0.983,1.005,0.856,0.322,false
-deadlock,2026-04-30,Infernus,nerf,-6.375,-12.008,0.504,0.054,true
-deadlock,2026-04-30,Lady Geist,nerf,0.839,-1.894,0.951,0.322,false
-deadlock,2026-04-30,McGinnis,buff,2.691,1.453,0.715,0.054,true
-deadlock,2026-04-30,Mina,nerf,-0.691,2.598,0.672,0.322,false
-deadlock,2026-04-30,Mirage,nerf,-1.744,-2.496,0.592,0.105,false
-deadlock,2026-04-30,Mo & Krill,buff,0.323,0.862,1.123,0.745,false
-deadlock,2026-04-30,Paige,buff,0.027,0.342,1.005,1.0,false
-deadlock,2026-04-30,Paradox,buff,0.163,3.746,0.612,0.833,false
-deadlock,2026-04-30,Pocket,buff,0.179,2.196,0.494,0.792,false
-deadlock,2026-04-30,Rem,buff,-1.482,-6.189,0.57,0.112,false
-deadlock,2026-04-30,Shiv,nerf,-1.649,-2.648,0.688,0.132,false
-deadlock,2026-04-30,Silver,nerf,-0.351,1.118,0.552,0.548,false
-deadlock,2026-04-30,Venator,nerf,-1.963,-2.582,0.409,0.056,true
-deadlock,2026-04-30,Victor,buff,2.908,5.723,0.852,0.074,true
-deadlock,2026-04-30,Vyper,nerf,-2.399,-5.881,0.674,0.054,true
-deadlock,2026-04-10,Bebop,nerf,0.218,5.57,0.553,0.682,false
-deadlock,2026-04-10,Billy,adjustment,-0.924,-0.319,0.701,0.314,false
-deadlock,2026-04-10,Celeste,nerf,-0.084,-4.598,0.561,0.956,false
-deadlock,2026-04-10,Dynamo,nerf,-1.519,0.596,0.613,0.144,false
-deadlock,2026-04-10,Grey Talon,buff,0.761,4.722,0.478,0.273,false
-deadlock,2026-04-10,Haze,buff,-5.685,-8.811,0.874,0.054,true
-deadlock,2026-04-10,Holliday,buff,1.339,6.75,0.856,0.273,false
-deadlock,2026-04-10,Kelvin,nerf,-1.336,-0.612,0.7,0.117,false
-deadlock,2026-04-10,Lady Geist,nerf,0.032,0.278,0.951,0.963,false
-deadlock,2026-04-10,McGinnis,buff,0.003,1.251,0.715,1.0,false
-deadlock,2026-04-10,Mirage,nerf,-1.964,-3.713,0.592,0.087,true
-deadlock,2026-04-10,Paradox,buff,0.639,1.689,0.612,0.351,false
-deadlock,2026-04-10,Rem,buff,0.672,-1.442,0.57,0.322,false
-deadlock,2026-04-10,The Doorman,nerf,0.396,-3.076,0.712,0.587,false
-deadlock,2026-04-10,Venator,adjustment,-0.062,-0.362,0.409,0.963,false
-deadlock,2026-04-10,Victor,buff,4.073,10.324,0.852,0.054,true
-deadlock,2026-04-10,Vyper,buff,2.321,5.183,0.674,0.054,true
-deadlock,2026-03-25,Bebop,buff,0.109,2.114,0.553,0.836,false
-deadlock,2026-03-25,Holliday,buff,0.197,1.874,0.856,0.879,false
-deadlock,2026-03-25,Lady Geist,nerf,-0.92,0.222,0.951,0.302,false
-deadlock,2026-03-25,Rem,buff,-0.417,-1.671,0.57,0.444,false
-deadlock,2026-03-25,Venator,nerf,-0.658,-1.817,0.409,0.199,false
-deadlock,2026-03-21,Abrams,buff,2.277,5.497,0.515,0.065,true
-deadlock,2026-03-21,Apollo,buff,-0.134,1.771,0.501,0.879,false
-deadlock,2026-03-21,Billy,adjustment,1.141,1.146,0.701,0.283,false
-deadlock,2026-03-21,Dynamo,buff,2.99,7.484,0.613,0.054,true
-deadlock,2026-03-21,Ivy,nerf,-1.787,-5.24,0.432,0.054,true
-deadlock,2026-03-21,Mina,buff,1.931,4.523,0.672,0.117,false
-deadlock,2026-03-21,Mo & Krill,nerf,-0.006,-5.919,1.123,0.995,false
-deadlock,2026-03-21,Shiv,nerf,1.151,5.678,0.688,0.273,false
-deadlock,2026-03-21,Viscous,nerf,-2.86,-7.052,0.805,0.054,true
-deadlock,2026-03-21,Wraith,nerf,-1.821,-7.443,1.039,0.206,false
-deadlock,2026-03-06,Abrams,adjustment,-3.503,-6.867,0.515,0.054,true
-deadlock,2026-03-06,Bebop,buff,-2.313,-2.316,0.553,0.054,true
-deadlock,2026-03-06,Billy,nerf,-0.32,1.531,0.701,0.662,false
-deadlock,2026-03-06,Drifter,nerf,-2.394,2.874,0.524,0.054,true
-deadlock,2026-03-06,Dynamo,adjustment,2.838,4.908,0.613,0.054,true
-deadlock,2026-03-06,Graves,adjustment,-1.485,-8.576,0.45,0.112,false
-deadlock,2026-03-06,Haze,adjustment,1.964,-0.095,0.874,0.124,false
-deadlock,2026-03-06,Infernus,adjustment,3.664,12.589,0.504,0.054,true
-deadlock,2026-03-06,Kelvin,adjustment,6.027,12.844,0.7,0.054,true
-deadlock,2026-03-06,Lady Geist,buff,5.486,7.218,0.951,0.054,true
-deadlock,2026-03-06,Mina,nerf,0.287,0.313,0.672,0.647,false
-deadlock,2026-03-06,Paige,adjustment,2.178,0.296,1.005,0.157,false
-deadlock,2026-03-06,Rem,adjustment,-2.939,-7.282,0.57,0.054,true
-deadlock,2026-03-06,Vindicta,adjustment,3.405,13.372,0.53,0.054,true
-deadlock,2026-03-06,Yamato,adjustment,1.4,7.328,0.623,0.112,false
-deadlock,2026-02-12,Graves,adjustment,0.379,-17.052,0.45,0.51,false
-deadlock,2026-02-12,Rem,buff,1.463,-0.841,0.57,0.112,false
-deadlock,2026-02-12,Silver,buff,3.964,-21.252,0.552,0.074,true
-deadlock,2026-01-30,Abrams,buff,-0.086,0.042,0.515,0.869,false
-deadlock,2026-01-30,Billy,adjustment,0.167,2.931,0.701,0.881,false
-deadlock,2026-01-30,Calico,buff,-0.735,-5.361,0.788,0.314,false
-deadlock,2026-01-30,Drifter,adjustment,0.517,4.75,0.524,0.417,false
-deadlock,2026-01-30,Dynamo,nerf,1.134,0.779,0.613,0.196,false
-deadlock,2026-01-30,Grey Talon,buff,0.743,5.935,0.478,0.273,false
-deadlock,2026-01-30,Holliday,buff,-1.466,2.132,0.856,0.233,false
-deadlock,2026-01-30,Ivy,nerf,-0.773,0.137,0.432,0.218,false
-deadlock,2026-01-30,Kelvin,buff,1.291,4.758,0.7,0.117,false
-deadlock,2026-01-30,Lash,nerf,-0.301,-6.343,0.476,0.555,false
-deadlock,2026-01-30,McGinnis,nerf,0.33,-1.809,0.715,0.801,false
-deadlock,2026-01-30,Mina,nerf,-2.283,-12.916,0.672,0.09,true
-deadlock,2026-01-30,Mirage,buff,0.607,3.075,0.592,0.302,false
-deadlock,2026-01-30,Paige,nerf,-0.369,-4.85,1.005,0.812,false
-deadlock,2026-01-30,Seven,nerf,0.776,-0.76,0.598,0.297,false
-deadlock,2026-01-30,Victor,nerf,-1.686,-3.339,0.852,0.212,false
-deadlock,2026-01-30,Vindicta,adjustment,1.233,2.328,0.53,0.113,false
-deadlock,2026-01-30,Viscous,nerf,-3.548,-4.523,0.805,0.054,true
-deadlock,2026-01-30,Vyper,adjustment,-1.685,0.761,0.674,0.117,false
-deadlock,2026-01-30,Warden,nerf,0.355,1.162,0.752,0.714,false
-deadlock,2025-12-30,Billy,nerf,-0.969,-2.952,0.701,0.314,false
-deadlock,2025-12-30,Lady Geist,nerf,-0.248,-2.852,0.951,0.687,false
-deadlock,2025-12-30,McGinnis,adjustment,-4.777,-2.503,0.715,0.054,true
-deadlock,2025-12-29,Grey Talon,buff,2.233,1.531,0.478,0.054,true
-deadlock,2025-12-29,Holliday,buff,1.186,-0.359,0.856,0.285,false
-deadlock,2025-12-29,Ivy,buff,0.938,2.09,0.432,0.148,false
-deadlock,2025-12-29,Kelvin,buff,-0.451,-2.182,0.7,0.441,false
-deadlock,2025-12-29,Mo & Krill,buff,1.276,1.165,1.123,0.325,false
-deadlock,2025-12-29,Paradox,buff,0.282,-0.816,0.612,0.682,false
-deadlock,2025-12-29,Seven,buff,0.519,6.456,0.598,0.398,false
-deadlock,2025-12-29,Sinclair,buff,0.563,0.098,0.577,0.374,false
-deadlock,2025-12-29,Yamato,buff,0.929,2.149,0.623,0.199,false
-deadlock,2025-12-16,Billy,nerf,-1.023,-6.965,0.701,0.283,false
-deadlock,2025-12-16,Dynamo,nerf,-1.562,-16.222,0.613,0.132,false
-deadlock,2025-12-16,Lady Geist,nerf,-1.5,-2.21,0.951,0.218,false
-deadlock,2025-12-16,Mirage,nerf,-1.573,-8.734,0.592,0.117,false
-deadlock,2025-12-16,Shiv,nerf,-0.133,-4.551,0.688,0.956,false
-deadlock,2025-12-16,Vindicta,nerf,0.311,-3.331,0.53,0.684,false
-deadlock,2025-12-16,Wraith,nerf,-3.601,-11.456,1.039,0.056,true
-deadlock,2025-12-03,Billy,nerf,-1.151,-1.459,0.701,0.273,false
-deadlock,2025-12-03,Drifter,nerf,-3.023,-5.176,0.524,0.054,true
-deadlock,2025-12-03,Dynamo,nerf,-1.261,0.349,0.613,0.166,false
-deadlock,2025-12-03,Infernus,nerf,-1.697,-9.316,0.504,0.054,true
-deadlock,2025-12-03,Shiv,nerf,0.15,0.901,0.688,0.956,false
-deadlock,2025-12-03,Wraith,nerf,-0.833,0.025,1.039,0.398,false
-deadlock,2025-11-21,Abrams,buff,0.58,5.277,0.515,0.302,false
-deadlock,2025-11-21,Bebop,adjustment,-3.665,-0.914,0.553,0.054,true
-deadlock,2025-11-21,Billy,buff,1.999,11.62,0.701,0.06,true
-deadlock,2025-11-21,Calico,adjustment,-1.047,-4.742,0.788,0.261,false
-deadlock,2025-11-21,Dynamo,buff,3.486,15.989,0.613,0.054,true
-deadlock,2025-11-21,Holliday,nerf,-2.759,-9.338,0.856,0.056,true
-deadlock,2025-11-21,Infernus,nerf,-1.199,-3.524,0.504,0.133,false
-deadlock,2025-11-21,Ivy,buff,-0.776,4.284,0.432,0.218,false
-deadlock,2025-11-21,Kelvin,nerf,-1.809,-7.448,0.7,0.112,false
-deadlock,2025-11-21,Lady Geist,buff,-1.33,1.105,0.951,0.248,false
-deadlock,2025-11-21,Lash,buff,3.015,15.195,0.476,0.054,true
-deadlock,2025-11-21,McGinnis,buff,0.187,4.806,0.715,0.879,false
-deadlock,2025-11-21,Mina,nerf,-0.657,-6.813,0.672,0.329,false
-deadlock,2025-11-21,Mirage,buff,2.39,12.635,0.592,0.065,true
-deadlock,2025-11-21,Mo & Krill,nerf,-0.236,-1.004,1.123,0.801,false
-deadlock,2025-11-21,Paige,nerf,-0.566,-6.4,1.005,0.587,false
-deadlock,2025-11-21,Paradox,nerf,-3.434,-7.653,0.612,0.054,true
-deadlock,2025-11-21,Pocket,nerf,-2.425,-4.621,0.494,0.054,true
-deadlock,2025-11-21,Seven,buff,3.355,10.96,0.598,0.054,true
-deadlock,2025-11-21,Shiv,nerf,-1.223,-3.52,0.688,0.196,false
-deadlock,2025-11-21,Sinclair,adjustment,-0.171,4.822,0.577,0.8,false
-deadlock,2025-11-21,The Doorman,nerf,0.236,-1.66,0.712,0.771,false
-deadlock,2025-11-21,Viscous,adjustment,-0.636,0.857,0.805,0.47,false
-deadlock,2025-11-21,Vyper,buff,1.806,5.222,0.674,0.112,false
-deadlock,2025-11-21,Wraith,buff,2.397,10.521,1.039,0.14,false
-deadlock,2025-11-21,Yamato,nerf,-3.308,-6.737,0.623,0.054,true
+deadlock,2026-10-30,Abrams,buff,0.33,4.161,0.513,0.573,false
+deadlock,2026-10-30,Billy,buff,0.504,3.201,0.701,0.441,false
+deadlock,2026-10-30,Calico,buff,0.557,0.825,0.807,0.421,false
+deadlock,2026-10-30,Drifter,buff,0.377,6.185,0.549,0.523,false
+deadlock,2026-10-30,Graves,nerf,-0.777,-3.845,0.458,0.28,false
+deadlock,2026-10-30,Grey Talon,buff,0.811,2.563,0.478,0.253,false
+deadlock,2026-10-30,Infernus,buff,-0.225,1.087,0.506,0.789,false
+deadlock,2026-10-30,Kelvin,buff,1.331,0.737,0.851,0.134,false
+deadlock,2026-10-30,Lady Geist,buff,1.258,1.354,1.015,0.258,false
+deadlock,2026-10-30,Lash,buff,0.542,-0.268,0.478,0.322,false
+deadlock,2026-10-30,McGinnis,buff,2.227,1.396,0.721,0.052,true
+deadlock,2026-10-30,Mirage,rework,-1.248,2.017,0.618,0.166,false
+deadlock,2026-10-30,Paige,adjustment,1.042,0.25,1.003,0.317,false
+deadlock,2026-10-30,Paradox,buff,0.825,1.948,0.609,0.259,false
+deadlock,2026-10-30,Seven,buff,0.776,-1.356,0.604,0.306,false
+deadlock,2026-10-30,Shiv,adjustment,-0.713,0.63,0.701,0.378,false
+deadlock,2026-10-30,Silver,buff,0.098,1.341,0.564,0.804,false
+deadlock,2026-10-30,Solomon,adjustment,1.261,-3.311,,,false
+deadlock,2026-10-30,The Doorman,buff,0.15,0.681,0.712,0.818,false
+deadlock,2026-10-30,Venator,adjustment,-1.075,1.168,0.411,0.12,false
+deadlock,2026-10-30,Victor,buff,-0.726,-1.3,0.854,0.328,false
+deadlock,2026-10-30,Violet,nerf,-5.903,-18.033,,,false
+deadlock,2026-10-30,Viscous,buff,0.894,0.856,0.806,0.361,false
+deadlock,2026-10-30,Warden,buff,2.815,4.527,0.772,0.059,true
+deadlock,2026-10-30,Wraith,nerf,-1.256,-2.482,1.067,0.306,false
+deadlock,2026-10-30,Yamato,nerf,-0.334,-1.31,0.621,0.672,false
+deadlock,2026-10-14,Baba,nerf,0.096,-39.113,,,false
+deadlock,2026-10-05,Sinclair,nerf,-2.571,-2.686,0.578,0.052,true
+deadlock,2026-09-16,Abrams,adjustment,1.389,1.557,0.513,0.114,false
+deadlock,2026-09-16,Celeste,nerf,-2.233,-7.766,0.596,0.107,false
+deadlock,2026-09-16,Graves,buff,0.252,2.019,0.458,0.643,false
+deadlock,2026-09-16,Haze,buff,1.547,10.695,0.875,0.259,false
+deadlock,2026-09-16,Holliday,buff,0.008,4.439,0.89,1.0,false
+deadlock,2026-09-16,Ivy,nerf,-1.039,-0.469,0.435,0.117,false
+deadlock,2026-09-16,Kelvin,buff,0.565,1.361,0.851,0.327,false
+deadlock,2026-09-16,Lady Geist,buff,2.3,9.037,1.015,0.151,false
+deadlock,2026-09-16,Lash,adjustment,-0.67,5.231,0.478,0.271,false
+deadlock,2026-09-16,Paige,buff,1.239,5.173,1.003,0.28,false
+deadlock,2026-09-16,Paradox,nerf,-0.88,-4.031,0.609,0.231,false
+deadlock,2026-09-16,Shiv,buff,-1.163,9.745,0.701,0.29,false
+deadlock,2026-09-16,Silver,buff,2.354,13.169,0.564,0.071,true
+deadlock,2026-09-16,Venator,buff,0.867,11.094,0.411,0.12,false
+deadlock,2026-09-16,Viscous,nerf,-2.828,-3.269,0.806,0.052,true
+deadlock,2026-09-16,Vyper,nerf,-1.821,-1.509,0.68,0.114,false
+deadlock,2026-09-16,Warden,nerf,-5.563,-20.232,0.772,0.052,true
+deadlock,2026-09-16,Wraith,nerf,-1.663,-4.387,1.067,0.231,false
+deadlock,2026-09-16,Yamato,buff,1.65,5.416,0.621,0.101,false
+deadlock,2026-08-22,Celeste,nerf,-0.536,-5.803,0.596,0.436,false
+deadlock,2026-08-12,Apollo,buff,0.123,5.98,0.508,0.881,false
+deadlock,2026-08-12,Billy,nerf,-1.625,-4.421,0.701,0.151,false
+deadlock,2026-08-12,Drifter,nerf,-1.457,-4.398,0.549,0.117,false
+deadlock,2026-08-12,Holliday,adjustment,-2.02,-0.673,0.89,0.134,false
+deadlock,2026-08-12,Ivy,nerf,-0.68,-0.959,0.435,0.28,false
+deadlock,2026-08-12,Lash,nerf,-0.383,-0.476,0.478,0.437,false
+deadlock,2026-08-12,McGinnis,nerf,-4.7,-6.642,0.721,0.052,true
+deadlock,2026-08-12,Paige,buff,-0.115,1.161,1.003,0.984,false
+deadlock,2026-08-12,Seven,buff,-0.224,1.087,0.604,0.775,false
+deadlock,2026-08-12,The Doorman,nerf,-0.196,-1.199,0.712,0.798,false
+deadlock,2026-08-12,Vindicta,nerf,-0.644,1.42,0.531,0.329,false
+deadlock,2026-08-12,Vyper,buff,0.972,4.413,0.68,0.272,false
+deadlock,2026-08-12,Wraith,nerf,-0.006,-0.17,1.067,1.0,false
+deadlock,2026-07-28,Apollo,buff,0.486,1.604,0.508,0.407,false
+deadlock,2026-07-28,Billy,nerf,-1.661,-0.799,0.701,0.134,false
+deadlock,2026-07-28,Calico,nerf,0.062,-0.574,0.807,0.97,false
+deadlock,2026-07-28,Celeste,buff,1.279,4.022,0.596,0.238,false
+deadlock,2026-07-28,Drifter,nerf,0.154,-1.757,0.549,0.798,false
+deadlock,2026-07-28,Dynamo,buff,-1.264,-2.041,0.617,0.166,false
+deadlock,2026-07-28,Haze,nerf,-4.04,-15.018,0.875,0.052,true
+deadlock,2026-07-28,Ivy,nerf,-0.921,-2.996,0.435,0.16,false
+deadlock,2026-07-28,Kelvin,buff,-0.469,0.184,0.851,0.441,false
+deadlock,2026-07-28,Lady Geist,adjustment,-2.366,-2.202,1.015,0.151,false
+deadlock,2026-07-28,Mina,buff,0.016,2.337,0.672,0.993,false
+deadlock,2026-07-28,Mirage,nerf,-4.396,-7.597,0.618,0.052,true
+deadlock,2026-07-28,Mo & Krill,buff,-0.13,7.38,1.123,0.872,false
+deadlock,2026-07-28,Paige,buff,0.131,-0.233,1.003,0.966,false
+deadlock,2026-07-28,Pocket,nerf,-1.198,1.216,0.491,0.107,false
+deadlock,2026-07-28,Shiv,nerf,0.01,-3.937,0.701,0.997,false
+deadlock,2026-07-28,Silver,nerf,-1.926,-2.117,0.564,0.071,true
+deadlock,2026-07-28,The Doorman,nerf,-4.067,-5.265,0.712,0.052,true
+deadlock,2026-07-28,Venator,adjustment,-0.881,-2.52,0.411,0.12,false
+deadlock,2026-07-28,Viscous,adjustment,0.163,-3.205,0.806,0.872,false
+deadlock,2026-07-28,Yamato,nerf,-2.183,-3.177,0.621,0.101,false
+deadlock,2026-07-09,Billy,nerf,0.073,0.396,0.701,0.961,false
+deadlock,2026-07-09,Drifter,nerf,-3.357,-8.23,0.549,0.052,true
+deadlock,2026-07-09,Graves,buff,2.332,6.899,0.458,0.054,true
+deadlock,2026-07-09,Haze,adjustment,1.86,13.736,0.875,0.157,false
+deadlock,2026-07-09,Holliday,nerf,-0.875,-3.804,0.89,0.371,false
+deadlock,2026-07-09,Mirage,adjustment,-0.318,-0.099,0.618,0.643,false
+deadlock,2026-07-09,Pocket,nerf,-0.67,1.179,0.491,0.297,false
+deadlock,2026-07-09,Shiv,nerf,-2.16,-13.439,0.701,0.059,true
+deadlock,2026-07-09,Silver,buff,1.477,4.636,0.564,0.165,false
+deadlock,2026-07-09,The Doorman,nerf,-1.374,-0.303,0.712,0.231,false
+deadlock,2026-07-09,Victor,buff,3.275,2.763,0.854,0.071,true
+deadlock,2026-07-09,Viscous,nerf,-0.597,0.626,0.806,0.509,false
+deadlock,2026-07-09,Yamato,nerf,-0.047,1.147,0.621,0.956,false
+deadlock,2026-06-30,Abrams,nerf,-0.502,-3.37,0.513,0.341,false
+deadlock,2026-06-30,Apollo,buff,0.388,4.204,0.508,0.579,false
+deadlock,2026-06-30,Billy,nerf,-0.584,-9.077,0.701,0.426,false
+deadlock,2026-06-30,Celeste,buff,2.2,8.126,0.596,0.107,false
+deadlock,2026-06-30,Drifter,buff,5.08,17.202,0.549,0.052,true
+deadlock,2026-06-30,Dynamo,buff,-0.119,0.708,0.617,0.836,false
+deadlock,2026-06-30,Grey Talon,nerf,-1.987,-5.022,0.478,0.052,true
+deadlock,2026-06-30,Haze,buff,-0.61,-2.362,0.875,0.448,false
+deadlock,2026-06-30,Holliday,nerf,-2.619,-6.126,0.89,0.054,true
+deadlock,2026-06-30,Ivy,buff,1.745,6.929,0.435,0.052,true
+deadlock,2026-06-30,Lash,buff,2.463,5.868,0.478,0.052,true
+deadlock,2026-06-30,Mina,buff,-0.387,7.355,0.672,0.51,false
+deadlock,2026-06-30,Mo & Krill,buff,1.778,3.803,1.123,0.262,false
+deadlock,2026-06-30,Paige,buff,1.185,5.363,1.003,0.31,false
+deadlock,2026-06-30,Paradox,buff,0.686,2.387,0.609,0.325,false
+deadlock,2026-06-30,Pocket,nerf,-0.049,-0.745,0.491,0.939,false
+deadlock,2026-06-30,Rem,nerf,-1.929,-1.526,0.578,0.064,true
+deadlock,2026-06-30,Seven,buff,-0.917,-2.168,0.604,0.258,false
+deadlock,2026-06-30,The Doorman,nerf,0.702,1.079,0.712,0.35,false
+deadlock,2026-06-30,Vindicta,buff,0.913,4.89,0.531,0.201,false
+deadlock,2026-06-30,Viscous,buff,-0.056,1.594,0.806,0.979,false
+deadlock,2026-06-30,Vyper,buff,0.535,1.322,0.68,0.432,false
+deadlock,2026-06-30,Warden,buff,0.347,-1.797,0.772,0.721,false
+deadlock,2026-06-11,Apollo,buff,-0.701,10.727,0.508,0.31,false
+deadlock,2026-06-11,Bebop,buff,0.59,3.776,0.552,0.325,false
+deadlock,2026-06-11,Calico,buff,-0.292,13.361,0.807,0.711,false
+deadlock,2026-06-11,Graves,nerf,-3.011,-7.099,0.458,0.054,true
+deadlock,2026-06-11,Grey Talon,nerf,-2.319,-5.509,0.478,0.052,true
+deadlock,2026-06-11,Holliday,adjustment,3.644,23.24,0.89,0.054,true
+deadlock,2026-06-11,Infernus,buff,0.215,2.434,0.506,0.795,false
+deadlock,2026-06-11,Ivy,nerf,-0.293,0.285,0.435,0.616,false
+deadlock,2026-06-11,McGinnis,nerf,-0.797,-3.118,0.721,0.432,false
+deadlock,2026-06-11,Paige,buff,0.331,2.404,1.003,0.83,false
+deadlock,2026-06-11,Pocket,nerf,-1.034,-2.45,0.491,0.12,false
+deadlock,2026-06-11,Seven,nerf,-1.839,-6.311,0.604,0.086,true
+deadlock,2026-06-11,Silver,nerf,-3.485,-13.826,0.564,0.071,true
+deadlock,2026-06-11,The Doorman,nerf,-1.464,-1.466,0.712,0.195,false
+deadlock,2026-06-11,Victor,adjustment,-1.901,-4.271,0.854,0.148,false
+deadlock,2026-06-11,Vindicta,buff,0.531,3.049,0.531,0.437,false
+deadlock,2026-06-11,Viscous,buff,-0.084,2.733,0.806,0.949,false
+deadlock,2026-06-11,Warden,adjustment,0.517,1.34,0.772,0.549,false
+deadlock,2026-05-31,Apollo,buff,2.115,5.96,0.508,0.064,true
+deadlock,2026-05-31,Graves,nerf,-4.014,-13.482,0.458,0.054,true
+deadlock,2026-05-31,McGinnis,nerf,-2.481,-4.742,0.721,0.052,true
+deadlock,2026-05-31,Pocket,nerf,-0.147,-0.067,0.491,0.812,false
+deadlock,2026-05-31,Silver,nerf,-0.416,2.206,0.564,0.543,false
+deadlock,2026-05-31,Victor,nerf,-0.706,2.889,0.854,0.345,false
+deadlock,2026-05-31,Yamato,nerf,-1.015,-13.153,0.621,0.157,false
+deadlock,2026-05-22,Abrams,buff,1.495,9.891,0.513,0.114,false
+deadlock,2026-05-22,Apollo,nerf,-4.038,-15.587,0.508,0.064,true
+deadlock,2026-05-22,Bebop,nerf,0.184,-3.47,0.552,0.741,false
+deadlock,2026-05-22,Billy,adjustment,2.951,11.967,0.701,0.059,true
+deadlock,2026-05-22,Calico,adjustment,-0.216,1.622,0.807,0.798,false
+deadlock,2026-05-22,Celeste,buff,-0.675,0.396,0.596,0.299,false
+deadlock,2026-05-22,Drifter,buff,-0.636,-1.466,0.549,0.36,false
+deadlock,2026-05-22,Dynamo,nerf,-2.767,-3.664,0.617,0.052,true
+deadlock,2026-05-22,Graves,buff,7.527,21.808,0.458,0.054,true
+deadlock,2026-05-22,Grey Talon,buff,1.201,4.294,0.478,0.107,false
+deadlock,2026-05-22,Haze,buff,-0.647,0.921,0.875,0.426,false
+deadlock,2026-05-22,Holliday,buff,-2.149,1.149,0.89,0.134,false
+deadlock,2026-05-22,Infernus,buff,2.253,4.564,0.506,0.052,true
+deadlock,2026-05-22,Kelvin,nerf,-1.787,-2.745,0.851,0.123,false
+deadlock,2026-05-22,Lash,buff,-0.553,-1.362,0.478,0.317,false
+deadlock,2026-05-22,McGinnis,buff,1.663,4.56,0.721,0.052,true
+deadlock,2026-05-22,Mina,adjustment,-4.47,-11.466,0.672,0.052,true
+deadlock,2026-05-22,Mo & Krill,buff,-1.29,-0.629,1.123,0.327,false
+deadlock,2026-05-22,Paige,buff,0.929,1.347,1.003,0.345,false
+deadlock,2026-05-22,Paradox,buff,-0.254,5.354,0.609,0.711,false
+deadlock,2026-05-22,Pocket,nerf,-0.689,-0.731,0.491,0.297,false
+deadlock,2026-05-22,Rem,buff,2.417,12.122,0.578,0.052,true
+deadlock,2026-05-22,Seven,adjustment,1.015,4.437,0.604,0.205,false
+deadlock,2026-05-22,Shiv,adjustment,0.204,-4.302,0.701,0.881,false
+deadlock,2026-05-22,Silver,adjustment,0.045,-0.967,0.564,0.949,false
+deadlock,2026-05-22,The Doorman,nerf,-2.857,-6.919,0.712,0.052,true
+deadlock,2026-05-22,Venator,buff,3.322,5.805,0.411,0.054,true
+deadlock,2026-05-22,Victor,nerf,1.02,-8.803,0.854,0.296,false
+deadlock,2026-05-22,Viscous,buff,0.234,1.327,0.806,0.798,false
+deadlock,2026-05-22,Vyper,buff,-2.006,0.241,0.68,0.107,false
+deadlock,2026-05-22,Warden,nerf,-1.824,-9.383,0.772,0.14,false
+deadlock,2026-05-22,Yamato,buff,0.167,17.588,0.621,0.798,false
+deadlock,2026-04-30,Abrams,nerf,-1.13,-2.471,0.513,0.134,false
+deadlock,2026-04-30,Apollo,nerf,-1.025,-2.15,0.508,0.195,false
+deadlock,2026-04-30,Billy,buff,0.155,0.415,0.701,0.881,false
+deadlock,2026-04-30,Celeste,buff,1.729,5.783,0.596,0.107,false
+deadlock,2026-04-30,Drifter,buff,-0.74,3.846,0.549,0.322,false
+deadlock,2026-04-30,Dynamo,nerf,-0.715,-6.005,0.617,0.28,false
+deadlock,2026-04-30,Haze,buff,0.649,3.639,0.875,0.426,false
+deadlock,2026-04-30,Holliday,buff,-0.975,1.009,0.89,0.329,false
+deadlock,2026-04-30,Infernus,nerf,-6.383,-12.002,0.506,0.052,true
+deadlock,2026-04-30,Lady Geist,nerf,0.846,-1.889,1.015,0.327,false
+deadlock,2026-04-30,McGinnis,buff,2.692,1.454,0.721,0.052,true
+deadlock,2026-04-30,Mina,nerf,-0.687,2.602,0.672,0.325,false
+deadlock,2026-04-30,Mirage,nerf,-1.731,-2.497,0.618,0.114,false
+deadlock,2026-04-30,Mo & Krill,buff,0.331,0.864,1.123,0.739,false
+deadlock,2026-04-30,Paige,buff,0.032,0.341,1.003,0.997,false
+deadlock,2026-04-30,Paradox,buff,0.149,3.745,0.609,0.872,false
+deadlock,2026-04-30,Pocket,buff,0.172,2.198,0.491,0.795,false
+deadlock,2026-04-30,Rem,buff,-1.473,-6.193,0.578,0.114,false
+deadlock,2026-04-30,Shiv,nerf,-1.642,-2.647,0.701,0.134,false
+deadlock,2026-04-30,Silver,nerf,-0.348,1.114,0.564,0.578,false
+deadlock,2026-04-30,Venator,nerf,-1.964,-2.581,0.411,0.054,true
+deadlock,2026-04-30,Victor,buff,2.903,5.725,0.854,0.071,true
+deadlock,2026-04-30,Vyper,nerf,-2.396,-5.879,0.68,0.052,true
+deadlock,2026-04-10,Bebop,nerf,0.223,5.571,0.552,0.672,false
+deadlock,2026-04-10,Billy,adjustment,-0.926,-0.317,0.701,0.317,false
+deadlock,2026-04-10,Celeste,nerf,-0.085,-4.599,0.596,0.957,false
+deadlock,2026-04-10,Dynamo,nerf,-1.524,0.597,0.617,0.148,false
+deadlock,2026-04-10,Grey Talon,buff,0.759,4.721,0.478,0.28,false
+deadlock,2026-04-10,Haze,buff,-5.692,-8.81,0.875,0.052,true
+deadlock,2026-04-10,Holliday,buff,1.337,6.749,0.89,0.29,false
+deadlock,2026-04-10,Kelvin,nerf,-1.342,-0.612,0.851,0.134,false
+deadlock,2026-04-10,Lady Geist,nerf,0.032,0.284,1.015,0.961,false
+deadlock,2026-04-10,McGinnis,buff,0.007,1.253,0.721,0.995,false
+deadlock,2026-04-10,Mirage,nerf,-1.957,-3.717,0.618,0.107,false
+deadlock,2026-04-10,Paradox,buff,0.642,1.69,0.609,0.356,false
+deadlock,2026-04-10,Rem,buff,0.672,-1.442,0.578,0.325,false
+deadlock,2026-04-10,The Doorman,nerf,0.386,-3.073,0.712,0.596,false
+deadlock,2026-04-10,Venator,adjustment,-0.067,-0.36,0.411,0.96,false
+deadlock,2026-04-10,Victor,buff,4.082,10.325,0.854,0.052,true
+deadlock,2026-04-10,Vyper,buff,2.329,5.184,0.68,0.052,true
+deadlock,2026-03-25,Bebop,buff,0.113,2.111,0.552,0.83,false
+deadlock,2026-03-25,Holliday,buff,0.185,1.873,0.89,0.881,false
+deadlock,2026-03-25,Lady Geist,nerf,-0.915,0.222,1.015,0.317,false
+deadlock,2026-03-25,Rem,buff,-0.415,-1.674,0.578,0.448,false
+deadlock,2026-03-25,Venator,nerf,-0.659,-1.814,0.411,0.201,false
+deadlock,2026-03-21,Abrams,buff,2.274,5.497,0.513,0.052,true
+deadlock,2026-03-21,Apollo,buff,-0.14,1.771,0.508,0.872,false
+deadlock,2026-03-21,Billy,adjustment,1.138,1.147,0.701,0.288,false
+deadlock,2026-03-21,Dynamo,buff,2.992,7.486,0.617,0.052,true
+deadlock,2026-03-21,Ivy,nerf,-1.787,-5.235,0.435,0.052,true
+deadlock,2026-03-21,Mina,buff,1.931,4.525,0.672,0.12,false
+deadlock,2026-03-21,Mo & Krill,nerf,-0.009,-5.912,1.123,0.984,false
+deadlock,2026-03-21,Shiv,nerf,1.147,5.679,0.701,0.29,false
+deadlock,2026-03-21,Viscous,nerf,-2.858,-7.053,0.806,0.052,true
+deadlock,2026-03-21,Wraith,nerf,-1.828,-7.44,1.067,0.216,false
+deadlock,2026-03-06,Abrams,adjustment,-3.498,-6.865,0.513,0.052,true
+deadlock,2026-03-06,Bebop,buff,-2.31,-2.314,0.552,0.052,true
+deadlock,2026-03-06,Billy,nerf,-0.321,1.529,0.701,0.672,false
+deadlock,2026-03-06,Drifter,nerf,-2.393,2.873,0.549,0.052,true
+deadlock,2026-03-06,Dynamo,adjustment,2.839,4.904,0.617,0.052,true
+deadlock,2026-03-06,Graves,adjustment,-1.484,-8.571,0.458,0.113,false
+deadlock,2026-03-06,Haze,adjustment,1.967,-0.094,0.875,0.131,false
+deadlock,2026-03-06,Infernus,adjustment,3.669,12.583,0.506,0.052,true
+deadlock,2026-03-06,Kelvin,adjustment,6.027,12.841,0.851,0.052,true
+deadlock,2026-03-06,Lady Geist,buff,5.479,7.217,1.015,0.052,true
+deadlock,2026-03-06,Mina,nerf,0.293,0.315,0.672,0.645,false
+deadlock,2026-03-06,Paige,adjustment,2.176,0.292,1.003,0.157,false
+deadlock,2026-03-06,Rem,adjustment,-2.932,-7.274,0.578,0.052,true
+deadlock,2026-03-06,Vindicta,adjustment,3.4,13.365,0.531,0.052,true
+deadlock,2026-03-06,Yamato,adjustment,1.408,7.328,0.621,0.113,false
+deadlock,2026-02-12,Graves,adjustment,0.384,-17.048,0.458,0.52,false
+deadlock,2026-02-12,Rem,buff,1.463,-0.839,0.578,0.114,false
+deadlock,2026-02-12,Silver,buff,3.967,-21.248,0.564,0.071,true
+deadlock,2026-01-30,Abrams,buff,-0.079,0.04,0.513,0.872,false
+deadlock,2026-01-30,Billy,adjustment,0.166,2.936,0.701,0.88,false
+deadlock,2026-01-30,Calico,buff,-0.741,-5.363,0.807,0.32,false
+deadlock,2026-01-30,Drifter,adjustment,0.519,4.747,0.549,0.426,false
+deadlock,2026-01-30,Dynamo,nerf,1.128,0.777,0.617,0.195,false
+deadlock,2026-01-30,Grey Talon,buff,0.736,5.932,0.478,0.286,false
+deadlock,2026-01-30,Holliday,buff,-1.462,2.134,0.89,0.251,false
+deadlock,2026-01-30,Ivy,nerf,-0.766,0.134,0.435,0.231,false
+deadlock,2026-01-30,Kelvin,buff,1.286,4.759,0.851,0.134,false
+deadlock,2026-01-30,Lash,nerf,-0.299,-6.349,0.478,0.568,false
+deadlock,2026-01-30,McGinnis,nerf,0.328,-1.805,0.721,0.798,false
+deadlock,2026-01-30,Mina,nerf,-2.285,-12.911,0.672,0.071,true
+deadlock,2026-01-30,Mirage,buff,0.608,3.074,0.618,0.31,false
+deadlock,2026-01-30,Paige,nerf,-0.369,-4.842,1.003,0.81,false
+deadlock,2026-01-30,Seven,nerf,0.769,-0.76,0.604,0.306,false
+deadlock,2026-01-30,Victor,nerf,-1.682,-3.337,0.854,0.215,false
+deadlock,2026-01-30,Vindicta,adjustment,1.239,2.333,0.531,0.113,false
+deadlock,2026-01-30,Viscous,nerf,-3.534,-4.522,0.806,0.052,true
+deadlock,2026-01-30,Vyper,adjustment,-1.685,0.761,0.68,0.123,false
+deadlock,2026-01-30,Warden,nerf,0.366,1.16,0.772,0.711,false
+deadlock,2025-12-30,Billy,nerf,-0.964,-2.947,0.701,0.317,false
+deadlock,2025-12-30,Lady Geist,nerf,-0.245,-2.855,1.015,0.687,false
+deadlock,2025-12-30,McGinnis,adjustment,-4.775,-2.502,0.721,0.052,true
+deadlock,2025-12-29,Grey Talon,buff,2.235,1.528,0.478,0.052,true
+deadlock,2025-12-29,Holliday,buff,1.187,-0.356,0.89,0.297,false
+deadlock,2025-12-29,Ivy,buff,0.936,2.094,0.435,0.151,false
+deadlock,2025-12-29,Kelvin,buff,-0.461,-2.183,0.851,0.441,false
+deadlock,2025-12-29,Mo & Krill,buff,1.276,1.164,1.123,0.327,false
+deadlock,2025-12-29,Paradox,buff,0.287,-0.819,0.609,0.687,false
+deadlock,2025-12-29,Seven,buff,0.522,6.455,0.604,0.426,false
+deadlock,2025-12-29,Sinclair,buff,0.569,0.098,0.578,0.375,false
+deadlock,2025-12-29,Yamato,buff,0.93,2.147,0.621,0.201,false
+deadlock,2025-12-16,Billy,nerf,-1.029,-6.967,0.701,0.288,false
+deadlock,2025-12-16,Dynamo,nerf,-1.56,-16.221,0.617,0.134,false
+deadlock,2025-12-16,Lady Geist,nerf,-1.491,-2.21,1.015,0.231,false
+deadlock,2025-12-16,Mirage,nerf,-1.573,-8.73,0.618,0.134,false
+deadlock,2025-12-16,Shiv,nerf,-0.13,-4.548,0.701,0.949,false
+deadlock,2025-12-16,Vindicta,nerf,0.309,-3.332,0.531,0.687,false
+deadlock,2025-12-16,Wraith,nerf,-3.602,-11.453,1.067,0.054,true
+deadlock,2025-12-03,Billy,nerf,-1.15,-1.459,0.701,0.288,false
+deadlock,2025-12-03,Drifter,nerf,-3.028,-5.176,0.549,0.052,true
+deadlock,2025-12-03,Dynamo,nerf,-1.263,0.348,0.617,0.166,false
+deadlock,2025-12-03,Infernus,nerf,-1.693,-9.316,0.506,0.052,true
+deadlock,2025-12-03,Shiv,nerf,0.151,0.897,0.701,0.946,false
+deadlock,2025-12-03,Wraith,nerf,-0.835,0.025,1.067,0.407,false
+deadlock,2025-11-21,Abrams,buff,0.581,5.278,0.513,0.293,false
+deadlock,2025-11-21,Bebop,adjustment,-3.663,-0.913,0.552,0.052,true
+deadlock,2025-11-21,Billy,buff,2.0,11.622,0.701,0.059,true
+deadlock,2025-11-21,Calico,adjustment,-1.051,-4.742,0.807,0.271,false
+deadlock,2025-11-21,Dynamo,buff,3.482,15.989,0.617,0.052,true
+deadlock,2025-11-21,Holliday,nerf,-2.755,-9.335,0.89,0.054,true
+deadlock,2025-11-21,Infernus,nerf,-1.199,-3.525,0.506,0.134,false
+deadlock,2025-11-21,Ivy,buff,-0.772,4.281,0.435,0.231,false
+deadlock,2025-11-21,Kelvin,nerf,-1.811,-7.447,0.851,0.123,false
+deadlock,2025-11-21,Lady Geist,buff,-1.327,1.104,1.015,0.258,false
+deadlock,2025-11-21,Lash,buff,3.015,15.195,0.478,0.052,true
+deadlock,2025-11-21,McGinnis,buff,0.19,4.809,0.721,0.88,false
+deadlock,2025-11-21,Mina,nerf,-0.656,-6.813,0.672,0.329,false
+deadlock,2025-11-21,Mirage,buff,2.388,12.636,0.618,0.064,true
+deadlock,2025-11-21,Mo & Krill,nerf,-0.236,-1.002,1.123,0.798,false
+deadlock,2025-11-21,Paige,nerf,-0.563,-6.4,1.003,0.587,false
+deadlock,2025-11-21,Paradox,nerf,-3.437,-7.652,0.609,0.052,true
+deadlock,2025-11-21,Pocket,nerf,-2.424,-4.621,0.491,0.052,true
+deadlock,2025-11-21,Seven,buff,3.354,10.959,0.604,0.052,true
+deadlock,2025-11-21,Shiv,nerf,-1.221,-3.519,0.701,0.216,false
+deadlock,2025-11-21,Sinclair,adjustment,-0.173,4.821,0.578,0.798,false
+deadlock,2025-11-21,The Doorman,nerf,0.236,-1.66,0.712,0.767,false
+deadlock,2025-11-21,Viscous,adjustment,-0.635,0.857,0.806,0.48,false
+deadlock,2025-11-21,Vyper,buff,1.809,5.222,0.68,0.114,false
+deadlock,2025-11-21,Wraith,buff,2.397,10.522,1.067,0.151,false
+deadlock,2025-11-21,Yamato,nerf,-3.306,-6.739,0.621,0.052,true

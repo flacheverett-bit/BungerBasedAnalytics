@@ -1,6 +1,6 @@
 {
   "game": "overwatch",
-  "updated": "2026-12-04T07:56:33Z",
+  "updated": "2026-12-05T07:46:10Z",
   "share_label": "Pick shares among pro players in OWCS matches",
   "sources": {
     "perks": "OverFast API (Blizzard hero data)",
@@ -73,13 +73,13 @@
           "name": "Remote Detonator",
           "description": "After using Dynamite, pressing E again causes it to detonate after a 0.5 second delay.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/aa6a6fe0ff9bc45cd066c0938191f02c59b81c97c4b1d74d6de14550894fbf7c.png",
-          "share": 95.0
+          "share": 97.0
         },
         {
           "name": "Double-Barreled",
           "description": "Knocking an enemy back with Coach Gun allows you use it one extra time within 2 seconds.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/cb7352dd49a08b2b95183a0ae7ef831f711754167e84968316c72052ec0affe8.png",
-          "share": 5.0
+          "share": 3.0
         }
       ],
       "major": [
@@ -87,13 +87,13 @@
           "name": "Viper's Sting",
           "description": "Hitting 2 consecutive scoped shots on a target deals 25 extra damage.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/24f39937222b86f1b15717b96ab8b344104a9b69aaca142965d6c8ebc841a5ca.png",
-          "share": 96.0
+          "share": 95.0
         },
         {
           "name": "Airburst",
           "description": "Dynamite has a 40% increased detonation radius while airborne and refunds 6 ammo when thrown.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/5c01e6810c9aac8d790e97f6b1e090aef6e89970c16eb9601812332e1cdb8f8f.png",
-          "share": 4.0
+          "share": 5.0
         }
       ]
     },
@@ -147,13 +147,13 @@
           "name": "Lindholm Explosives",
           "description": "Configuration: Assault's weapon slowly fires explosive shells instead of a rotary cannon.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/18e73dc037267e2b8e315bbbc76c826360633cc67f16dedeed21a86cd4f7f97e.png",
-          "share": 19.0
+          "share": 21.0
         },
         {
           "name": "Self-Repair",
           "description": "Press E to rapidly heal yourself.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/0322e5394e3b67a011c27be4d8c84c0a4f74771d557339ac680dae7edbc3aaf7.png",
-          "share": 81.0
+          "share": 79.0
         }
       ]
     },
@@ -163,13 +163,13 @@
           "name": "Combat Medic",
           "description": "Melee attacks against enemies reduce the cooldown of Repair Pack by 0.75 seconds.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/653e76687c41ac4c2f6aa02bcb0277228c13a7d0ac62b8b4dc6259191bad98ff.png",
-          "share": 96.0
+          "share": 98.0
         },
         {
           "name": "Morale Boost",
           "description": "Inspire lasts 3 seconds longer when activated by Whip Shot.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/ce74272f296ac761d22db50718ce39fe4622c0304cc2570ab9a7e2bb82ca135f.png",
-          "share": 4.0
+          "share": 2.0
         }
       ],
       "major": [
@@ -237,13 +237,13 @@
           "name": "Overstrike",
           "description": "Surging Strike gains 150% lifesteal.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/b87f463706a6816a371f8c8b0cb62cd77f33860e85baa19998dd2aad97f89662.png",
-          "share": 96.0
+          "share": 95.0
         },
         {
           "name": "Focused Fusion",
           "description": "Fusion Repeater fires stronger shots with no spread at a slower rate.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/46d8466d7de4b04dea213c55cae621e407206055eb3b9247796b3f8cd7ba2b4e.png",
-          "share": 4.0
+          "share": 5.0
         }
       ]
     },
@@ -267,13 +267,13 @@
           "name": "Shield System",
           "description": "Convert 100 health to shields. Defense Matrix restores shields based on 25% of its damage absorbed.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/8c050a50706ca610e8a4500865366d993e644125f1b2a987e6c763d9cc5d7763.png",
-          "share": 43.0
+          "share": 42.0
         },
         {
           "name": "Precision Fusion",
           "description": "Press R to reduce Fusion Cannons' spread by 75% for 3 seconds.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/8399d146264d0b180cf50a2e96661d7ae408a4a7eb60cad67c80812a18c35f1a.png",
-          "share": 57.0
+          "share": 58.0
         }
       ]
     },
@@ -283,13 +283,13 @@
           "name": "Saving Grace",
           "description": "Invigorating Drones heal for 40 health when applied.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/65d3986853fa5e6fb01fae33f5b50e75956080770eb077149a3fc6438f78f10c.png",
-          "share": 27.0
+          "share": 28.0
         },
         {
           "name": "Sanguine Siphon",
           "description": "Heal for 50% of damage dealt with Infused Eternal Scepter.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/32ffd184fd6bf247ca7539d2d3175659acb8bec2be892a2008c2e281c5f5468f.png",
-          "share": 73.0
+          "share": 72.0
         }
       ],
       "major": [
@@ -373,13 +373,13 @@
           "name": "Aerial Munitions",
           "description": "Echo has infinite ammo during Flight.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/63cadc2da0d3063b10f9add1480a6ebff8c87963de15a9fdfdb22e9356429c07.png",
-          "share": 0.0
+          "share": 2.0
         },
         {
           "name": "Partial Scan",
           "description": "Duplicate starts with 30% of its ultimate charge.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/150c696d8ec1329c43c139c68729ea408ae03216d41b5e759d5b7648d8584605.png",
-          "share": 100.0
+          "share": 98.0
         }
       ],
       "major": [
@@ -387,13 +387,13 @@
           "name": "Full Salvo",
           "description": "Sticky Bombs fires 2 additional projectiles.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/47a96fff39ffc551e830cd5cb3f3baf424563e9fd263a2779e01eb1bd5a7d8a4.png",
-          "share": 83.0
+          "share": 89.0
         },
         {
           "name": "Focused Rush",
           "description": "Focusing Beam's range is increased by 8 meters and movement speed is increased by 25% when active.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/13a06093b579b9a0588d37534cf8fd8f31e3c129f67b3585b58dca171fcdca68.png",
-          "share": 17.0
+          "share": 11.0
         }
       ]
     },
@@ -403,13 +403,13 @@
           "name": "Suppressive Security",
           "description": "Override Protocol’s light rounds slow enemies by 30% for 1.5 seconds.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/241ca51517666e1a6d64dda896c55d67151beab7e7ba1a54936beddb00186261.png",
-          "share": 38.0
+          "share": 31.0
         },
         {
           "name": "Enhanced Agility",
           "description": "Siphon Blaster’s movement speed bonus is increased by 20% while not firing.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/0a82995c66a16506c6637fa41deefa87b913bb398126e68091ff308f544d9219.png",
-          "share": 62.0
+          "share": 69.0
         }
       ],
       "major": [
@@ -417,13 +417,13 @@
           "name": "Heat Sink",
           "description": "Direct hits with Siphon Blaster refunds 60% heat and increase its duration by 0.1 seconds.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/be7d093a726667fb18c02a46983edf58dda1e07c1e6b411e202461414d28ccba.png",
-          "share": 93.0
+          "share": 95.0
         },
         {
           "name": "Cyber Adhesion",
           "description": "Cyber Frag now sticks on contact, dealing 40 extra damage to stuck enemies.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/c1e486e48f92254734e19a47d63672f81c187bfbcb524f9634fe295ea89d36ee.png",
-          "share": 7.0
+          "share": 5.0
         }
       ]
     },
@@ -433,13 +433,13 @@
           "name": "Relentless Barrage",
           "description": "Direct hits with Take Aim refund 5 automatic bolt ammo.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/b4716c0312754221a259f0d7dd2bf04eb3671b8f2bb70692854217403137d0d4.png",
-          "share": 62.0
+          "share": 61.0
         },
         {
           "name": "Momentum Boost",
           "description": "Quick Dash distance is increased by 20%.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/2444e973875857e2425dfcc64f3aa5de3aba82fe12887134e6cfb38172a074f6.png",
-          "share": 38.0
+          "share": 39.0
         }
       ],
       "major": [
@@ -447,13 +447,13 @@
           "name": "Aerial Recovery",
           "description": "After using Updraft, heal for 30 health per second until Freja touches the ground.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/e374851a1c97f54461526905d9e97b3466ea7ef0c7c592994eb098e404a7ef2a.png",
-          "share": 90.0
+          "share": 85.0
         },
         {
           "name": "Rising Winds",
           "description": "Updraft gains an additional charge.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4ac4daca1df0efba3715a3406834bf8efb379dc636682e7d771377dc5139c3f9.png",
-          "share": 10.0
+          "share": 15.0
         }
       ]
     },
@@ -463,13 +463,13 @@
           "name": "Swift Cuts",
           "description": "Quick Melee reduces the cooldown of Swift Strike by 3 seconds.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/72c205ea67dbe8dad29066f1b63b9377fe269eb134a2d58c203c16ed9e641f0c.png",
-          "share": 20.0
+          "share": 21.0
         },
         {
           "name": "Dragon's Thirst",
           "description": "Dragonblade swings gain 30% lifesteal.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/8eaca93d060776d4d3204338656e0aaad85afeeae516d21e47ccfc91aae4efde.png",
-          "share": 80.0
+          "share": 79.0
         }
       ],
       "major": [
@@ -477,13 +477,13 @@
           "name": "Blade Twisting",
           "description": "Swift Strike deals 25 additional damage over time if the enemy is below half health.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/abcef6f42d1803faa1442b14f351ba1165f93c993e8530145d165e43419dda1d.png",
-          "share": 85.0
+          "share": 86.0
         },
         {
           "name": "Meditation",
           "description": "Regenerate 50 health per second while Deflect is active.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/f6046ca3bc6b1dde0cece4f255b2e30eba0ef50aecff6ecfbe3858b0ee7cc4c2.png",
-          "share": 15.0
+          "share": 14.0
         }
       ]
     },
@@ -523,13 +523,13 @@
           "name": "Reconstitution",
           "description": "Jagged Wall hits overfill Spike Guard with 25% additional energy.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/62bfe61a4ea9e9152030ab3b52d52d16eeb5db74fdb1109d1e9545e79011d62c.png",
-          "share": 13.0
+          "share": 8.0
         },
         {
           "name": "Anarchic Zeal",
           "description": "Spike Guard's spikes gain 40% Lifesteal.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/5769d726c1fd432aee499cc0adfc4812a82bd3a928af713302de5157e03986cd.png",
-          "share": 87.0
+          "share": 92.0
         }
       ],
       "major": [
@@ -537,13 +537,13 @@
           "name": "Deep Leap",
           "description": "Violent Leap's range is increased by 20%.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/26384e47df6a6723ce3a777ae72b667f60f4bdf317ac87bd01df4af34dbb95b9.png",
-          "share": 97.0
+          "share": 96.0
         },
         {
           "name": "Explosive Impalements",
           "description": "Bonespur hits mark targets with spikes. Quick Melee and Violent Leap's slash detonate them for 30 explosive damage.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/d6c6cff5997b09cc6c02c03b0d2bfce48afc4bbf3f95717ea337f633af985b5f.png",
-          "share": 3.0
+          "share": 4.0
         }
       ]
     },
@@ -583,13 +583,13 @@
           "name": "Ulterior Motive",
           "description": "15% of Biotic Pawjectiles healing recovers fuel.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/1d18749d884a8c09dfa5789c5f31eb99f6c78e4b93b3268960f60730abcaf924.png",
-          "share": 36.0
+          "share": 35.0
         },
         {
           "name": "Transport Shielding",
           "description": "Gain up to 50 extra shield health while carrying another hero.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/acd4b58fc4607cf4471de067547d9dd1fd1760fbf55d67217f0574567aa0e98b.png",
-          "share": 64.0
+          "share": 65.0
         }
       ],
       "major": [
@@ -627,13 +627,13 @@
           "name": "Willy-Willy",
           "description": "When recalling Jagged Blade, its radius is increased by 100% and it deals 30 additional impact damage.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/79f03361567257341b863613a591508eca0077c5b934a590f6ed34822616f005.png",
-          "share": 4.0
+          "share": 5.0
         },
         {
           "name": "Savage Satiation",
           "description": "Carnage's impact damage gains 100% lifesteal.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/6f359a8501d72e8e4b4fcceff1dc353b68a4303bfb5e0f853d894b2478d0bce4.png",
-          "share": 96.0
+          "share": 95.0
         }
       ]
     },
@@ -673,13 +673,13 @@
           "name": "Familiar Vitals",
           "description": "Pulsar Torpedoes lock onto allies 35% faster.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/c797b7a1b9be4f7df0cf86824570d408ed7a0e4112ad51545b3eaf78c4dbf44a.png",
-          "share": 48.0
+          "share": 35.0
         },
         {
           "name": "Locked On",
           "description": "Reduce the cooldown of Pulsar Torpedoes by 1 second for each enemy hit.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/477a3abe9f68e2a2324e3f2a8faeb14bb6102b2e0c272d93463d6d27726629ae.png",
-          "share": 52.0
+          "share": 65.0
         }
       ],
       "major": [
@@ -687,13 +687,13 @@
           "name": "Lift Off",
           "description": "Martian Overboots can now triple jump.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/efe7a92601ea7fc95274ee11d1628fb31238c707331b87545a7c754fcd48ca68.png",
-          "share": 83.0
+          "share": 90.0
         },
         {
           "name": "Faster Blaster",
           "description": "While Glide Boost is active, Mediblaster fires continuously.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/7b122bd8091f5005bfee07aa787f98126ddbe80aacdd11e7a2d076b9d03e35b2.png",
-          "share": 17.0
+          "share": 10.0
         }
       ]
     },
@@ -763,13 +763,13 @@
           "name": "Soundwave Rider",
           "description": "Wall Riding empowers your next Soundwave, increasing its knockback by 25% and damage by 50%.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/5ab9044637d85c3c53022189dbab7913eec2faedc95176069a754441588ac630.png",
-          "share": 4.0
+          "share": 3.0
         },
         {
           "name": "Beat Drop",
           "description": "Amp It Up is active for 4 seconds after casting Sound Barrier.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4639fbbde04ac4e8ca26a56ebd4ddc3f34ccf5c20add8796fe2282a2b2b739fa.png",
-          "share": 96.0
+          "share": 97.0
         }
       ],
       "major": [
@@ -807,13 +807,13 @@
           "name": "Firewalker",
           "description": "Overrun ignites enemies hit.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/83b13a8976492b76d22ef89abd6815e90fcc7f3133853d86a9e898bc07db8c5a.png",
-          "share": 83.0
+          "share": 87.0
         },
         {
           "name": "Combat Fuel",
           "description": "Critical hits grant Mauga 4 temporary overhealth on Cardiac Overdrive's next use, up to 150 overhealth.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/69aae6d3636721510e30bc9d1578944c8e9705ab403d9e421798aceebf0f1a9b.png",
-          "share": 17.0
+          "share": 13.0
         }
       ]
     },
@@ -823,13 +823,13 @@
           "name": "Skating Rink",
           "description": "Allies within Blizzard gain 25% increased movement speed and heal for 50 health per second.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/10f6bf7a34140e74cf639ae596ccaaf4a84d2850f7b4058662a922ce45c58515.png",
-          "share": 88.0
+          "share": 89.0
         },
         {
           "name": "Glacial Propulsion",
           "description": "Double jumping creates a small ice pillar that launches Mei into the air.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/55f25d042e203d5c4fb858df4caadd51875b51d7344e0c7e49427eaf64c61229.png",
-          "share": 12.0
+          "share": 11.0
         }
       ],
       "major": [
@@ -837,13 +837,13 @@
           "name": "Deep Freeze",
           "description": "Continuously hitting enemies with primary fire freezes them for a short time.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/e6241c9fb1a5cfd31085dd1a5ab417a6ad29904d75989f7718aa417b390126e6.png",
-          "share": null
+          "share": 58.0
         },
         {
           "name": "Cryo-Storm",
           "description": "Cryo-Freeze slows and deals 70 damage per second to nearby enemies.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/6d0f58c3d4df90c6562b381a584da6608beef0826e03d34a0bcf7b964afaff3a.png",
-          "share": null
+          "share": 42.0
         }
       ]
     },
@@ -943,13 +943,13 @@
           "name": "Defense Protocol",
           "description": "Regenerate 100 health per second while charging Terra Surge.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/319851240bac7253ea1601534c66860a126c2f6a9bd6af56bdb25265c3521fe0.png",
-          "share": 67.0
+          "share": 68.0
         },
         {
           "name": "Mobile Fortification",
           "description": "While Fortify is active, Orisa has no movement speed reduction and no heat generation.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/02ffaf6f362417f64e8bd50919d2d2d5d9238c2f9a7e168b3d68192c4c604004.png",
-          "share": 33.0
+          "share": 32.0
         }
       ],
       "major": [
@@ -973,13 +973,13 @@
           "name": "Concussive Force",
           "description": "Concussive Blast deals up to 30 explosion damage.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/f539cb6ea0b24ef0edd895d2d734d3fb2bc85345c1c5371c5987f92e784eb82e.png",
-          "share": null
+          "share": 100.0
         },
         {
           "name": "Helix Shields",
           "description": "Convert 125 health to shields. Direct hits with the Rocket Launcher triggers passive shield regeneration.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4136731c24d8b49678a8a9def5f5d3e5f7e3c5897cd9c151c1409dbdead93f71.png",
-          "share": null
+          "share": 0.0
         }
       ],
       "major": [
@@ -1003,13 +1003,13 @@
           "name": "Relentless Form",
           "description": "While Nemesis Form is active, eliminations extend the duration by 2 seconds. Half duration gained during Annihilation.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/8671fcad5ba90ab73fe1c01d831801d5ecac6f9b75bf1bbabde065d2277dc4de.png",
-          "share": 94.0
+          "share": 95.0
         },
         {
           "name": "Prolonged Barrier",
           "description": "Void Barrier's duration and size is increased by 25%.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/b94428b88e5858d65ac4a0f9800c344ecd11c9f31698d42d55a9f3ab4df241cb.png",
-          "share": 6.0
+          "share": 5.0
         }
       ],
       "major": [
@@ -1017,13 +1017,13 @@
           "name": "Void Surge",
           "description": "Void Accelerator periodically releases a burst of 6 additional projectiles during continuous fire.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/8c4ab35a42b172b78cc2124f5c6098e1da757ff31c2c73e51d45c43b0b382bb2.png",
-          "share": 92.0
+          "share": 93.0
         },
         {
           "name": "Nanite Repair",
           "description": "Ramattra is healed for 100 health per second while within Ravenous Vortex.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/0f01814ad4c072dbbaddb1f15e72178f6bb5e7bc2c0eb3874c9f5838f98e30e7.png",
-          "share": 8.0
+          "share": 7.0
         }
       ]
     },
@@ -1047,13 +1047,13 @@
           "name": "Shadow Blink",
           "description": "Shadow Step's cast time and cooldown are 25% faster, but the range is reduced by 25%.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/ad2d66c3c90bb3b92e262998d99f3ff30cc9b917205339cb59a4e13f8e23fa33.png",
-          "share": 96.0
+          "share": 94.0
         },
         {
           "name": "Trigger Finger",
           "description": "Refresh Dire Triggers' cooldown whenever using an ability or reloading.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/668cd4b407c22f66b8c0f703c352293542dce4d6e0535efd2fb4f2123ff8ed1a.png",
-          "share": 4.0
+          "share": 6.0
         }
       ]
     },
@@ -1227,13 +1227,13 @@
           "name": "Friction Generators",
           "description": "Power Slide generates up to 75 energy.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/26003dd94835d340f1045db8be6b5342b23790e73bb13d258748d6fe86af8a8e.png",
-          "share": 1.0
+          "share": 2.0
         },
         {
           "name": "Dual Thrusters",
           "description": "Power Slide gains an additional charge and its jump height shifts to lateral movement.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/78ec26ed402e4ea8a1a2cafcbab9759f35886d3d529c7fa653527cd554f2ed9f.png",
-          "share": 99.0
+          "share": 98.0
         }
       ]
     },
@@ -1303,13 +1303,13 @@
           "name": "Sentry Capacity",
           "description": "Sentry Turret gains an additional charge.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4e1fb364d87d9e78b9103b2bac3b553f743fd44a1bb5170aaae128fe4d79eac5.png",
-          "share": 8.0
+          "share": 7.0
         },
         {
           "name": "Perfect Alignment",
           "description": "Increase the range of Photon Projector's primary fire by 20%.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/b36193e986b8e815b07ebf01a85bc2c29a1cd34c2ee50c458f7d07d933b4a0d8.png",
-          "share": 92.0
+          "share": 93.0
         }
       ],
       "major": [
@@ -1377,13 +1377,13 @@
           "name": "Blink Packs",
           "description": "Health Packs restore 1 Blink charge.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/de00cd532bf045c7d4e242d01944723f724f2eaa6f8df8a44769450d8f49b0d3.png",
-          "share": 9.0
+          "share": 8.0
         },
         {
           "name": "Quantum Entanglement",
           "description": "Recall grants 50 overhealth and 20 ammo that decays over time.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/ace0ed5106148847a2b2f4dfcee58b883ed38bb2851ccbd106528f4ddea6cf41.png",
-          "share": 91.0
+          "share": 92.0
         }
       ]
     },
@@ -1453,13 +1453,13 @@
           "name": "Scoped Efficiency",
           "description": "Scoped shots cost 3 ammo instead of 5.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/7b4791cbfcc18876850b21a4c555d150081fa4689e9b489d6291bee40e0d8e9e.png",
-          "share": 61.0
+          "share": 60.0
         },
         {
           "name": "Sniper's Instinct",
           "description": "Scoped shots charge 100% faster for 2 seconds after using Grappling Hook.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/c7788454504da63392a16b1cee6c2edc3675eb4520c0c6e08fb2543c289648b2.png",
-          "share": 39.0
+          "share": 40.0
         }
       ],
       "major": [
@@ -1467,13 +1467,13 @@
           "name": "Seeker Mine",
           "description": "Venom Mine now fires poison darts at enemies within 10 meters and remains active after triggered.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/24e57c5145c859408f311fd13ca239da270c9258f0749e6e302a3ecdbdfb9044.png",
-          "share": 13.0
+          "share": 12.0
         },
         {
           "name": "Widow's Bite",
           "description": "Scoped shots can charge up to 125%, piercing enemies when fully charged.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/0643cb690b369b1c2bcaab485ea20113ad629755c37bf2e14b7beb9b470cddba.png",
-          "share": 87.0
+          "share": 88.0
         }
       ]
     },
@@ -1483,13 +1483,13 @@
           "name": "Electric Charge",
           "description": "Winston gains 10% movement speed for each enemy he is damaging with Tesla Cannon's primary fire, up to 30%.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/cd3ce407e3817830cf930bdf156b96669a9d811f73a2ed9cd421e6b27b64cc9c.png",
-          "share": 4.0
+          "share": 3.0
         },
         {
           "name": "Heavy Landing",
           "description": "During Primal Rage, Jump Pack's damage and area increase by up to 75% while airborne.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/e75d5742d239f04d14979fee4015ecd173b21786324b88739721b1b75db500fa.png",
-          "share": 96.0
+          "share": 97.0
         }
       ],
       "major": [
@@ -1497,13 +1497,13 @@
           "name": "Chain Lightning",
           "description": "Fully charged Secondary Fire hits bounce to up to 2 additional targets.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/07057b7cb8a72dfe55a0880562ab4afbe9a056e226e19c3c1ae6e2fa88d59c14.png",
-          "share": 31.0
+          "share": 29.0
         },
         {
           "name": "Revitalizing Barrier",
           "description": "Barrier Projector heals allies within it for 35 health per second.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/92c7620c5f92eb1eabb51b9ffeeab93e6be9e0966e7981b3cf515f3fe6ae27ae.png",
-          "share": 69.0
+          "share": 71.0
         }
       ]
     },
@@ -1573,13 +1573,13 @@
           "name": "Jump-Ups",
           "description": "Secondary Fire's self-knockback is increased by 75%.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/a1c471e92b4c70a11e2ad276fcc7589f653ae06cdfb0e38967a4593653866de6.png",
-          "share": 74.0
+          "share": 77.0
         },
         {
           "name": "Spotter",
           "description": "Projected Barrier activates ally health regeneration and increases their movement speed by 20%.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/198c67146cb8a79d7584fab1a0762bc9bba2f37e24852bf716dc9587acffecbc.png",
-          "share": 26.0
+          "share": 23.0
         }
       ],
       "major": [
@@ -1603,13 +1603,13 @@
           "name": "Discordant Repair",
           "description": "Zenyatta gains 15% lifesteal against enemies with Discord Orb.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/9f317bc17cfa00574118e7a32fe2853e0a9a6fe71abcdae996dabacd58b3adf2.png",
-          "share": 48.0
+          "share": 45.0
         },
         {
           "name": "Ascendance",
           "description": "Activate and hold Double Jump to hover for up to 3 seconds.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/54dffa6e3725551b4c14147386ed29351e495f2571401dbfc9e51034764025c5.png",
-          "share": 52.0
+          "share": 55.0
         }
       ],
       "major": [
