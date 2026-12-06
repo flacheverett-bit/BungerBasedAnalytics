@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T07:47:56Z",
+ "generated": "2026-12-06T07:47:21Z",
  "engine": "DuckDB 2.0.1",
  "tables": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "name": "hero_daily",
-   "rows": 16733
+   "rows": 16856
   },
   {
    "name": "heroes",
@@ -40,7 +40,7 @@
   },
   {
    "name": "players_daily",
-   "rows": 1193
+   "rows": 1196
   },
   {
    "name": "teamups",
@@ -235,7 +235,7 @@
      "2026-10-13"
     ]
    ],
-   "runtime_ms": 4.6,
+   "runtime_ms": 4.0,
    "takeaway": "Most-patched: deadlock: Shiv (18 changes, 10 nerfs / 5 buffs); marvel-rivals: Gambit (11 changes, 7 nerfs / 1 buffs); overwatch: Vendetta (15 changes, 6 nerfs / 6 buffs)."
   },
   {
@@ -259,110 +259,110 @@
      "deadlock",
      "Assassin",
      "Haze",
-     54.14,
-     3100419.0
+     54.17,
+     3119712.0
     ],
     [
      "deadlock",
      "Assassin",
      "Lash",
-     51.5,
-     2369294.0
+     51.52,
+     2400091.0
     ],
     [
      "deadlock",
      "Assassin",
      "Drifter",
-     50.5,
-     3021758.0
+     50.53,
+     3047437.0
     ],
     [
      "deadlock",
      "Brawler",
      "Rat King",
-     54.83,
-     2753547.0
+     54.87,
+     2759611.0
     ],
     [
      "deadlock",
      "Brawler",
      "Victor",
-     53.34,
-     2149289.0
+     53.3,
+     2156040.0
     ],
     [
      "deadlock",
      "Brawler",
      "Abrams",
-     51.69,
-     2399878.0
+     51.68,
+     2417229.0
     ],
     [
      "deadlock",
      "Healer",
      "Paige",
-     56.41,
-     2103030.0
+     56.42,
+     2122697.0
     ],
     [
      "deadlock",
      "Healer",
      "Kelvin",
-     55.02,
-     1169657.0
+     54.87,
+     1169024.0
     ],
     [
      "deadlock",
      "Healer",
      "Ivy",
-     51.87,
-     1559813.0
+     51.8,
+     1565760.0
     ],
     [
      "deadlock",
      "Marksman",
      "Deadman Danny",
-     53.11,
-     1584758.0
+     53.03,
+     1574819.0
     ],
     [
      "deadlock",
      "Marksman",
      "Vindicta",
-     49.36,
-     2074530.0
+     49.35,
+     2085982.0
     ],
     [
      "deadlock",
      "Marksman",
      "Wraith",
-     49.13,
-     2256829.0
+     49.02,
+     2240845.0
     ],
     [
      "deadlock",
      "Mystic",
      "Graves",
-     57.19,
-     2978145.0
+     57.17,
+     2993695.0
     ],
     [
      "deadlock",
      "Mystic",
      "Seven",
-     55.63,
-     2508736.0
+     55.66,
+     2535782.0
     ],
     [
      "deadlock",
      "Mystic",
      "Lady Geist",
-     55.25,
-     2521358.0
+     55.23,
+     2540916.0
     ]
    ],
-   "runtime_ms": 14.3,
-   "takeaway": "Best 30-day win rate: deadlock: Graves (Mystic) at 57.2% over 2,978,145 games."
+   "runtime_ms": 10.6,
+   "takeaway": "Best 30-day win rate: deadlock: Graves (Mystic) at 57.2% over 2,993,695 games."
   },
   {
    "id": "03_patch_whiplash",
@@ -924,7 +924,7 @@
      16
     ]
    ],
-   "runtime_ms": 3.7,
+   "runtime_ms": 3.2,
    "takeaway": "91 reversals within 30 days (deadlock: 59, marvel-rivals: 21, overwatch: 11); 21 were reversed within a week."
   },
   {
@@ -1154,7 +1154,7 @@
      9.5
     ]
    ],
-   "runtime_ms": 4.3,
+   "runtime_ms": 3.8,
    "takeaway": "Players rose in the week after 61% of big patches (median change +2.1%). Biggest jump: marvel-rivals, Season 11: Doomsday balance update (+36.4%)."
   },
   {
@@ -1178,152 +1178,152 @@
      "deadlock",
      "Monday",
      1,
-     -6.7,
-     16
+     -6.5,
+     17
     ],
     [
      "deadlock",
      "Tuesday",
      2,
-     -6.5,
-     16
+     -6.2,
+     17
     ],
     [
      "deadlock",
      "Wednesday",
      3,
-     -2.1,
-     16
+     -2.3,
+     17
     ],
     [
      "deadlock",
      "Thursday",
      4,
-     -6.7,
-     16
+     -6.8,
+     17
     ],
     [
      "deadlock",
      "Friday",
      5,
      -2.0,
-     16
+     17
     ],
     [
      "deadlock",
      "Saturday",
      6,
-     10.4,
-     16
+     10.1,
+     17
     ],
     [
      "deadlock",
      "Sunday",
      7,
      13.6,
-     16
+     17
     ],
     [
      "marvel-rivals",
      "Monday",
      1,
-     1.8,
-     14
+     1.1,
+     15
     ],
     [
      "marvel-rivals",
      "Tuesday",
      2,
-     -4.5,
-     14
+     -5.0,
+     15
     ],
     [
      "marvel-rivals",
      "Wednesday",
      3,
-     -6.3,
-     14
+     -7.1,
+     15
     ],
     [
      "marvel-rivals",
      "Thursday",
      4,
-     -9.1,
-     14
+     -9.5,
+     15
     ],
     [
      "marvel-rivals",
      "Friday",
      5,
      2.3,
-     14
+     15
     ],
     [
      "marvel-rivals",
      "Saturday",
      6,
-     11.1,
-     14
+     11.0,
+     15
     ],
     [
      "marvel-rivals",
      "Sunday",
      7,
-     4.7,
-     14
+     7.1,
+     15
     ],
     [
      "overwatch",
      "Monday",
      1,
-     -1.1,
-     14
+     -2.1,
+     15
     ],
     [
      "overwatch",
      "Tuesday",
      2,
-     -4.0,
-     14
+     -4.7,
+     15
     ],
     [
      "overwatch",
      "Wednesday",
      3,
-     -6.6,
-     14
+     -7.2,
+     15
     ],
     [
      "overwatch",
      "Thursday",
      4,
      -9.8,
-     14
+     15
     ],
     [
      "overwatch",
      "Friday",
      5,
-     -1.9,
-     14
+     -1.2,
+     15
     ],
     [
      "overwatch",
      "Saturday",
      6,
-     11.5,
-     14
+     12.1,
+     15
     ],
     [
      "overwatch",
      "Sunday",
      7,
-     11.9,
-     14
+     12.8,
+     15
     ]
    ],
-   "runtime_ms": 4.0,
-   "takeaway": "deadlock: busiest Sunday (+14%), quietest Monday (-7%); marvel-rivals: busiest Saturday (+11%), quietest Thursday (-9%); overwatch: busiest Sunday (+12%), quietest Thursday (-10%)."
+   "runtime_ms": 3.7,
+   "takeaway": "deadlock: busiest Sunday (+14%), quietest Thursday (-7%); marvel-rivals: busiest Saturday (+11%), quietest Thursday (-10%); overwatch: busiest Sunday (+13%), quietest Thursday (-10%)."
   },
   {
    "id": "06_meta_concentration",
@@ -1341,16 +1341,8 @@
     "diversity_pct_of_roster",
     "top5_pick_share_pct"
    ],
-   "row_count": 15,
+   "row_count": 14,
    "rows": [
-    [
-     "deadlock",
-     "2025-10",
-     28.2,
-     32,
-     88.0,
-     27.0
-    ],
     [
      "deadlock",
      "2025-11",
@@ -1450,7 +1442,7 @@
     [
      "deadlock",
      "2026-11",
-     38.9,
+     38.8,
      44,
      88.3,
      18.0
@@ -1458,14 +1450,14 @@
     [
      "deadlock",
      "2026-12",
-     38.7,
+     38.6,
      44,
-     87.9,
+     87.8,
      18.4
     ]
    ],
-   "runtime_ms": 8.7,
-   "takeaway": "deadlock: effective heroes went from 28.2 (2025-10) to 38.7 (2026-12), while diversity relative to roster size moved from 88.0% to 87.9%, so the rise comes from new heroes being added, not from a more balanced meta."
+   "runtime_ms": 6.6,
+   "takeaway": "deadlock: effective heroes went from 28.0 (2025-11) to 38.6 (2026-12), while diversity relative to roster size moved from 87.5% to 87.8%, so the rise comes from new heroes being added, not from a more balanced meta."
   },
   {
    "id": "07_ban_vs_winrate",
@@ -1489,10 +1481,10 @@
     [
      "marvel-rivals",
      57,
-     0.07,
+     0.08,
      0.12,
      "Devil Dinosaur",
-     39.8,
+     39.9,
      "Phoenix, Gambit, Spider-Man, Emma Frost, Elsa Bloodstone, Winter Soldier, Namor"
     ],
     [
@@ -1505,8 +1497,8 @@
      null
     ]
    ],
-   "runtime_ms": 8.6,
-   "takeaway": "marvel-rivals: ban vs. win-rate correlation +0.07, most banned Devil Dinosaur (40%). overwatch: ban vs. win-rate correlation +nan, most banned Ana (0%). Bans track perception more than results."
+   "runtime_ms": 7.5,
+   "takeaway": "marvel-rivals: ban vs. win-rate correlation +0.08, most banned Devil Dinosaur (40%). overwatch: ban vs. win-rate correlation +nan, most banned Ana (0%). Bans track perception more than results."
   },
   {
    "id": "08_teamup_underused",
@@ -1533,137 +1525,137 @@
      "marvel-rivals",
      "Groot",
      "Bubble Buddies",
-     67.7,
-     52.8,
+     67.8,
+     53.2,
      "Wild Wall",
-     32.3,
-     62.9,
-     10.1
+     32.2,
+     63.2,
+     10.0
     ],
     [
      "marvel-rivals",
      "Rocket Raccoon",
      "Mammalian Bond",
-     62.3,
-     50.9,
+     62.2,
+     51.1,
      "Planet X Pals",
-     37.7,
+     37.8,
      59.3,
-     8.4
+     8.2
     ],
     [
      "marvel-rivals",
      "Mister Fantastic",
      "Clobberin' Research Dept.",
-     70.9,
-     54.4,
+     71.3,
+     54.0,
      "Fantastic Amplifier",
-     29.1,
+     28.8,
      61.5,
-     7.1
+     7.5
     ],
     [
      "marvel-rivals",
      "Cloak & Dagger",
      "Frozen Haven",
-     73.6,
-     45.6,
+     73.7,
+     45.5,
      "Oblivion Shroud",
-     26.4,
-     50.6,
-     5.0
-    ],
-    [
-     "marvel-rivals",
-     "Devil Dinosaur",
-     "Primal Punishment",
-     72.9,
-     50.2,
-     "Surf & Turf",
-     27.1,
-     54.3,
-     4.1
-    ],
-    [
-     "marvel-rivals",
-     "Captain America",
-     "Stars Aligned",
-     74.4,
-     53.3,
-     "Voltaic Union",
-     25.6,
-     57.2,
-     3.9
+     26.3,
+     50.1,
+     4.6
     ],
     [
      "marvel-rivals",
      "The Punisher",
      "Bestial Hunt",
-     60.5,
-     51.9,
+     60.3,
+     50.9,
      "Ammo Overload",
-     39.5,
-     55.2,
-     3.3
+     39.7,
+     55.4,
+     4.5
+    ],
+    [
+     "marvel-rivals",
+     "Devil Dinosaur",
+     "Primal Punishment",
+     72.8,
+     49.8,
+     "Surf & Turf",
+     27.2,
+     54.0,
+     4.2
+    ],
+    [
+     "marvel-rivals",
+     "Captain America",
+     "Stars Aligned",
+     74.5,
+     53.4,
+     "Voltaic Union",
+     25.5,
+     57.2,
+     3.8
+    ],
+    [
+     "marvel-rivals",
+     "Iron Fist",
+     "Iron & Stone",
+     71.2,
+     53.1,
+     "Kumiho Palm",
+     28.8,
+     56.5,
+     3.4
     ],
     [
      "marvel-rivals",
      "Jeff The Land Shark",
      "Mr. Pool's Interdimensional Toy Box",
      85.8,
-     50.1,
+     50.0,
      "Guardian of the Deep",
      14.2,
      53.3,
-     3.2
-    ],
-    [
-     "marvel-rivals",
-     "Iron Fist",
-     "Iron & Stone",
-     71.1,
-     53.3,
-     "Kumiho Palm",
-     28.9,
-     56.4,
-     3.1
+     3.3
     ],
     [
      "marvel-rivals",
      "Adam Warlock",
      "Flawless Design",
      88.6,
-     64.6,
+     64.9,
      "Cosmic Cyclone",
      11.4,
-     67.6,
-     3.0
-    ],
-    [
-     "marvel-rivals",
-     "Luna Snow",
-     "Atlas Bond",
-     62.8,
-     50.9,
-     "Duality Dance",
-     37.2,
-     52.6,
-     1.7
+     67.2,
+     2.3
     ],
     [
      "marvel-rivals",
      "White Fox",
      "Lucky Loan",
-     73.5,
-     51.1,
+     73.4,
+     51.3,
      "Psionic Fox",
-     26.5,
+     26.6,
+     53.1,
+     1.8
+    ],
+    [
+     "marvel-rivals",
+     "Luna Snow",
+     "Atlas Bond",
+     62.6,
+     51.0,
+     "Duality Dance",
+     37.4,
      52.7,
-     1.6
+     1.7
     ]
    ],
-   "runtime_ms": 5.5,
-   "takeaway": "marvel-rivals: 12 heroes have an underused loadout that wins more often; biggest gap is Groot's Wild Wall (32% usage), which wins +10.1 pts more than Bubble Buddies."
+   "runtime_ms": 4.5,
+   "takeaway": "marvel-rivals: 12 heroes have an underused loadout that wins more often; biggest gap is Groot's Wild Wall (32% usage), which wins +10.0 pts more than Bubble Buddies."
   },
   {
    "id": "09_matchup_consistency",
@@ -1686,14 +1678,14 @@
     [
      "deadlock",
      946,
-     0.006,
+     0.005,
      0.02,
      946,
      0
     ]
    ],
-   "runtime_ms": 3.2,
-   "takeaway": "deadlock: PASS, 946 matchup pairs, average deviation 0.006 pts, max 0.02 pts, 0 outside a 0.5-pt tolerance."
+   "runtime_ms": 3.5,
+   "takeaway": "deadlock: PASS, 946 matchup pairs, average deviation 0.005 pts, max 0.02 pts, 0 outside a 0.5-pt tolerance."
   },
   {
    "id": "10_week_over_week_movers",
@@ -1719,105 +1711,105 @@
      "deadlock",
      "riser",
      "Mirage",
-     42.81,
-     45.04,
-     2.23,
-     189880.0,
+     43.24,
+     45.06,
+     1.82,
+     189528.0,
      "no patch: moved on its own"
     ],
     [
      "deadlock",
      "riser",
      "Calico",
-     47.77,
-     49.61,
-     1.84,
-     295950.0,
-     "no patch: moved on its own"
-    ],
-    [
-     "deadlock",
-     "riser",
-     "Warden",
-     51.18,
-     52.97,
-     1.79,
-     405905.0,
+     48.18,
+     49.66,
+     1.48,
+     302338.0,
      "no patch: moved on its own"
     ],
     [
      "deadlock",
      "riser",
      "Drifter",
-     50.09,
-     51.79,
-     1.7,
-     664129.0,
+     50.41,
+     51.78,
+     1.37,
+     668616.0,
+     "no patch: moved on its own"
+    ],
+    [
+     "deadlock",
+     "riser",
+     "Vyper",
+     46.54,
+     47.69,
+     1.15,
+     236970.0,
      "no patch: moved on its own"
     ],
     [
      "deadlock",
      "riser",
      "Celeste",
-     47.46,
-     48.75,
-     1.28,
-     490885.0,
+     47.71,
+     48.78,
+     1.07,
+     493909.0,
      "no patch: moved on its own"
     ],
     [
      "deadlock",
      "faller",
      "Holliday",
-     49.16,
-     47.08,
-     -2.08,
-     326025.0,
-     "no patch: moved on its own"
-    ],
-    [
-     "deadlock",
-     "faller",
-     "Wraith",
-     49.13,
-     46.11,
-     -3.02,
-     343066.0,
+     48.88,
+     47.09,
+     -1.79,
+     320163.0,
      "no patch: moved on its own"
     ],
     [
      "deadlock",
      "faller",
      "Baba",
-     55.35,
-     52.15,
-     -3.2,
-     111750.0,
+     54.7,
+     52.62,
+     -2.08,
+     111947.0,
+     "no patch: moved on its own"
+    ],
+    [
+     "deadlock",
+     "faller",
+     "Wraith",
+     48.56,
+     46.27,
+     -2.29,
+     337231.0,
      "no patch: moved on its own"
     ],
     [
      "deadlock",
      "faller",
      "Lady Geist",
-     56.02,
-     52.16,
-     -3.86,
-     415986.0,
+     55.38,
+     52.32,
+     -3.06,
+     404622.0,
      "no patch: moved on its own"
     ],
     [
      "deadlock",
      "faller",
      "Kelvin",
-     56.08,
-     51.13,
-     -4.95,
-     204437.0,
+     55.73,
+     50.15,
+     -5.58,
+     190539.0,
      "no patch: moved on its own"
     ]
    ],
-   "runtime_ms": 7.3,
-   "takeaway": "deadlock: top riser Mirage (+2.23 pts); 10 of 10 movers had no patch in the window. Moves of about ±1 point are within normal weekly noise (see the Patch impact analysis)."
+   "runtime_ms": 6.5,
+   "takeaway": "deadlock: top riser Mirage (+1.82 pts); 10 of 10 movers had no patch in the window. Moves of about ±1 point are within normal weekly noise (see the Patch impact analysis)."
   },
   {
    "id": "11_player_cannibalization",
@@ -1926,7 +1918,7 @@
      "An ordinary month for Overwatch"
     ]
    ],
-   "runtime_ms": 9.2,
+   "runtime_ms": 7.5,
    "takeaway": "Marvel Rivals → Overwatch: Overwatch fell 17.6% in the 3 months after launch (worse than 85% of its other 3-month stretches) and was still 19.7% lower in months 4–6. Suggestive of a pull, not proof; during Deadlock's 3 biggest surges, Overwatch fell in 1 and had an unusually weak month in 0; during Deadlock's 3 biggest surges, Marvel Rivals fell in 3 and had an unusually weak month in 1; no pair of games' monthly changes correlates beyond noise."
   }
  ]
