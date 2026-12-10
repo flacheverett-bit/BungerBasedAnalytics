@@ -1,6 +1,6 @@
 {
   "game": "overwatch",
-  "updated": "2026-12-09T08:28:41Z",
+  "updated": "2026-12-10T08:43:04Z",
   "share_label": "Pick shares among pro players in OWCS matches",
   "sources": {
     "perks": "OverFast API (Blizzard hero data)",
@@ -1549,7 +1549,7 @@
           "name": "Multi-Ball",
           "description": "Press Q within 5 seconds after using Minefield to deploy 7 additional mines.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/e542dc40c07eeb35f2c0c4c01e30357c408a8d343c14d6b177e6a904644a2a18.png",
-          "share": 9.0
+          "share": null
         }
       ],
       "major": [
@@ -1563,7 +1563,7 @@
           "name": "Steamroller",
           "description": "Roll impacts deal 125% more damage to Tanks.",
           "icon": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/61ba1ca38638f3d83c7feaf3370ae8040c72bc49e77bad42a311d36031363155.png",
-          "share": 91.0
+          "share": 98.0
         }
       ]
     },
