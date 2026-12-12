@@ -1,118 +1,119 @@
 game,hero,loadout,partner,usage_share,games_gm,wr_with_partner,wr_delta_all
-marvel-rivals,Adam Warlock,Flawless Design,Ultron,89.0,17266.0,65.2,12.0
-marvel-rivals,Adam Warlock,Cosmic Cyclone,Storm,11.0,2141.0,64.7,11.5
-marvel-rivals,Angela,Odin's Unacknowledged,Loki,76.7,29920.0,57.9,5.3
-marvel-rivals,Angela,Asgardians of the Galaxy,Star-Lord,23.3,9107.0,56.2,3.6
-marvel-rivals,Black Cat,Binding Ties,Spider-Man,99.5,13603.0,49.7,1.9
-marvel-rivals,Black Cat,Feline Alliance,Black Panther,0.5,68.0,45.1,-2.7
-marvel-rivals,Black Panther,Damisa-Yao,Storm,99.6,20797.0,61.8,13.4
-marvel-rivals,Black Panther,Dimensional Shortcut,Magik,0.4,77.0,53.2,4.9
-marvel-rivals,Black Widow,Burning Bullets,Phoenix,88.8,25056.0,47.5,1.6
-marvel-rivals,Black Widow,Allied Agents,Hawkeye,11.3,3176.0,47.5,1.5
-marvel-rivals,Blade,Bleed for Battle,Captain America,56.9,7007.0,59.2,9.6
-marvel-rivals,Blade,Blade of Khonshu,Moon Knight,43.1,5305.0,54.1,4.5
-marvel-rivals,Captain America,Stars Aligned,Winter Soldier,73.9,12954.0,53.8,1.1
-marvel-rivals,Captain America,Voltaic Union,Thor,26.1,4574.0,57.1,4.3
-marvel-rivals,Cloak & Dagger,Frozen Haven,Luna Snow,74.4,54424.0,45.4,-0.3
-marvel-rivals,Cloak & Dagger,Oblivion Shroud,The Hood,25.6,18746.0,49.9,4.2
-marvel-rivals,Cyclops,Slim and Red,Phoenix,98.5,44832.0,49.2,4.1
-marvel-rivals,Cyclops,Kinetic Kin,Gambit,1.5,691.0,45.9,0.8
-marvel-rivals,Daredevil,Devilish Affair,Black Widow,99.4,40161.0,56.5,4.4
-marvel-rivals,Daredevil,Comprehensive Defense,Iron Fist,0.6,242.0,54.6,2.5
-marvel-rivals,Deadpool (Duelist),"""Hel-Yeah, Honey""",Hela,54.1,18695.0,51.4,4.4
-marvel-rivals,Deadpool (Duelist),Gumbo Chimichangas,Gambit,45.9,15858.0,49.8,2.8
-marvel-rivals,Deadpool (Strategist),"""Hel-Yeah, Honey""",Hela,54.1,18695.0,51.4,4.4
-marvel-rivals,Deadpool (Strategist),Gumbo Chimichangas,Gambit,45.9,15858.0,49.8,2.8
-marvel-rivals,Deadpool (Vanguard),"""Hel-Yeah, Honey""",Hela,54.1,18695.0,51.4,4.4
-marvel-rivals,Deadpool (Vanguard),Gumbo Chimichangas,Gambit,45.9,15858.0,49.8,2.8
-marvel-rivals,Devil Dinosaur,Primal Punishment,The Punisher,72.5,21209.0,50.2,-1.5
-marvel-rivals,Devil Dinosaur,Surf & Turf,Jeff the Land Shark,27.5,8056.0,53.5,1.8
-marvel-rivals,Doctor Strange,Gamma Maelstrom,Hulk,50.5,68678.0,59.1,7.3
-marvel-rivals,Doctor Strange,Psionic Vortex,Invisible Woman,49.5,67256.0,53.7,2.0
-marvel-rivals,Elsa Bloodstone,Prehistoric Trap,Devil Dinosaur,95.0,36665.0,52.4,7.1
-marvel-rivals,Elsa Bloodstone,Loudmouth Mercs,Deadpool,5.0,1946.0,47.2,1.9
-marvel-rivals,Emma Frost,Spirit Breaker,Mantis,62.0,66659.0,59.8,12.4
-marvel-rivals,Emma Frost,Iced Out Diamond,Luna Snow,38.0,40822.0,49.4,1.9
-marvel-rivals,Gambit,Favorable Odds,Magneto,98.0,92570.0,48.8,1.5
-marvel-rivals,Gambit,Sparkling Staff,Jubilee,2.0,1906.0,49.8,2.5
-marvel-rivals,Gorr,Ragnarok,Hela,89.4,21160.0,,
-marvel-rivals,Gorr,Hive Mind,Venom,10.6,2518.0,59.8,4.4
+marvel-rivals,Adam Warlock,Flawless Design,Ultron,92.1,676.0,65.2,12.0
+marvel-rivals,Adam Warlock,Cosmic Cyclone,Storm,7.9,58.0,64.7,11.5
+marvel-rivals,Angela,Odin's Unacknowledged,Loki,74.7,622.0,57.9,5.3
+marvel-rivals,Angela,Asgardians of the Galaxy,Star-Lord,25.3,211.0,56.2,3.6
+marvel-rivals,Black Cat,Binding Ties,Spider-Man,100.0,861.0,49.7,1.9
+marvel-rivals,Black Cat,Feline Alliance,Black Panther,,,45.1,-2.7
+marvel-rivals,Black Panther,Damisa-Yao,Storm,99.5,789.0,61.8,13.4
+marvel-rivals,Black Panther,Dimensional Shortcut,Magik,0.5,4.0,53.2,4.9
+marvel-rivals,Black Widow,Burning Bullets,Phoenix,91.6,1141.0,47.5,1.6
+marvel-rivals,Black Widow,Allied Agents,Hawkeye,8.4,105.0,47.5,1.5
+marvel-rivals,Blade,Bleed for Battle,Captain America,64.2,705.0,59.2,9.6
+marvel-rivals,Blade,Blade of Khonshu,Moon Knight,35.9,394.0,54.1,4.5
+marvel-rivals,Captain America,Voltaic Union,Thor,64.2,576.0,57.1,4.3
+marvel-rivals,Captain America,Stars Aligned,Winter Soldier,35.8,321.0,53.8,1.1
+marvel-rivals,Cloak & Dagger,Frozen Haven,Luna Snow,75.1,2487.0,45.4,-0.3
+marvel-rivals,Cloak & Dagger,Oblivion Shroud,The Hood,24.9,824.0,49.9,4.2
+marvel-rivals,Cyclops,Slim and Red,Phoenix,90.9,1193.0,49.2,4.1
+marvel-rivals,Cyclops,Kinetic Kin,Gambit,9.1,120.0,45.9,0.8
+marvel-rivals,Daredevil,Devilish Affair,Black Widow,99.8,1065.0,56.5,4.4
+marvel-rivals,Daredevil,Comprehensive Defense,Iron Fist,0.2,2.0,54.6,2.5
+marvel-rivals,Deadpool (Duelist),"""Hel-Yeah, Honey""",Hela,56.8,935.0,51.4,4.4
+marvel-rivals,Deadpool (Duelist),Gumbo Chimichangas,Gambit,43.2,711.0,49.8,2.8
+marvel-rivals,Deadpool (Strategist),"""Hel-Yeah, Honey""",Hela,56.8,935.0,51.4,4.4
+marvel-rivals,Deadpool (Strategist),Gumbo Chimichangas,Gambit,43.2,711.0,49.8,2.8
+marvel-rivals,Deadpool (Vanguard),"""Hel-Yeah, Honey""",Hela,56.8,935.0,51.4,4.4
+marvel-rivals,Deadpool (Vanguard),Gumbo Chimichangas,Gambit,43.2,711.0,49.8,2.8
+marvel-rivals,Devil Dinosaur,Primal Punishment,The Punisher,68.8,410.0,50.2,-1.5
+marvel-rivals,Devil Dinosaur,Surf & Turf,Jeff the Land Shark,31.2,186.0,53.5,1.8
+marvel-rivals,Doctor Strange,Psionic Vortex,Invisible Woman,53.8,1852.0,53.7,2.0
+marvel-rivals,Doctor Strange,Gamma Maelstrom,Hulk,46.2,1588.0,59.1,7.3
+marvel-rivals,Elsa Bloodstone,Prehistoric Trap,Devil Dinosaur,88.6,996.0,52.4,7.1
+marvel-rivals,Elsa Bloodstone,Loudmouth Mercs,Deadpool,11.4,128.0,47.2,1.9
+marvel-rivals,Emma Frost,Spirit Breaker,Mantis,62.6,1638.0,59.8,12.4
+marvel-rivals,Emma Frost,Iced Out Diamond,Luna Snow,37.4,980.0,49.4,1.9
+marvel-rivals,Gambit,Favorable Odds,Magneto,89.3,2441.0,48.8,1.5
+marvel-rivals,Gambit,Sparkling Staff,Jubilee,10.7,292.0,49.8,2.5
+marvel-rivals,Gorr,Ragnarok,Hela,90.2,778.0,,
+marvel-rivals,Gorr,Hive Mind,Venom,9.8,85.0,59.8,4.4
 marvel-rivals,Gorr,Ragnarök,Hela,,,62.6,7.1
-marvel-rivals,Groot,Bubble Buddies,Jeff the Land Shark,68.0,24230.0,52.5,0.6
-marvel-rivals,Groot,Wild Wall,Mantis,31.9,11377.0,62.9,11.0
-marvel-rivals,Hawkeye,Senbonzakura Strike,Psylocke,72.7,9777.0,51.8,4.3
-marvel-rivals,Hawkeye,Moonlit Slash,Cloak & Dagger,27.3,3668.0,49.5,1.9
-marvel-rivals,Hela,Hel Tendrils,Venom,90.6,81564.0,56.8,5.8
-marvel-rivals,Hela,Deep Wrath,Namor,9.4,8465.0,49.0,-2.0
-marvel-rivals,Hulk,Savage Slam,Captain America,90.8,61249.0,60.7,6.8
-marvel-rivals,Hulk,Gamma Fastball,Wolverine,9.2,6194.0,52.3,-1.6
-marvel-rivals,Human Torch,Fiery Sparks,Jubilee,98.4,13733.0,57.9,6.7
-marvel-rivals,Human Torch,Storming Ignition,Storm,1.6,225.0,57.3,6.1
-marvel-rivals,Invisible Woman,United Siblings,Human Torch,93.3,177699.0,56.1,6.9
-marvel-rivals,Invisible Woman,First Family,Mister Fantastic,6.7,12739.0,55.6,6.5
-marvel-rivals,Iron Fist,Iron & Stone,The Thing,71.6,26606.0,51.7,1.0
-marvel-rivals,Iron Fist,Kumiho Palm,White Fox,28.4,10533.0,56.0,5.4
-marvel-rivals,Iron Man,Thunder Overdrive,Thor,90.1,9046.0,59.4,8.9
-marvel-rivals,Iron Man,Gamma Charge,Hulk,9.9,997.0,58.9,8.4
-marvel-rivals,Jeff The Land Shark,Mr. Pool's Interdimensional Toy Box,Deadpool,86.0,43915.0,49.9,2.4
-marvel-rivals,Jeff The Land Shark,Guardian of the Deep,Venom,14.0,7155.0,53.9,6.4
-marvel-rivals,Jubilee,Hellfire Sparks,The Hood,97.1,65027.0,54.0,3.8
-marvel-rivals,Jubilee,Vampiric Kin,Blade,2.9,1930.0,53.2,3.0
-marvel-rivals,Loki,Vibrant Vitality,Mantis,75.9,22224.0,63.8,12.9
-marvel-rivals,Loki,Villain's Illusion,Hela,24.1,7068.0,55.8,4.9
-marvel-rivals,Luna Snow,Atlas Bond,White Fox,62.4,71225.0,51.5,4.7
-marvel-rivals,Luna Snow,Duality Dance,Adam Warlock,37.6,43008.0,52.4,5.6
-marvel-rivals,Magik,Chain of Cyttorak,Doctor Strange,74.1,23577.0,59.5,4.3
-marvel-rivals,Magik,Void Pentagram,The Hood,25.9,8240.0,59.0,3.8
-marvel-rivals,Magneto,Metallic Chaos,Scarlet Witch,87.1,116927.0,50.7,3.2
-marvel-rivals,Magneto,Magnetic Resonance,Emma Frost,12.9,17310.0,47.6,0.1
-marvel-rivals,Mantis,Star Blossom,Star-Lord,75.9,27576.0,63.4,6.7
-marvel-rivals,Mantis,Vitality Pact,Adam Warlock,24.1,8737.0,62.2,5.5
-marvel-rivals,Mister Fantastic,Clobberin' Research Dept.,The Thing,70.7,14372.0,54.7,1.6
-marvel-rivals,Mister Fantastic,Fantastic Amplifier,Rocket Raccoon,29.3,5967.0,60.2,7.0
-marvel-rivals,Moon Knight,Luminous Moon,Cloak & Dagger,85.2,13594.0,48.0,1.2
-marvel-rivals,Moon Knight,Blood Moon,Elsa Bloodstone,14.8,2358.0,44.1,-2.7
-marvel-rivals,Namor,Gamma Monstro,Hulk,57.2,26471.0,53.9,8.0
-marvel-rivals,Namor,Chilling Charisma,Luna Snow,42.8,19815.0,47.6,1.7
-marvel-rivals,Nightcrawler,Demon Disciple,Magik,89.2,98375.0,58.3,9.2
-marvel-rivals,Nightcrawler,Protective Siblings,Rogue,10.8,11911.0,53.8,4.7
-marvel-rivals,Peni Parker,Rocket Network,Rocket Raccoon,59.7,9967.0,69.1,9.3
-marvel-rivals,Peni Parker,Vibranium Mech,Black Panther,40.3,6721.0,64.2,4.4
-marvel-rivals,Phoenix,Circle of Life,Hela,98.5,44653.0,51.6,6.0
-marvel-rivals,Phoenix,Telekinetic Beatdown,Rogue,1.5,683.0,51.3,5.7
-marvel-rivals,Psylocke,Mental Projection,Emma Frost,68.4,37141.0,52.4,2.2
-marvel-rivals,Psylocke,Light & Dark Darts,Cloak & Dagger,31.6,17171.0,50.2,-0.1
-marvel-rivals,Rocket Raccoon,Mammalian Bond,Squirrel Girl,62.5,44634.0,49.5,-6.0
-marvel-rivals,Rocket Raccoon,Planet X Pals,Groot,37.5,26818.0,58.2,2.8
-marvel-rivals,Rogue,Mr. & Mrs. X,Gambit,66.9,40790.0,,
-marvel-rivals,Rogue,Explosive Entanglement,Magneto,33.1,20199.0,,
-marvel-rivals,Scarlet Witch,Hex Fireworks,Jubilee,71.7,22463.0,54.6,4.2
-marvel-rivals,Scarlet Witch,Sorcerers Supreme,Doctor Strange,28.3,8859.0,54.0,3.5
-marvel-rivals,Spider-Man,Parker Power-Up,Peni Parker,64.4,49962.0,64.8,15.4
-marvel-rivals,Spider-Man,Symbiote Bond,Venom,35.6,27644.0,55.1,5.7
-marvel-rivals,Squirrel Girl,Squirrel Missile,Iron Man,65.5,4680.0,54.9,12.7
-marvel-rivals,Squirrel Girl,ESU Alumnus,Spider-Man,34.5,2469.0,48.8,6.7
-marvel-rivals,Star-Lord,Flora Munitions,Groot,85.2,20292.0,58.0,8.6
-marvel-rivals,Star-Lord,Star-Soul,Adam Warlock,14.8,3540.0,57.2,7.8
-marvel-rivals,Storm,Jaws of Fate,Jeff the Land Shark,76.5,8679.0,60.4,4.6
-marvel-rivals,Storm,Gods of Thunder,Thor,23.5,2666.0,60.6,4.8
-marvel-rivals,The Hood,New Moon's Shadow,Moon Knight,78.0,54708.0,51.1,1.5
-marvel-rivals,The Hood,Chaos Collision,Scarlet Witch,22.0,15397.0,52.8,3.2
-marvel-rivals,The Punisher,Bestial Hunt,Daredevil,60.4,21986.0,51.3,7.0
-marvel-rivals,The Punisher,Ammo Overload,Rocket Raccoon,39.6,14417.0,55.6,11.3
-marvel-rivals,The Thing,Two-in-One,Human Torch,60.5,17928.0,,
-marvel-rivals,The Thing,Unbreakable Forces,Invisible Woman,39.5,11698.0,,
-marvel-rivals,Thor,Ragnarok Rebirth,Hela,70.7,34586.0,56.7,4.3
-marvel-rivals,Thor,Divine Armory,Angela,29.3,14340.0,58.9,6.6
-marvel-rivals,Ultron,SP//DR Sync,Peni Parker,90.0,14963.0,,
-marvel-rivals,Ultron,Stark Protocol,Iron Man,10.0,1670.0,60.9,3.8
+marvel-rivals,Groot,Bubble Buddies,Jeff the Land Shark,63.7,566.0,52.5,0.6
+marvel-rivals,Groot,Wild Wall,Mantis,36.3,322.0,62.9,11.0
+marvel-rivals,Hawkeye,Senbonzakura Strike,Psylocke,68.7,310.0,51.8,4.3
+marvel-rivals,Hawkeye,Moonlit Slash,Cloak & Dagger,31.3,141.0,49.5,1.9
+marvel-rivals,Hela,Hel Tendrils,Venom,88.3,2102.0,56.8,5.8
+marvel-rivals,Hela,Deep Wrath,Namor,11.7,278.0,49.0,-2.0
+marvel-rivals,Hulk,Savage Slam,Captain America,92.3,1605.0,60.7,6.8
+marvel-rivals,Hulk,Gamma Fastball,Wolverine,7.7,134.0,52.3,-1.6
+marvel-rivals,Human Torch,Fiery Sparks,Jubilee,97.8,444.0,57.9,6.7
+marvel-rivals,Human Torch,Storming Ignition,Storm,2.2,10.0,57.3,6.1
+marvel-rivals,Invisible Woman,United Siblings,Human Torch,93.0,5635.0,56.1,6.9
+marvel-rivals,Invisible Woman,First Family,Mister Fantastic,7.0,425.0,55.6,6.5
+marvel-rivals,Iron Fist,Iron & Stone,The Thing,69.5,880.0,51.7,1.0
+marvel-rivals,Iron Fist,Kumiho Palm,White Fox,30.5,386.0,56.0,5.4
+marvel-rivals,Iron Man,Thunder Overdrive,Thor,89.6,335.0,59.4,8.9
+marvel-rivals,Iron Man,Gamma Charge,Hulk,10.4,39.0,58.9,8.4
+marvel-rivals,Jeff The Land Shark,Mr. Pool's Interdimensional Toy Box,Deadpool,86.6,1668.0,49.9,2.4
+marvel-rivals,Jeff The Land Shark,Guardian of the Deep,Venom,13.4,258.0,53.9,6.4
+marvel-rivals,Jubilee,Hellfire Sparks,The Hood,96.0,2640.0,54.0,3.8
+marvel-rivals,Jubilee,Vampiric Kin,Blade,4.0,109.0,53.2,3.0
+marvel-rivals,Loki,Vibrant Vitality,Mantis,80.2,698.0,63.8,12.9
+marvel-rivals,Loki,Villain's Illusion,Hela,19.8,172.0,55.8,4.9
+marvel-rivals,Luna Snow,Atlas Bond,White Fox,64.0,2569.0,51.5,4.7
+marvel-rivals,Luna Snow,Duality Dance,Adam Warlock,36.0,1443.0,52.4,5.6
+marvel-rivals,Magik,Chain of Cyttorak,Doctor Strange,74.2,671.0,59.5,4.3
+marvel-rivals,Magik,Void Pentagram,The Hood,25.8,233.0,59.0,3.8
+marvel-rivals,Magneto,Metallic Chaos,Scarlet Witch,88.4,2962.0,50.7,3.2
+marvel-rivals,Magneto,Magnetic Resonance,Emma Frost,11.6,389.0,47.6,0.1
+marvel-rivals,Mantis,Star Blossom,Star-Lord,67.4,714.0,63.4,6.7
+marvel-rivals,Mantis,Vitality Pact,Adam Warlock,32.6,345.0,62.2,5.5
+marvel-rivals,Mister Fantastic,Fantastic Amplifier,Rocket Raccoon,66.1,288.0,60.2,7.0
+marvel-rivals,Mister Fantastic,Clobberin' Research Dept.,The Thing,33.9,148.0,54.7,1.6
+marvel-rivals,Moon Knight,Luminous Moon,Cloak & Dagger,83.9,506.0,48.0,1.2
+marvel-rivals,Moon Knight,Blood Moon,Elsa Bloodstone,16.1,97.0,44.1,-2.7
+marvel-rivals,Namor,Gamma Monstro,Hulk,58.5,858.0,53.9,8.0
+marvel-rivals,Namor,Chilling Charisma,Luna Snow,41.5,608.0,47.6,1.7
+marvel-rivals,Nightcrawler,Hope & Soul,Magik,93.1,2874.0,,
+marvel-rivals,Nightcrawler,Protective Siblings,Rogue,6.9,212.0,53.8,4.7
+marvel-rivals,Nightcrawler,Demon Disciple,Magik,,,58.3,9.2
+marvel-rivals,Peni Parker,Rocket Network,Rocket Raccoon,65.2,202.0,69.1,9.3
+marvel-rivals,Peni Parker,Vibranium Mech,Black Panther,34.8,108.0,64.2,4.4
+marvel-rivals,Phoenix,Circle of Life,Hela,97.5,1154.0,51.6,6.0
+marvel-rivals,Phoenix,Telekinetic Beatdown,Rogue,2.5,30.0,51.3,5.7
+marvel-rivals,Psylocke,Mental Projection,Emma Frost,56.9,843.0,52.4,2.2
+marvel-rivals,Psylocke,Light & Dark Darts,Cloak & Dagger,43.1,639.0,50.2,-0.1
+marvel-rivals,Rocket Raccoon,Mammalian Bond,Squirrel Girl,61.7,1490.0,49.5,-6.0
+marvel-rivals,Rocket Raccoon,Planet X Pals,Groot,38.3,924.0,58.2,2.8
+marvel-rivals,Rogue,Mr. & Mrs. X,Gambit,63.1,923.0,,
+marvel-rivals,Rogue,Explosive Entanglement,Magneto,36.9,539.0,,
+marvel-rivals,Scarlet Witch,Hex Fireworks,Jubilee,74.6,827.0,54.6,4.2
+marvel-rivals,Scarlet Witch,Sorcerers Supreme,Doctor Strange,25.4,282.0,54.0,3.5
+marvel-rivals,Spider-Man,Parker Power-Up,Peni Parker,73.1,1961.0,64.8,15.4
+marvel-rivals,Spider-Man,Symbiote Bond,Venom,26.9,720.0,55.1,5.7
+marvel-rivals,Squirrel Girl,Squirrel Missile,Iron Man,68.5,126.0,54.9,12.7
+marvel-rivals,Squirrel Girl,ESU Alumnus,Spider-Man,31.5,58.0,48.8,6.7
+marvel-rivals,Star-Lord,Flora Munitions,Groot,77.0,1724.0,58.0,8.6
+marvel-rivals,Star-Lord,Star-Soul,Adam Warlock,23.0,516.0,57.2,7.8
+marvel-rivals,Storm,Jaws of Fate,Jeff the Land Shark,79.0,315.0,60.4,4.6
+marvel-rivals,Storm,Gods of Thunder,Thor,21.1,84.0,60.6,4.8
+marvel-rivals,The Hood,New Moon's Shadow,Moon Knight,72.4,1286.0,51.1,1.5
+marvel-rivals,The Hood,Chaos Collision,Scarlet Witch,27.6,491.0,52.8,3.2
+marvel-rivals,The Punisher,Bestial Hunt,Daredevil,72.4,1500.0,51.3,7.0
+marvel-rivals,The Punisher,Ammo Overload,Rocket Raccoon,27.6,572.0,55.6,11.3
+marvel-rivals,The Thing,Two-in-One,Human Torch,57.7,413.0,,
+marvel-rivals,The Thing,Unbreakable Forces,Invisible Woman,42.3,303.0,,
+marvel-rivals,Thor,Ragnarok Rebirth,Hela,72.2,982.0,56.7,4.3
+marvel-rivals,Thor,Divine Armory,Angela,27.9,379.0,58.9,6.6
+marvel-rivals,Ultron,SP//DR Sync,Peni Parker,89.6,515.0,,
+marvel-rivals,Ultron,Stark Protocol,Iron Man,10.4,60.0,60.9,3.8
 marvel-rivals,Ultron,SP//dr Sync,Peni Parker,,,69.6,12.5
-marvel-rivals,Venom,Abyssal Flames,Phoenix,62.7,34775.0,,
-marvel-rivals,Venom,Blood Leech,Blade,37.3,20695.0,54.5,3.7
+marvel-rivals,Venom,Abyssal Flames,Phoenix,59.9,812.0,,
+marvel-rivals,Venom,Blood Leech,Blade,40.1,544.0,54.5,3.7
 marvel-rivals,Venom,Abyssal Flame,Phoenix,,,52.3,1.4
-marvel-rivals,White Fox,Lucky Loan,Black Cat,73.2,38259.0,51.0,3.2
-marvel-rivals,White Fox,Psionic Fox,Psylocke,26.8,13980.0,52.2,4.3
-marvel-rivals,Winter Soldier,Expert Instinct,Elsa Bloodstone,81.5,100952.0,46.9,0.2
-marvel-rivals,Winter Soldier,Timeless Veterans,The Punisher,18.5,22883.0,45.5,-1.2
-marvel-rivals,Wolverine,Pair of Threes,Gambit,96.3,20539.0,48.8,2.8
-marvel-rivals,Wolverine,Blast Slash,Cyclops,3.7,788.0,46.9,0.8
+marvel-rivals,White Fox,Lucky Loan,Black Cat,72.5,1940.0,51.0,3.2
+marvel-rivals,White Fox,Psionic Fox,Psylocke,27.5,737.0,52.2,4.3
+marvel-rivals,Winter Soldier,Expert Instinct,Elsa Bloodstone,69.2,2417.0,46.9,0.2
+marvel-rivals,Winter Soldier,Timeless Veterans,The Punisher,30.8,1074.0,45.5,-1.2
+marvel-rivals,Wolverine,Pair of Threes,Gambit,97.2,694.0,48.8,2.8
+marvel-rivals,Wolverine,Blast Slash,Cyclops,2.8,20.0,46.9,0.8
