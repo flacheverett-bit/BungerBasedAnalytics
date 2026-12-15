@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-14T09:04:44Z",
+ "generated": "2026-12-15T08:33:57Z",
  "summary": {
-  "PASS": 288,
+  "PASS": 296,
   "WARN": 0,
   "FAIL": 2,
   "INFO": 0
@@ -124,14 +124,14 @@
    "area": "heroes",
    "check": "latest day not a partial/empty bucket",
    "status": "PASS",
-   "detail": "latest 166,765 vs 7-day avg 214,197"
+   "detail": "latest 145,037 vs 7-day avg 212,279"
   },
   {
    "game": "deadlock",
    "area": "players",
    "check": "dates unique and sorted",
    "status": "PASS",
-   "detail": "934 days"
+   "detail": "935 days"
   },
   {
    "game": "deadlock",
@@ -159,7 +159,7 @@
    "area": "players",
    "check": "live reading within 3 hours",
    "status": "PASS",
-   "detail": "0.7 h old"
+   "detail": "1.8 h old"
   },
   {
    "game": "deadlock",
@@ -278,7 +278,7 @@
    "area": "heroes",
    "check": "dates sorted and unique",
    "status": "PASS",
-   "detail": "25 dates"
+   "detail": "26 dates"
   },
   {
    "game": "overwatch",
@@ -1017,10 +1017,38 @@
   },
   {
    "game": "overwatch",
+   "area": "heroes",
+   "check": "2026-12-15: win rates plausible (25-75%)",
+   "status": "PASS",
+   "detail": "55 heroes"
+  },
+  {
+   "game": "overwatch",
+   "area": "heroes",
+   "check": "2026-12-15: rates within 0-100%",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "game": "overwatch",
+   "area": "heroes",
+   "check": "2026-12-15: pick-weighted win rate ~50%",
+   "status": "PASS",
+   "detail": "49.50%"
+  },
+  {
+   "game": "overwatch",
+   "area": "heroes",
+   "check": "2026-12-15: pick rates sum to players per match",
+   "status": "PASS",
+   "detail": "sum 500% vs expected 500%"
+  },
+  {
+   "game": "overwatch",
    "area": "players",
    "check": "dates unique and sorted",
    "status": "PASS",
-   "detail": "151 days"
+   "detail": "152 days"
   },
   {
    "game": "overwatch",
@@ -1048,7 +1076,7 @@
    "area": "players",
    "check": "live reading within 3 hours",
    "status": "PASS",
-   "detail": "0.7 h old"
+   "detail": "1.8 h old"
   },
   {
    "game": "overwatch",
@@ -1174,14 +1202,14 @@
    "area": "heroes",
    "check": "dates sorted and unique",
    "status": "PASS",
-   "detail": "24 dates"
+   "detail": "25 dates"
   },
   {
    "game": "marvel-rivals",
    "area": "heroes",
    "check": "hero names unique",
    "status": "PASS",
-   "detail": "57 heroes"
+   "detail": "58 heroes"
   },
   {
    "game": "marvel-rivals",
@@ -1885,10 +1913,38 @@
   },
   {
    "game": "marvel-rivals",
+   "area": "heroes",
+   "check": "2026-12-15: win rates plausible (25-75%)",
+   "status": "PASS",
+   "detail": "58 heroes"
+  },
+  {
+   "game": "marvel-rivals",
+   "area": "heroes",
+   "check": "2026-12-15: rates within 0-100%",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "game": "marvel-rivals",
+   "area": "heroes",
+   "check": "2026-12-15: pick-weighted win rate ~50%",
+   "status": "PASS",
+   "detail": "50.06%"
+  },
+  {
+   "game": "marvel-rivals",
+   "area": "heroes",
+   "check": "2026-12-15: pick rates sum to players per match",
+   "status": "PASS",
+   "detail": "sum 600% vs expected 600%"
+  },
+  {
+   "game": "marvel-rivals",
    "area": "players",
    "check": "dates unique and sorted",
    "status": "PASS",
-   "detail": "135 days"
+   "detail": "136 days"
   },
   {
    "game": "marvel-rivals",
@@ -1916,7 +1972,7 @@
    "area": "players",
    "check": "live reading within 3 hours",
    "status": "PASS",
-   "detail": "0.7 h old"
+   "detail": "1.8 h old"
   },
   {
    "game": "marvel-rivals",
@@ -1986,7 +2042,7 @@
    "area": "teamups",
    "check": "team-up loadout shares sum to 100%",
    "status": "PASS",
-   "detail": "53 pairs checked"
+   "detail": "54 pairs checked"
   },
   {
    "game": "marvel-rivals",
@@ -2014,14 +2070,14 @@
    "area": "meta_health",
    "check": "scores within 0-100",
    "status": "PASS",
-   "detail": "25 days"
+   "detail": "26 days"
   },
   {
    "game": "marvel-rivals",
    "area": "meta_health",
    "check": "scores within 0-100",
    "status": "PASS",
-   "detail": "24 days"
+   "detail": "25 days"
   },
   {
    "game": "site",
