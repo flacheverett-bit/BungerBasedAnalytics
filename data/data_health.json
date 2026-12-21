@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-20T12:47:27Z",
+ "generated": "2026-12-21T15:59:10Z",
  "summary": {
-  "PASS": 333,
-  "WARN": 3,
+  "PASS": 344,
+  "WARN": 0,
   "FAIL": 2,
   "INFO": 0
  },
@@ -124,14 +124,14 @@
    "area": "heroes",
    "check": "latest day not a partial/empty bucket",
    "status": "PASS",
-   "detail": "latest 165,174 vs 7-day avg 213,388"
+   "detail": "latest 167,351 vs 7-day avg 211,156"
   },
   {
    "game": "deadlock",
    "area": "players",
    "check": "dates unique and sorted",
    "status": "PASS",
-   "detail": "940 days"
+   "detail": "941 days"
   },
   {
    "game": "deadlock",
@@ -158,8 +158,8 @@
    "game": "deadlock",
    "area": "players",
    "check": "live reading within 3 hours",
-   "status": "WARN",
-   "detail": "4.8 h old"
+   "status": "PASS",
+   "detail": "1.0 h old"
   },
   {
    "game": "deadlock",
@@ -229,7 +229,7 @@
    "area": "patch_impact",
    "check": "q-values within 0-1",
    "status": "PASS",
-   "detail": "290 tests"
+   "detail": "292 tests"
   },
   {
    "game": "deadlock",
@@ -278,7 +278,7 @@
    "area": "heroes",
    "check": "dates sorted and unique",
    "status": "PASS",
-   "detail": "31 dates"
+   "detail": "32 dates"
   },
   {
    "game": "overwatch",
@@ -1185,10 +1185,38 @@
   },
   {
    "game": "overwatch",
+   "area": "heroes",
+   "check": "2026-12-21: win rates plausible (25-75%)",
+   "status": "PASS",
+   "detail": "55 heroes"
+  },
+  {
+   "game": "overwatch",
+   "area": "heroes",
+   "check": "2026-12-21: rates within 0-100%",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "game": "overwatch",
+   "area": "heroes",
+   "check": "2026-12-21: pick-weighted win rate ~50%",
+   "status": "PASS",
+   "detail": "49.50%"
+  },
+  {
+   "game": "overwatch",
+   "area": "heroes",
+   "check": "2026-12-21: pick rates sum to players per match",
+   "status": "PASS",
+   "detail": "sum 500% vs expected 500%"
+  },
+  {
+   "game": "overwatch",
    "area": "players",
    "check": "dates unique and sorted",
    "status": "PASS",
-   "detail": "157 days"
+   "detail": "158 days"
   },
   {
    "game": "overwatch",
@@ -1215,8 +1243,8 @@
    "game": "overwatch",
    "area": "players",
    "check": "live reading within 3 hours",
-   "status": "WARN",
-   "detail": "4.8 h old"
+   "status": "PASS",
+   "detail": "1.0 h old"
   },
   {
    "game": "overwatch",
@@ -1342,7 +1370,7 @@
    "area": "heroes",
    "check": "dates sorted and unique",
    "status": "PASS",
-   "detail": "30 dates"
+   "detail": "31 dates"
   },
   {
    "game": "marvel-rivals",
@@ -2221,10 +2249,38 @@
   },
   {
    "game": "marvel-rivals",
+   "area": "heroes",
+   "check": "2026-12-21: win rates plausible (25-75%)",
+   "status": "PASS",
+   "detail": "58 heroes"
+  },
+  {
+   "game": "marvel-rivals",
+   "area": "heroes",
+   "check": "2026-12-21: rates within 0-100%",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "game": "marvel-rivals",
+   "area": "heroes",
+   "check": "2026-12-21: pick-weighted win rate ~50%",
+   "status": "PASS",
+   "detail": "49.92%"
+  },
+  {
+   "game": "marvel-rivals",
+   "area": "heroes",
+   "check": "2026-12-21: pick rates sum to players per match",
+   "status": "PASS",
+   "detail": "sum 600% vs expected 600%"
+  },
+  {
+   "game": "marvel-rivals",
    "area": "players",
    "check": "dates unique and sorted",
    "status": "PASS",
-   "detail": "141 days"
+   "detail": "142 days"
   },
   {
    "game": "marvel-rivals",
@@ -2251,8 +2307,8 @@
    "game": "marvel-rivals",
    "area": "players",
    "check": "live reading within 3 hours",
-   "status": "WARN",
-   "detail": "4.8 h old"
+   "status": "PASS",
+   "detail": "1.0 h old"
   },
   {
    "game": "marvel-rivals",
@@ -2350,14 +2406,14 @@
    "area": "meta_health",
    "check": "scores within 0-100",
    "status": "PASS",
-   "detail": "31 days"
+   "detail": "32 days"
   },
   {
    "game": "marvel-rivals",
    "area": "meta_health",
    "check": "scores within 0-100",
    "status": "PASS",
-   "detail": "30 days"
+   "detail": "31 days"
   },
   {
    "game": "site",
