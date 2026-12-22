@@ -1,1893 +1,1893 @@
 game,hero,enemy,win_rate,delta_vs_avg,matches
-deadlock,The Doorman,Graves,38.43,-7.34,106575
-deadlock,The Doorman,Rat King,39.08,-6.68,84455
-deadlock,The Doorman,Seven,40.1,-5.67,88431
-deadlock,The Doorman,Paige,40.46,-5.31,68547
-deadlock,The Doorman,Lady Geist,41.71,-4.06,63111
-deadlock,The Doorman,Haze,41.99,-3.78,111469
-deadlock,The Doorman,Baba,42.04,-3.72,19748
-deadlock,The Doorman,Victor,42.59,-3.18,63310
-deadlock,The Doorman,Dynamo,42.76,-3.01,64248
-deadlock,The Doorman,Kelvin,43.01,-2.76,31642
-deadlock,The Doorman,Deadman Danny,43.28,-2.48,47782
-deadlock,The Doorman,Lash,43.65,-2.12,96449
-deadlock,The Doorman,Drifter,43.85,-1.91,102233
-deadlock,The Doorman,Warden,43.87,-1.9,58219
-deadlock,The Doorman,Abrams,43.9,-1.87,84179
-deadlock,The Doorman,Ivy,44.63,-1.13,47248
-deadlock,The Doorman,McGinnis,44.65,-1.12,29783
-deadlock,The Doorman,Nurse Harrow,44.86,-0.9,55906
-deadlock,The Doorman,Apollo,46.04,0.27,65516
-deadlock,The Doorman,Violet,46.34,0.57,46588
-deadlock,The Doorman,Mo & Krill,46.38,0.61,40521
-deadlock,The Doorman,Calico,46.46,0.7,46129
-deadlock,The Doorman,Solomon,47.17,1.4,29969
-deadlock,The Doorman,Billy,47.27,1.5,90518
-deadlock,The Doorman,Vindicta,47.28,1.51,76632
-deadlock,The Doorman,Celeste,47.31,1.54,78659
-deadlock,The Doorman,Bebop,47.31,1.55,121659
-deadlock,The Doorman,Infernus,47.41,1.64,80259
-deadlock,The Doorman,Grey Talon,47.8,2.03,48622
-deadlock,The Doorman,Vyper,48.18,2.41,35509
-deadlock,The Doorman,Yamato,48.61,2.85,61624
-deadlock,The Doorman,Wraith,48.72,2.96,54148
-deadlock,The Doorman,Silver,48.77,3.01,77965
-deadlock,The Doorman,Holliday,48.79,3.02,61098
-deadlock,The Doorman,Rem,49.24,3.48,91204
-deadlock,The Doorman,Shiv,49.31,3.54,89124
-deadlock,The Doorman,Viscous,49.33,3.57,39572
-deadlock,The Doorman,Paradox,49.4,3.64,79259
-deadlock,The Doorman,Sinclair,49.49,3.72,33395
-deadlock,The Doorman,Venator,50.03,4.27,98358
-deadlock,The Doorman,Pocket,51.41,5.64,52440
-deadlock,The Doorman,Mina,51.57,5.81,86863
-deadlock,The Doorman,Mirage,52.04,6.27,29815
-deadlock,Billy,Graves,41.32,-7.58,190600
-deadlock,Billy,Paige,42.39,-6.52,154348
-deadlock,Billy,Seven,42.54,-6.36,192338
-deadlock,Billy,Rat King,44.36,-4.55,186948
-deadlock,Billy,Baba,44.4,-4.51,41776
-deadlock,Billy,Haze,45.1,-3.8,199116
-deadlock,Billy,Lady Geist,45.67,-3.23,141694
-deadlock,Billy,Victor,46.29,-2.61,153373
-deadlock,Billy,Deadman Danny,46.47,-2.43,73681
-deadlock,Billy,Nurse Harrow,46.73,-2.18,79155
-deadlock,Billy,Dynamo,46.87,-2.04,153538
-deadlock,Billy,Warden,46.97,-1.94,100070
-deadlock,Billy,Drifter,47.03,-1.88,195909
-deadlock,Billy,Kelvin,47.26,-1.64,59057
-deadlock,Billy,Abrams,47.8,-1.11,192729
-deadlock,Billy,Lash,47.81,-1.09,175484
-deadlock,Billy,Ivy,47.82,-1.08,100066
-deadlock,Billy,McGinnis,47.87,-1.03,72727
-deadlock,Billy,Apollo,49.8,0.9,123134
-deadlock,Billy,Vindicta,50.03,1.13,105231
-deadlock,Billy,Celeste,50.09,1.19,150052
-deadlock,Billy,Infernus,50.3,1.39,176249
-deadlock,Billy,Violet,50.43,1.52,80678
-deadlock,Billy,Bebop,50.47,1.57,200591
-deadlock,Billy,Mo & Krill,50.5,1.59,75852
-deadlock,Billy,Solomon,50.49,1.59,55203
-deadlock,Billy,Calico,50.5,1.6,80139
-deadlock,Billy,Grey Talon,51.33,2.43,68074
-deadlock,Billy,Shiv,51.49,2.59,224971
-deadlock,Billy,Silver,51.5,2.59,159800
-deadlock,Billy,Yamato,51.72,2.81,112179
-deadlock,Billy,Wraith,52.42,3.52,115243
-deadlock,Billy,Vyper,52.63,3.73,72915
-deadlock,Billy,Holliday,52.66,3.75,87873
-deadlock,Billy,Viscous,52.69,3.79,65188
-deadlock,Billy,The Doorman,52.73,3.82,90518
-deadlock,Billy,Paradox,52.85,3.94,126429
-deadlock,Billy,Rem,53.32,4.42,125699
-deadlock,Billy,Venator,53.36,4.45,209882
-deadlock,Billy,Sinclair,53.79,4.88,60205
-deadlock,Billy,Pocket,54.19,5.28,64551
-deadlock,Billy,Mina,54.28,5.37,141261
-deadlock,Billy,Mirage,54.72,5.81,61478
-deadlock,Graves,Paige,48.68,-8.34,156704
-deadlock,Graves,Seven,49.6,-7.42,187072
-deadlock,Graves,Rat King,50.1,-6.91,184088
-deadlock,Graves,Haze,51.87,-5.15,228310
-deadlock,Graves,Baba,52.36,-4.66,43604
-deadlock,Graves,Lady Geist,52.51,-4.51,133539
-deadlock,Graves,McGinnis,53.72,-3.3,120831
-deadlock,Graves,Victor,53.78,-3.24,130889
-deadlock,Graves,Dynamo,54.52,-2.5,125383
-deadlock,Graves,Warden,54.59,-2.43,107533
-deadlock,Graves,Lash,54.71,-2.31,185945
-deadlock,Graves,Deadman Danny,54.95,-2.07,96194
-deadlock,Graves,Nurse Harrow,55.0,-2.02,106311
-deadlock,Graves,Kelvin,55.09,-1.93,57526
-deadlock,Graves,Drifter,55.6,-1.42,224311
-deadlock,Graves,Abrams,55.7,-1.32,164884
-deadlock,Graves,Ivy,55.86,-1.16,89150
-deadlock,Graves,Mo & Krill,56.99,-0.03,81728
-deadlock,Graves,Bebop,57.54,0.52,229141
-deadlock,Graves,Celeste,57.56,0.54,175383
-deadlock,Graves,Solomon,57.72,0.7,64946
-deadlock,Graves,Vindicta,57.74,0.72,160578
-deadlock,Graves,Infernus,57.8,0.78,177752
-deadlock,Graves,Calico,57.94,0.92,95738
-deadlock,Graves,Violet,58.14,1.12,102989
-deadlock,Graves,Apollo,58.44,1.42,133409
-deadlock,Graves,Billy,58.68,1.66,190600
-deadlock,Graves,Wraith,58.69,1.67,116125
-deadlock,Graves,Grey Talon,58.73,1.71,95075
-deadlock,Graves,Sinclair,59.67,2.65,68924
-deadlock,Graves,Holliday,59.67,2.65,119978
-deadlock,Graves,Yamato,59.79,2.77,124524
-deadlock,Graves,Vyper,60.52,3.5,73588
-deadlock,Graves,Rem,60.69,3.67,174855
-deadlock,Graves,Paradox,60.71,3.69,152406
-deadlock,Graves,Shiv,61.02,4.0,188888
-deadlock,Graves,Venator,61.27,4.25,215860
-deadlock,Graves,Silver,61.38,4.36,153745
-deadlock,Graves,Viscous,61.43,4.41,69851
-deadlock,Graves,The Doorman,61.57,4.55,106575
-deadlock,Graves,Pocket,62.17,5.15,98834
-deadlock,Graves,Mina,62.25,5.23,200730
-deadlock,Graves,Mirage,62.99,5.97,60036
-deadlock,Apollo,Graves,41.56,-7.86,133409
-deadlock,Apollo,Paige,42.55,-6.87,89475
-deadlock,Apollo,Seven,43.2,-6.22,111940
-deadlock,Apollo,Baba,43.89,-5.53,26752
-deadlock,Apollo,Rat King,44.27,-5.14,125620
-deadlock,Apollo,Haze,44.67,-4.75,129080
-deadlock,Apollo,Lady Geist,45.27,-4.15,88533
-deadlock,Apollo,Dynamo,46.33,-3.09,79580
-deadlock,Apollo,Victor,46.69,-2.73,85448
-deadlock,Apollo,Warden,47.31,-2.11,66775
-deadlock,Apollo,Drifter,47.59,-1.83,149446
-deadlock,Apollo,Nurse Harrow,47.59,-1.83,67636
-deadlock,Apollo,Abrams,47.8,-1.62,107866
-deadlock,Apollo,McGinnis,47.8,-1.62,47214
-deadlock,Apollo,Ivy,48.03,-1.39,59279
-deadlock,Apollo,Kelvin,48.05,-1.37,37530
-deadlock,Apollo,Lash,48.27,-1.15,121235
-deadlock,Apollo,Deadman Danny,48.27,-1.15,61255
-deadlock,Apollo,Mo & Krill,49.8,0.38,49298
-deadlock,Apollo,Violet,49.81,0.39,60664
-deadlock,Apollo,Infernus,50.2,0.78,106886
-deadlock,Apollo,Billy,50.2,0.78,123134
-deadlock,Apollo,Solomon,50.24,0.82,39273
-deadlock,Apollo,Celeste,50.91,1.49,107160
-deadlock,Apollo,Calico,51.0,1.58,62301
-deadlock,Apollo,Vindicta,51.43,2.01,94594
-deadlock,Apollo,Bebop,51.45,2.03,145948
-deadlock,Apollo,Grey Talon,51.61,2.19,59982
-deadlock,Apollo,Holliday,52.02,2.61,75397
-deadlock,Apollo,Shiv,52.18,2.76,138558
-deadlock,Apollo,Yamato,52.32,2.9,80926
-deadlock,Apollo,Silver,52.42,3.0,99393
-deadlock,Apollo,Vyper,52.43,3.01,48028
-deadlock,Apollo,Wraith,52.59,3.17,73967
-deadlock,Apollo,Sinclair,52.93,3.51,41126
-deadlock,Apollo,Viscous,53.02,3.61,46182
-deadlock,Apollo,Rem,53.09,3.67,104812
-deadlock,Apollo,Venator,53.6,4.18,129945
-deadlock,Apollo,Paradox,53.84,4.42,99318
-deadlock,Apollo,The Doorman,53.96,4.54,65516
-deadlock,Apollo,Mina,54.48,5.06,118253
-deadlock,Apollo,Pocket,54.75,5.33,62993
-deadlock,Apollo,Mirage,55.04,5.62,39096
-deadlock,Deadman Danny,Seven,44.66,-7.19,88216
-deadlock,Deadman Danny,Graves,45.05,-6.8,96194
-deadlock,Deadman Danny,Paige,45.36,-6.49,65427
-deadlock,Deadman Danny,Rat King,46.27,-5.58,86811
-deadlock,Deadman Danny,Kelvin,48.27,-3.58,28284
-deadlock,Deadman Danny,Haze,48.32,-3.54,99801
-deadlock,Deadman Danny,Lady Geist,48.38,-3.47,66739
-deadlock,Deadman Danny,Dynamo,48.67,-3.18,57631
-deadlock,Deadman Danny,Victor,48.85,-3.0,61144
-deadlock,Deadman Danny,Baba,48.88,-2.97,20073
-deadlock,Deadman Danny,Lash,49.17,-2.69,84813
-deadlock,Deadman Danny,McGinnis,49.36,-2.49,36197
-deadlock,Deadman Danny,Warden,50.2,-1.65,53062
-deadlock,Deadman Danny,Drifter,50.4,-1.45,107898
-deadlock,Deadman Danny,Ivy,50.66,-1.19,43924
-deadlock,Deadman Danny,Abrams,50.91,-0.94,69523
-deadlock,Deadman Danny,Vindicta,50.95,-0.9,69217
-deadlock,Deadman Danny,Nurse Harrow,51.71,-0.14,51603
-deadlock,Deadman Danny,Apollo,51.73,-0.12,61255
-deadlock,Deadman Danny,Grey Talon,52.37,0.52,43302
-deadlock,Deadman Danny,Violet,52.97,1.12,45349
-deadlock,Deadman Danny,Infernus,53.04,1.19,78300
-deadlock,Deadman Danny,Celeste,53.08,1.23,77633
-deadlock,Deadman Danny,Bebop,53.21,1.35,101520
-deadlock,Deadman Danny,Yamato,53.35,1.49,59288
-deadlock,Deadman Danny,Calico,53.49,1.64,44720
-deadlock,Deadman Danny,Billy,53.53,1.68,73681
-deadlock,Deadman Danny,Mo & Krill,53.55,1.69,31898
-deadlock,Deadman Danny,Wraith,54.3,2.45,55429
-deadlock,Deadman Danny,Solomon,54.33,2.48,29172
-deadlock,Deadman Danny,Holliday,54.63,2.78,53664
-deadlock,Deadman Danny,Shiv,55.12,3.27,97217
-deadlock,Deadman Danny,Rem,55.23,3.38,80032
-deadlock,Deadman Danny,Silver,55.37,3.52,73215
-deadlock,Deadman Danny,Paradox,55.58,3.73,72787
-deadlock,Deadman Danny,Vyper,55.63,3.78,36110
-deadlock,Deadman Danny,Mina,55.94,4.09,86324
-deadlock,Deadman Danny,Viscous,55.99,4.14,34476
-deadlock,Deadman Danny,Sinclair,56.08,4.23,30734
-deadlock,Deadman Danny,Venator,56.28,4.43,98704
-deadlock,Deadman Danny,The Doorman,56.72,4.86,47782
-deadlock,Deadman Danny,Pocket,57.34,5.49,46803
-deadlock,Deadman Danny,Mirage,57.55,5.69,29034
-deadlock,Rem,Graves,39.31,-7.19,174855
-deadlock,Rem,Seven,39.59,-6.91,148099
-deadlock,Rem,Paige,41.4,-5.11,151530
-deadlock,Rem,Rat King,41.43,-5.07,161384
-deadlock,Rem,Haze,42.1,-4.4,166974
-deadlock,Rem,Baba,42.7,-3.8,34030
-deadlock,Rem,Lady Geist,42.73,-3.77,116701
-deadlock,Rem,Victor,42.96,-3.54,106476
-deadlock,Rem,Abrams,44.37,-2.13,118374
-deadlock,Rem,Dynamo,44.42,-2.08,136326
-deadlock,Rem,Lash,44.55,-1.95,138938
-deadlock,Rem,Warden,44.58,-1.92,84449
-deadlock,Rem,Deadman Danny,44.77,-1.73,80032
-deadlock,Rem,Kelvin,45.18,-1.32,52875
-deadlock,Rem,Drifter,45.19,-1.31,192304
-deadlock,Rem,Nurse Harrow,45.91,-0.59,93702
-deadlock,Rem,McGinnis,45.98,-0.52,71095
-deadlock,Rem,Ivy,46.3,-0.2,89516
-deadlock,Rem,Billy,46.68,0.18,125699
-deadlock,Rem,Apollo,46.91,0.41,104812
-deadlock,Rem,Infernus,47.17,0.67,141101
-deadlock,Rem,Calico,47.56,1.06,80648
-deadlock,Rem,Violet,47.6,1.1,78010
-deadlock,Rem,Mo & Krill,47.97,1.47,56484
-deadlock,Rem,Celeste,47.99,1.49,129768
-deadlock,Rem,Bebop,48.27,1.77,174231
-deadlock,Rem,Vindicta,48.3,1.79,129046
-deadlock,Rem,Yamato,48.75,2.25,100432
-deadlock,Rem,Silver,49.11,2.61,129988
-deadlock,Rem,Solomon,49.13,2.63,53870
-deadlock,Rem,Grey Talon,49.34,2.84,76498
-deadlock,Rem,Wraith,49.47,2.97,95382
-deadlock,Rem,Vyper,49.53,3.03,64101
-deadlock,Rem,Holliday,49.81,3.31,89066
-deadlock,Rem,Shiv,49.92,3.42,165757
-deadlock,Rem,Sinclair,50.33,3.83,54575
-deadlock,Rem,The Doorman,50.76,4.26,91204
-deadlock,Rem,Paradox,50.84,4.34,120787
-deadlock,Rem,Venator,51.02,4.52,149698
-deadlock,Rem,Viscous,51.58,5.08,65518
-deadlock,Rem,Pocket,52.22,5.72,80193
-deadlock,Rem,Mina,52.43,5.93,135340
-deadlock,Rem,Mirage,52.45,5.95,48575
-deadlock,Silver,Graves,38.62,-8.62,153745
-deadlock,Silver,Seven,40.56,-6.68,144885
-deadlock,Silver,Paige,40.64,-6.6,114121
-deadlock,Silver,Rat King,41.71,-5.53,159873
-deadlock,Silver,Baba,42.65,-4.6,33508
-deadlock,Silver,Haze,43.52,-3.72,171052
-deadlock,Silver,Dynamo,43.85,-3.39,109147
-deadlock,Silver,Lady Geist,43.91,-3.34,111426
-deadlock,Silver,Victor,44.37,-2.87,116600
-deadlock,Silver,Deadman Danny,44.63,-2.62,73215
-deadlock,Silver,Lash,45.41,-1.83,134693
-deadlock,Silver,Warden,45.64,-1.6,86505
-deadlock,Silver,McGinnis,45.78,-1.47,65813
-deadlock,Silver,Ivy,45.85,-1.39,75453
-deadlock,Silver,Drifter,45.94,-1.3,187201
-deadlock,Silver,Nurse Harrow,46.13,-1.11,83402
-deadlock,Silver,Abrams,46.23,-1.01,135957
-deadlock,Silver,Kelvin,46.37,-0.87,45721
-deadlock,Silver,Apollo,47.58,0.33,99393
-deadlock,Silver,Violet,47.7,0.46,76698
-deadlock,Silver,Billy,48.5,1.26,159800
-deadlock,Silver,Solomon,48.51,1.27,49813
-deadlock,Silver,Celeste,48.78,1.54,130541
-deadlock,Silver,Infernus,48.84,1.6,138988
-deadlock,Silver,Mo & Krill,49.11,1.87,60182
-deadlock,Silver,Vindicta,49.12,1.88,118337
-deadlock,Silver,Calico,49.18,1.93,75991
-deadlock,Silver,Bebop,49.25,2.0,168291
-deadlock,Silver,Grey Talon,49.58,2.34,67357
-deadlock,Silver,Vyper,49.82,2.57,63310
-deadlock,Silver,Yamato,49.92,2.67,96082
-deadlock,Silver,Wraith,50.36,3.12,90843
-deadlock,Silver,Shiv,50.44,3.2,182195
-deadlock,Silver,Holliday,50.52,3.27,82031
-deadlock,Silver,Rem,50.89,3.65,129988
-deadlock,Silver,Sinclair,51.01,3.77,49812
-deadlock,Silver,Viscous,51.07,3.83,57898
-deadlock,Silver,The Doorman,51.23,3.98,77965
-deadlock,Silver,Venator,51.35,4.1,173602
-deadlock,Silver,Paradox,51.49,4.24,108258
-deadlock,Silver,Pocket,52.4,5.15,73484
-deadlock,Silver,Mina,52.68,5.44,139628
-deadlock,Silver,Mirage,53.35,6.11,49461
-deadlock,Celeste,Paige,41.58,-6.86,113381
-deadlock,Celeste,Seven,41.77,-6.67,147239
-deadlock,Celeste,Rat King,42.17,-6.26,154030
-deadlock,Celeste,Graves,42.44,-5.99,175383
-deadlock,Celeste,Haze,43.69,-4.74,169667
-deadlock,Celeste,Lady Geist,44.34,-4.1,114716
-deadlock,Celeste,Victor,44.79,-3.65,106551
-deadlock,Celeste,Baba,45.39,-3.05,34821
-deadlock,Celeste,Warden,46.25,-2.18,88079
-deadlock,Celeste,Drifter,46.35,-2.08,182876
-deadlock,Celeste,Dynamo,46.45,-1.98,101644
-deadlock,Celeste,Kelvin,46.83,-1.61,45260
-deadlock,Celeste,Ivy,46.92,-1.52,71639
-deadlock,Celeste,Deadman Danny,46.92,-1.51,77633
-deadlock,Celeste,Lash,46.98,-1.45,143374
-deadlock,Celeste,Abrams,47.13,-1.3,130107
-deadlock,Celeste,Nurse Harrow,47.47,-0.97,80565
-deadlock,Celeste,McGinnis,47.57,-0.86,58516
-deadlock,Celeste,Infernus,48.99,0.56,134222
-deadlock,Celeste,Apollo,49.09,0.65,107160
-deadlock,Celeste,Vindicta,49.31,0.88,116538
-deadlock,Celeste,Calico,49.35,0.91,73977
-deadlock,Celeste,Violet,49.78,1.34,80459
-deadlock,Celeste,Billy,49.91,1.47,150052
-deadlock,Celeste,Grey Talon,49.92,1.48,73201
-deadlock,Celeste,Mo & Krill,50.2,1.76,60198
-deadlock,Celeste,Bebop,50.26,1.82,171328
-deadlock,Celeste,Solomon,50.4,1.96,48755
-deadlock,Celeste,Wraith,51.18,2.74,92623
-deadlock,Celeste,Silver,51.22,2.78,130541
-deadlock,Celeste,Vyper,51.25,2.81,61184
-deadlock,Celeste,Yamato,51.32,2.89,104877
-deadlock,Celeste,Holliday,51.43,3.0,89039
-deadlock,Celeste,Shiv,51.59,3.15,167218
-deadlock,Celeste,Sinclair,51.9,3.47,50591
-deadlock,Celeste,Rem,52.01,3.57,129768
-deadlock,Celeste,Paradox,52.13,3.7,118256
-deadlock,Celeste,Viscous,52.59,4.15,54258
-deadlock,Celeste,The Doorman,52.69,4.25,78659
-deadlock,Celeste,Venator,52.98,4.55,160691
-deadlock,Celeste,Mirage,53.85,5.42,48346
-deadlock,Celeste,Pocket,54.08,5.65,77781
-deadlock,Celeste,Mina,54.08,5.65,159594
-deadlock,Rat King,Seven,48.84,-6.81,152926
-deadlock,Rat King,Paige,48.84,-6.81,125278
-deadlock,Rat King,Graves,49.9,-5.76,184088
-deadlock,Rat King,Haze,49.93,-5.72,158390
-deadlock,Rat King,Victor,51.7,-3.96,145275
-deadlock,Rat King,Lady Geist,51.73,-3.92,147235
-deadlock,Rat King,Abrams,52.89,-2.76,160969
-deadlock,Rat King,Dynamo,53.06,-2.59,120540
-deadlock,Rat King,Kelvin,53.28,-2.37,54608
-deadlock,Rat King,Baba,53.31,-2.34,38688
-deadlock,Rat King,Drifter,53.32,-2.33,227661
-deadlock,Rat King,Nurse Harrow,53.43,-2.22,104831
-deadlock,Rat King,Deadman Danny,53.73,-1.92,86811
-deadlock,Rat King,Lash,54.12,-1.53,143870
-deadlock,Rat King,Warden,54.18,-1.48,103166
-deadlock,Rat King,Ivy,54.72,-0.93,83598
-deadlock,Rat King,Calico,55.27,-0.39,91131
-deadlock,Rat King,Billy,55.64,-0.01,186948
-deadlock,Rat King,Apollo,55.73,0.07,125620
-deadlock,Rat King,Mo & Krill,55.88,0.23,69752
-deadlock,Rat King,Infernus,55.93,0.27,155509
-deadlock,Rat King,Vindicta,56.23,0.58,142923
-deadlock,Rat King,McGinnis,56.31,0.66,77980
-deadlock,Rat King,Vyper,57.19,1.54,72052
-deadlock,Rat King,Violet,57.25,1.6,79262
-deadlock,Rat King,Yamato,57.32,1.67,124431
-deadlock,Rat King,Grey Talon,57.35,1.7,81997
-deadlock,Rat King,Bebop,57.35,1.7,195895
-deadlock,Rat King,Shiv,57.4,1.74,227518
-deadlock,Rat King,Celeste,57.83,2.17,154030
-deadlock,Rat King,Wraith,58.16,2.51,101255
-deadlock,Rat King,Solomon,58.17,2.52,54256
-deadlock,Rat King,Silver,58.29,2.63,159873
-deadlock,Rat King,Holliday,58.45,2.8,94596
-deadlock,Rat King,Rem,58.57,2.91,161384
-deadlock,Rat King,Sinclair,58.64,2.98,57280
-deadlock,Rat King,Paradox,59.52,3.87,124661
-deadlock,Rat King,Viscous,59.57,3.91,68360
-deadlock,Rat King,The Doorman,60.92,5.26,84455
-deadlock,Rat King,Venator,61.08,5.42,183937
-deadlock,Rat King,Mirage,61.17,5.52,53107
-deadlock,Rat King,Pocket,61.37,5.72,85847
-deadlock,Rat King,Mina,62.05,6.4,135157
-deadlock,Solomon,Rat King,41.83,-6.58,54256
-deadlock,Solomon,Seven,42.09,-6.32,59042
-deadlock,Solomon,Graves,42.28,-6.12,64946
-deadlock,Solomon,Paige,43.04,-5.37,47637
-deadlock,Solomon,Haze,44.4,-4.0,66986
-deadlock,Solomon,Baba,44.71,-3.69,13545
-deadlock,Solomon,Lady Geist,44.81,-3.59,43659
-deadlock,Solomon,Kelvin,44.83,-3.57,19098
-deadlock,Solomon,Victor,45.51,-2.89,42214
-deadlock,Solomon,Deadman Danny,45.67,-2.74,29172
-deadlock,Solomon,Lash,46.21,-2.2,54388
-deadlock,Solomon,Abrams,46.42,-1.98,49299
-deadlock,Solomon,Warden,46.56,-1.85,35807
-deadlock,Solomon,Drifter,46.77,-1.64,70430
-deadlock,Solomon,Dynamo,46.86,-1.54,45962
-deadlock,Solomon,Ivy,46.93,-1.47,30570
-deadlock,Solomon,Nurse Harrow,47.92,-0.48,34314
-deadlock,Solomon,McGinnis,47.98,-0.43,22808
-deadlock,Solomon,Vindicta,48.17,-0.24,42460
-deadlock,Solomon,Calico,48.74,0.33,28425
-deadlock,Solomon,Violet,49.49,1.09,29875
-deadlock,Solomon,Billy,49.51,1.1,55203
-deadlock,Solomon,Celeste,49.6,1.2,48755
-deadlock,Solomon,Apollo,49.76,1.35,39273
-deadlock,Solomon,Infernus,49.78,1.37,52664
-deadlock,Solomon,Grey Talon,49.87,1.47,27878
-deadlock,Solomon,Mo & Krill,49.96,1.56,23046
-deadlock,Solomon,Bebop,50.79,2.38,64248
-deadlock,Solomon,Rem,50.87,2.47,53870
-deadlock,Solomon,Holliday,51.26,2.85,32674
-deadlock,Solomon,Wraith,51.31,2.91,37322
-deadlock,Solomon,Vyper,51.36,2.96,24880
-deadlock,Solomon,Silver,51.49,3.08,49813
-deadlock,Solomon,Paradox,51.74,3.34,44582
-deadlock,Solomon,Shiv,51.76,3.36,64240
-deadlock,Solomon,Sinclair,52.12,3.71,19139
-deadlock,Solomon,Yamato,52.13,3.73,36667
-deadlock,Solomon,Viscous,52.16,3.76,24018
-deadlock,Solomon,The Doorman,52.83,4.43,29969
-deadlock,Solomon,Venator,52.92,4.52,60601
-deadlock,Solomon,Mina,53.06,4.66,51703
-deadlock,Solomon,Mirage,54.12,5.72,20029
-deadlock,Solomon,Pocket,54.37,5.96,29690
-deadlock,Violet,Graves,41.86,-7.03,102989
-deadlock,Violet,Paige,41.92,-6.97,71519
-deadlock,Violet,Rat King,42.75,-6.14,79262
-deadlock,Violet,Seven,43.39,-5.5,89802
-deadlock,Violet,Lady Geist,44.97,-3.92,66978
-deadlock,Violet,Haze,45.22,-3.67,102450
-deadlock,Violet,Baba,45.35,-3.54,21487
-deadlock,Violet,Victor,45.47,-3.42,62762
-deadlock,Violet,Dynamo,45.78,-3.11,67189
-deadlock,Violet,Kelvin,46.63,-2.26,28565
-deadlock,Violet,McGinnis,46.73,-2.16,35733
-deadlock,Violet,Lash,46.83,-2.06,85556
-deadlock,Violet,Abrams,46.86,-2.03,72735
-deadlock,Violet,Deadman Danny,47.03,-1.86,45349
-deadlock,Violet,Warden,47.12,-1.77,54550
-deadlock,Violet,Ivy,47.32,-1.57,46234
-deadlock,Violet,Drifter,47.45,-1.44,108152
-deadlock,Violet,Nurse Harrow,47.94,-0.95,50995
-deadlock,Violet,Billy,49.57,0.68,80678
-deadlock,Violet,Calico,49.6,0.71,45053
-deadlock,Violet,Infernus,49.86,0.97,85456
-deadlock,Violet,Apollo,50.19,1.3,60664
-deadlock,Violet,Celeste,50.22,1.33,80459
-deadlock,Violet,Bebop,50.39,1.5,96388
-deadlock,Violet,Solomon,50.51,1.62,29875
-deadlock,Violet,Vindicta,50.68,1.79,70210
-deadlock,Violet,Mo & Krill,50.79,1.9,32538
-deadlock,Violet,Vyper,51.31,2.42,36923
-deadlock,Violet,Grey Talon,51.48,2.59,42685
-deadlock,Violet,Yamato,51.62,2.73,59636
-deadlock,Violet,Holliday,51.64,2.75,50447
-deadlock,Violet,Wraith,51.91,3.02,54759
-deadlock,Violet,Shiv,51.93,3.04,101103
-deadlock,Violet,Silver,52.3,3.41,76698
-deadlock,Violet,Rem,52.4,3.51,78010
-deadlock,Violet,Viscous,52.46,3.57,34929
-deadlock,Violet,Sinclair,52.57,3.68,30272
-deadlock,Violet,Venator,52.96,4.07,96497
-deadlock,Violet,Paradox,53.01,4.12,70622
-deadlock,Violet,The Doorman,53.66,4.77,46588
-deadlock,Violet,Mina,53.89,5.0,88879
-deadlock,Violet,Pocket,54.13,5.24,48527
-deadlock,Violet,Mirage,54.58,5.69,31086
-deadlock,Nurse Harrow,Seven,44.51,-6.69,92821
-deadlock,Nurse Harrow,Graves,45.0,-6.21,106311
-deadlock,Nurse Harrow,Paige,45.12,-6.09,89290
-deadlock,Nurse Harrow,Baba,46.03,-5.18,22942
-deadlock,Nurse Harrow,Haze,46.5,-4.71,107553
-deadlock,Nurse Harrow,Rat King,46.57,-4.64,104831
-deadlock,Nurse Harrow,Lady Geist,47.61,-3.6,79889
-deadlock,Nurse Harrow,Deadman Danny,48.29,-2.92,51603
-deadlock,Nurse Harrow,Lash,48.42,-2.79,91719
-deadlock,Nurse Harrow,Victor,48.42,-2.79,68873
-deadlock,Nurse Harrow,Dynamo,49.41,-1.8,84436
-deadlock,Nurse Harrow,Drifter,49.62,-1.59,128112
-deadlock,Nurse Harrow,McGinnis,49.84,-1.37,43711
-deadlock,Nurse Harrow,Warden,50.04,-1.17,57391
-deadlock,Nurse Harrow,Kelvin,50.11,-1.1,35180
-deadlock,Nurse Harrow,Ivy,50.22,-0.99,57111
-deadlock,Nurse Harrow,Abrams,50.49,-0.72,79065
-deadlock,Nurse Harrow,Vindicta,51.33,0.12,79748
-deadlock,Nurse Harrow,Infernus,51.35,0.14,88912
-deadlock,Nurse Harrow,Calico,52.06,0.85,54614
-deadlock,Nurse Harrow,Violet,52.06,0.85,50995
-deadlock,Nurse Harrow,Solomon,52.08,0.87,34314
-deadlock,Nurse Harrow,Bebop,52.22,1.01,114124
-deadlock,Nurse Harrow,Apollo,52.41,1.2,67636
-deadlock,Nurse Harrow,Celeste,52.53,1.32,80565
-deadlock,Nurse Harrow,Grey Talon,52.79,1.58,49349
-deadlock,Nurse Harrow,Mo & Krill,53.17,1.96,36813
-deadlock,Nurse Harrow,Billy,53.27,2.06,79155
-deadlock,Nurse Harrow,Vyper,53.44,2.23,41865
-deadlock,Nurse Harrow,Yamato,53.56,2.35,65784
-deadlock,Nurse Harrow,Silver,53.87,2.66,83402
-deadlock,Nurse Harrow,Wraith,53.96,2.76,61564
-deadlock,Nurse Harrow,Holliday,54.01,2.8,59813
-deadlock,Nurse Harrow,Rem,54.09,2.88,93702
-deadlock,Nurse Harrow,Shiv,54.19,2.98,119034
-deadlock,Nurse Harrow,Paradox,54.87,3.66,79887
-deadlock,Nurse Harrow,Sinclair,54.9,3.69,34527
-deadlock,Nurse Harrow,Viscous,54.97,3.76,40472
-deadlock,Nurse Harrow,The Doorman,55.14,3.93,55906
-deadlock,Nurse Harrow,Pocket,55.8,4.59,53124
-deadlock,Nurse Harrow,Venator,56.51,5.3,98527
-deadlock,Nurse Harrow,Mirage,56.69,5.48,32276
-deadlock,Nurse Harrow,Mina,57.45,6.24,85472
-deadlock,Baba,Rat King,46.69,-7.06,38688
-deadlock,Baba,Seven,47.2,-6.55,38827
-deadlock,Baba,Graves,47.64,-6.1,43604
-deadlock,Baba,Paige,47.7,-6.05,31856
-deadlock,Baba,Haze,49.12,-4.63,42661
-deadlock,Baba,Victor,50.3,-3.45,30052
-deadlock,Baba,Lady Geist,50.69,-3.06,30511
-deadlock,Baba,Deadman Danny,51.12,-2.63,20073
-deadlock,Baba,Dynamo,51.39,-2.36,30738
-deadlock,Baba,Kelvin,51.52,-2.23,13288
-deadlock,Baba,Ivy,51.79,-1.96,21139
-deadlock,Baba,McGinnis,52.31,-1.44,17023
-deadlock,Baba,Warden,52.62,-1.13,22061
-deadlock,Baba,Lash,52.65,-1.09,35509
-deadlock,Baba,Vindicta,52.81,-0.94,28553
-deadlock,Baba,Drifter,52.85,-0.9,47972
-deadlock,Baba,Abrams,52.99,-0.76,34832
-deadlock,Baba,Infernus,53.69,-0.06,37660
-deadlock,Baba,Nurse Harrow,53.97,0.22,22942
-deadlock,Baba,Calico,54.27,0.52,18220
-deadlock,Baba,Grey Talon,54.39,0.64,17851
-deadlock,Baba,Celeste,54.61,0.86,34821
-deadlock,Baba,Violet,54.65,0.9,21487
-deadlock,Baba,Solomon,55.29,1.54,13545
-deadlock,Baba,Billy,55.6,1.85,41776
-deadlock,Baba,Wraith,55.94,2.19,24971
-deadlock,Baba,Bebop,55.93,2.19,40665
-deadlock,Baba,Apollo,56.11,2.36,26752
-deadlock,Baba,Yamato,56.14,2.39,24855
-deadlock,Baba,Shiv,56.26,2.51,46177
-deadlock,Baba,Mo & Krill,56.44,2.69,15455
-deadlock,Baba,Vyper,56.68,2.93,16409
-deadlock,Baba,Holliday,56.89,3.14,20215
-deadlock,Baba,Venator,57.19,3.44,42110
-deadlock,Baba,Rem,57.3,3.55,34030
-deadlock,Baba,Silver,57.35,3.61,33508
-deadlock,Baba,Paradox,57.42,3.68,29206
-deadlock,Baba,Viscous,57.53,3.78,14992
-deadlock,Baba,The Doorman,57.96,4.21,19748
-deadlock,Baba,Mina,58.22,4.47,38476
-deadlock,Baba,Sinclair,58.28,4.54,13199
-deadlock,Baba,Mirage,59.04,5.29,13651
-deadlock,Baba,Pocket,59.41,5.66,20620
-deadlock,Infernus,Graves,42.2,-6.88,177752
-deadlock,Infernus,Paige,42.92,-6.16,151457
-deadlock,Infernus,Rat King,44.07,-5.01,155509
-deadlock,Infernus,Seven,44.22,-4.86,182642
-deadlock,Infernus,Haze,44.57,-4.51,198653
-deadlock,Infernus,Lady Geist,45.99,-3.09,141467
-deadlock,Infernus,Baba,46.31,-2.77,37660
-deadlock,Infernus,Lash,46.63,-2.45,144659
-deadlock,Infernus,Victor,46.91,-2.17,135430
-deadlock,Infernus,Deadman Danny,46.96,-2.12,78300
-deadlock,Infernus,Dynamo,47.28,-1.8,152682
-deadlock,Infernus,Abrams,47.57,-1.51,152259
-deadlock,Infernus,Drifter,47.59,-1.49,201706
-deadlock,Infernus,Ivy,48.29,-0.79,98071
-deadlock,Infernus,Kelvin,48.5,-0.59,57291
-deadlock,Infernus,Nurse Harrow,48.65,-0.44,88912
-deadlock,Infernus,McGinnis,48.78,-0.3,71920
-deadlock,Infernus,Warden,49.0,-0.08,105127
-deadlock,Infernus,Calico,49.05,-0.04,79790
-deadlock,Infernus,Billy,49.7,0.62,176249
-deadlock,Infernus,Apollo,49.8,0.72,106886
-deadlock,Infernus,Violet,50.14,1.06,85456
-deadlock,Infernus,Solomon,50.22,1.14,52664
-deadlock,Infernus,Vindicta,50.32,1.23,116787
-deadlock,Infernus,Grey Talon,50.99,1.91,74274
-deadlock,Infernus,Celeste,51.01,1.92,134222
-deadlock,Infernus,Silver,51.16,2.08,138988
-deadlock,Infernus,Holliday,51.25,2.17,72389
-deadlock,Infernus,Yamato,51.37,2.28,103375
-deadlock,Infernus,Bebop,51.4,2.32,161152
-deadlock,Infernus,Vyper,51.53,2.45,72776
-deadlock,Infernus,Wraith,51.62,2.53,116932
-deadlock,Infernus,Mo & Krill,51.92,2.83,67859
-deadlock,Infernus,Viscous,52.02,2.94,61273
-deadlock,Infernus,Shiv,52.51,3.42,203736
-deadlock,Infernus,The Doorman,52.59,3.51,80259
-deadlock,Infernus,Paradox,52.76,3.67,103074
-deadlock,Infernus,Rem,52.83,3.75,141101
-deadlock,Infernus,Venator,53.26,4.17,178327
-deadlock,Infernus,Mirage,53.55,4.47,60969
-deadlock,Infernus,Mina,53.68,4.6,149105
-deadlock,Infernus,Sinclair,53.87,4.79,59127
-deadlock,Infernus,Pocket,54.57,5.49,75104
-deadlock,Seven,Paige,49.48,-6.78,158570
-deadlock,Seven,Graves,50.4,-5.86,187072
-deadlock,Seven,Haze,50.94,-5.32,229257
-deadlock,Seven,Rat King,51.16,-5.1,152926
-deadlock,Seven,Lady Geist,52.3,-3.96,146772
-deadlock,Seven,Baba,52.8,-3.46,38827
-deadlock,Seven,Victor,52.87,-3.39,148906
-deadlock,Seven,Warden,54.47,-1.79,100531
-deadlock,Seven,Lash,54.56,-1.7,160199
-deadlock,Seven,Drifter,54.63,-1.63,229090
-deadlock,Seven,Dynamo,54.74,-1.52,143187
-deadlock,Seven,Ivy,54.89,-1.37,97769
-deadlock,Seven,Abrams,55.22,-1.04,149650
-deadlock,Seven,Kelvin,55.27,-0.99,53257
-deadlock,Seven,Deadman Danny,55.34,-0.93,88216
-deadlock,Seven,Nurse Harrow,55.49,-0.78,92821
-deadlock,Seven,Infernus,55.78,-0.48,182642
-deadlock,Seven,Vindicta,55.79,-0.47,119905
-deadlock,Seven,Calico,56.37,0.11,84351
-deadlock,Seven,Violet,56.61,0.34,89802
-deadlock,Seven,McGinnis,56.79,0.53,79880
-deadlock,Seven,Apollo,56.8,0.54,111940
-deadlock,Seven,Billy,57.46,1.2,192338
-deadlock,Seven,Wraith,57.53,1.26,122768
-deadlock,Seven,Grey Talon,57.56,1.3,75958
-deadlock,Seven,Bebop,57.77,1.51,179044
-deadlock,Seven,Solomon,57.91,1.65,59042
-deadlock,Seven,Vyper,58.04,1.78,80283
-deadlock,Seven,Celeste,58.23,1.97,147239
-deadlock,Seven,Holliday,58.27,2.01,80061
-deadlock,Seven,Mo & Krill,58.33,2.06,68632
-deadlock,Seven,Sinclair,58.86,2.6,64420
-deadlock,Seven,Yamato,58.88,2.62,105528
-deadlock,Seven,Paradox,59.43,3.17,103209
-deadlock,Seven,Silver,59.44,3.18,144885
-deadlock,Seven,Venator,59.88,3.62,218918
-deadlock,Seven,The Doorman,59.9,3.64,88431
-deadlock,Seven,Shiv,60.02,3.76,179224
-deadlock,Seven,Viscous,60.08,3.82,60053
-deadlock,Seven,Rem,60.41,4.15,148099
-deadlock,Seven,Mina,60.81,4.55,163802
-deadlock,Seven,Mirage,60.86,4.6,62390
-deadlock,Seven,Pocket,61.92,5.66,79833
-deadlock,Vindicta,Graves,42.26,-6.99,160578
-deadlock,Vindicta,Paige,43.28,-5.96,94192
-deadlock,Vindicta,Rat King,43.77,-5.48,142923
-deadlock,Vindicta,Seven,44.21,-5.03,119905
-deadlock,Vindicta,Haze,44.92,-4.33,181643
-deadlock,Vindicta,Lady Geist,46.28,-2.97,87016
-deadlock,Vindicta,Victor,46.67,-2.58,86045
-deadlock,Vindicta,McGinnis,47.12,-2.12,47082
-deadlock,Vindicta,Baba,47.19,-2.06,28553
-deadlock,Vindicta,Kelvin,47.32,-1.93,45181
-deadlock,Vindicta,Drifter,47.71,-1.54,147216
-deadlock,Vindicta,Lash,47.8,-1.45,136905
-deadlock,Vindicta,Dynamo,48.15,-1.1,64686
-deadlock,Vindicta,Warden,48.2,-1.05,94805
-deadlock,Vindicta,Abrams,48.25,-1.0,98005
-deadlock,Vindicta,Ivy,48.31,-0.94,54943
-deadlock,Vindicta,Apollo,48.57,-0.67,94594
-deadlock,Vindicta,Nurse Harrow,48.67,-0.58,79748
-deadlock,Vindicta,Deadman Danny,49.05,-0.2,69217
-deadlock,Vindicta,Violet,49.32,0.07,70210
-deadlock,Vindicta,Infernus,49.68,0.44,116787
-deadlock,Vindicta,Billy,49.97,0.72,105231
-deadlock,Vindicta,Yamato,50.26,1.01,96591
-deadlock,Vindicta,Calico,50.57,1.33,67515
-deadlock,Vindicta,Grey Talon,50.63,1.38,78350
-deadlock,Vindicta,Celeste,50.69,1.44,116538
-deadlock,Vindicta,Bebop,50.76,1.52,174005
-deadlock,Vindicta,Silver,50.88,1.63,118337
-deadlock,Vindicta,Paradox,50.9,1.65,138424
-deadlock,Vindicta,Wraith,51.62,2.37,76210
-deadlock,Vindicta,Holliday,51.62,2.37,100747
-deadlock,Vindicta,Rem,51.7,2.46,129046
-deadlock,Vindicta,Solomon,51.83,2.59,42460
-deadlock,Vindicta,Vyper,52.2,2.95,50483
-deadlock,Vindicta,Mo & Krill,52.29,3.04,45569
-deadlock,Vindicta,The Doorman,52.72,3.47,76632
-deadlock,Vindicta,Shiv,52.84,3.6,125937
-deadlock,Vindicta,Venator,52.85,3.6,158084
-deadlock,Vindicta,Sinclair,53.11,3.87,50790
-deadlock,Vindicta,Viscous,53.22,3.97,54074
-deadlock,Vindicta,Mirage,53.67,4.42,36078
-deadlock,Vindicta,Mina,53.9,4.65,138435
-deadlock,Vindicta,Pocket,55.27,6.03,88834
-deadlock,Lady Geist,Paige,46.59,-6.99,113328
-deadlock,Lady Geist,Graves,47.49,-6.09,133539
-deadlock,Lady Geist,Seven,47.7,-5.88,146772
-deadlock,Lady Geist,Rat King,48.27,-5.31,147235
-deadlock,Lady Geist,Haze,48.66,-4.92,168128
-deadlock,Lady Geist,Baba,49.31,-4.27,30511
-deadlock,Lady Geist,Victor,50.08,-3.5,118892
-deadlock,Lady Geist,Kelvin,50.91,-2.67,44707
-deadlock,Lady Geist,Warden,51.13,-2.45,66610
-deadlock,Lady Geist,Deadman Danny,51.62,-1.97,66739
-deadlock,Lady Geist,Lash,51.73,-1.85,109541
-deadlock,Lady Geist,Abrams,51.81,-1.77,116972
-deadlock,Lady Geist,Dynamo,51.87,-1.71,112580
-deadlock,Lady Geist,Drifter,52.06,-1.52,193284
-deadlock,Lady Geist,Ivy,52.09,-1.49,79511
-deadlock,Lady Geist,Nurse Harrow,52.39,-1.19,79889
-deadlock,Lady Geist,McGinnis,53.71,0.13,64698
-deadlock,Lady Geist,Vindicta,53.72,0.14,87016
-deadlock,Lady Geist,Calico,53.99,0.41,73811
-deadlock,Lady Geist,Infernus,54.01,0.42,141467
-deadlock,Lady Geist,Billy,54.33,0.75,141694
-deadlock,Lady Geist,Apollo,54.73,1.15,88533
-deadlock,Lady Geist,Violet,55.03,1.44,66978
-deadlock,Lady Geist,Solomon,55.19,1.61,43659
-deadlock,Lady Geist,Mo & Krill,55.2,1.62,47752
-deadlock,Lady Geist,Grey Talon,55.29,1.7,60141
-deadlock,Lady Geist,Bebop,55.49,1.91,140029
-deadlock,Lady Geist,Celeste,55.66,2.08,114716
-deadlock,Lady Geist,Shiv,55.78,2.2,178138
-deadlock,Lady Geist,Silver,56.09,2.51,111426
-deadlock,Lady Geist,Vyper,56.15,2.56,60304
-deadlock,Lady Geist,Yamato,56.2,2.61,88474
-deadlock,Lady Geist,Wraith,56.47,2.89,100845
-deadlock,Lady Geist,Holliday,56.48,2.9,53440
-deadlock,Lady Geist,Viscous,56.87,3.29,50018
-deadlock,Lady Geist,Rem,57.27,3.69,116701
-deadlock,Lady Geist,Sinclair,57.64,4.06,45121
-deadlock,Lady Geist,Venator,57.89,4.31,160749
-deadlock,Lady Geist,Paradox,58.07,4.48,77200
-deadlock,Lady Geist,The Doorman,58.29,4.71,63111
-deadlock,Lady Geist,Mina,59.11,5.52,129260
-deadlock,Lady Geist,Mirage,59.61,6.03,49122
-deadlock,Lady Geist,Pocket,59.67,6.09,57393
-deadlock,Abrams,Graves,44.3,-7.24,164884
-deadlock,Abrams,Seven,44.78,-6.76,149650
-deadlock,Abrams,Paige,45.3,-6.24,126143
-deadlock,Abrams,Baba,47.01,-4.53,34832
-deadlock,Abrams,Rat King,47.11,-4.43,160969
-deadlock,Abrams,Victor,47.8,-3.74,121250
-deadlock,Abrams,Haze,47.97,-3.57,166111
-deadlock,Abrams,Lady Geist,48.19,-3.35,116972
-deadlock,Abrams,Dynamo,49.04,-2.49,123744
-deadlock,Abrams,Deadman Danny,49.09,-2.45,69523
-deadlock,Abrams,Warden,49.42,-2.11,95143
-deadlock,Abrams,Nurse Harrow,49.51,-2.02,79065
-deadlock,Abrams,Kelvin,49.68,-1.85,54043
-deadlock,Abrams,Lash,49.88,-1.66,168182
-deadlock,Abrams,Ivy,50.01,-1.53,85927
-deadlock,Abrams,Drifter,50.14,-1.39,181001
-deadlock,Abrams,McGinnis,50.78,-0.76,57652
-deadlock,Abrams,Vindicta,51.75,0.21,98005
-deadlock,Abrams,Billy,52.2,0.66,192729
-deadlock,Abrams,Apollo,52.2,0.67,107866
-deadlock,Abrams,Calico,52.27,0.73,78039
-deadlock,Abrams,Infernus,52.43,0.89,152259
-deadlock,Abrams,Mo & Krill,52.62,1.08,69190
-deadlock,Abrams,Celeste,52.87,1.33,130107
-deadlock,Abrams,Bebop,53.09,1.55,200729
-deadlock,Abrams,Violet,53.14,1.6,72735
-deadlock,Abrams,Shiv,53.57,2.04,207387
-deadlock,Abrams,Solomon,53.58,2.04,49299
-deadlock,Abrams,Vyper,53.69,2.15,62283
-deadlock,Abrams,Silver,53.77,2.23,135957
-deadlock,Abrams,Yamato,53.93,2.39,104207
-deadlock,Abrams,Grey Talon,53.96,2.42,71537
-deadlock,Abrams,Holliday,54.09,2.56,88613
-deadlock,Abrams,Wraith,54.35,2.81,93682
-deadlock,Abrams,Paradox,55.04,3.5,121963
-deadlock,Abrams,Rem,55.63,4.09,118374
-deadlock,Abrams,Sinclair,56.06,4.52,53838
-deadlock,Abrams,Viscous,56.09,4.55,60657
-deadlock,Abrams,The Doorman,56.1,4.56,84179
-deadlock,Abrams,Venator,56.12,4.58,170756
-deadlock,Abrams,Mina,56.79,5.25,130777
-deadlock,Abrams,Pocket,57.16,5.62,70803
-deadlock,Abrams,Mirage,57.2,5.66,53601
-deadlock,Wraith,Paige,40.52,-6.66,98604
-deadlock,Wraith,Graves,41.31,-5.87,116125
-deadlock,Wraith,Rat King,41.84,-5.35,101255
-deadlock,Wraith,Seven,42.47,-4.71,122768
-deadlock,Wraith,Haze,43.32,-3.87,142526
-deadlock,Wraith,Lady Geist,43.53,-3.66,100845
-deadlock,Wraith,Baba,44.06,-3.13,24971
-deadlock,Wraith,Victor,44.53,-2.65,94981
-deadlock,Wraith,Abrams,45.65,-1.53,93682
-deadlock,Wraith,Deadman Danny,45.7,-1.49,55429
-deadlock,Wraith,Lash,45.7,-1.48,99387
-deadlock,Wraith,Dynamo,45.74,-1.45,96174
-deadlock,Wraith,Drifter,45.75,-1.44,149573
-deadlock,Wraith,Ivy,46.0,-1.19,64682
-deadlock,Wraith,Nurse Harrow,46.04,-1.15,61564
-deadlock,Wraith,Warden,46.16,-1.03,65738
-deadlock,Wraith,Kelvin,46.27,-0.91,39521
-deadlock,Wraith,McGinnis,46.33,-0.86,51797
-deadlock,Wraith,Apollo,47.41,0.23,73967
-deadlock,Wraith,Calico,47.46,0.28,55697
-deadlock,Wraith,Billy,47.58,0.39,115243
-deadlock,Wraith,Violet,48.09,0.91,54759
-deadlock,Wraith,Infernus,48.38,1.2,116932
-deadlock,Wraith,Vindicta,48.38,1.2,76210
-deadlock,Wraith,Solomon,48.69,1.5,37322
-deadlock,Wraith,Celeste,48.82,1.64,92623
-deadlock,Wraith,Bebop,49.16,1.97,105380
-deadlock,Wraith,Mo & Krill,49.16,1.98,44706
-deadlock,Wraith,Yamato,49.35,2.17,64019
-deadlock,Wraith,Grey Talon,49.61,2.43,49192
-deadlock,Wraith,Silver,49.64,2.45,90843
-deadlock,Wraith,Holliday,49.8,2.61,48327
-deadlock,Wraith,Vyper,49.95,2.77,49083
-deadlock,Wraith,Rem,50.53,3.35,95382
-deadlock,Wraith,Paradox,50.56,3.38,63294
-deadlock,Wraith,Sinclair,50.74,3.56,38955
-deadlock,Wraith,Viscous,50.87,3.68,37711
-deadlock,Wraith,Venator,51.06,3.88,137033
-deadlock,Wraith,The Doorman,51.28,4.09,54148
-deadlock,Wraith,Shiv,51.53,4.35,119404
-deadlock,Wraith,Mina,52.52,5.34,101840
-deadlock,Wraith,Mirage,52.94,5.75,38807
-deadlock,Wraith,Pocket,53.32,6.13,45183
-deadlock,McGinnis,Seven,43.21,-7.61,79880
-deadlock,McGinnis,Paige,43.63,-7.19,80227
-deadlock,McGinnis,Rat King,43.69,-7.13,77980
-deadlock,McGinnis,Graves,46.28,-4.54,120831
-deadlock,McGinnis,Lady Geist,46.29,-4.53,64698
-deadlock,McGinnis,Haze,46.9,-3.92,75103
-deadlock,McGinnis,Victor,47.17,-3.65,63864
-deadlock,McGinnis,Baba,47.69,-3.12,17023
-deadlock,McGinnis,Abrams,49.22,-1.6,57652
-deadlock,McGinnis,Warden,49.37,-1.45,36047
-deadlock,McGinnis,Dynamo,49.58,-1.24,72580
-deadlock,McGinnis,Ivy,49.59,-1.23,45380
-deadlock,McGinnis,Lash,49.63,-1.19,52935
-deadlock,McGinnis,Kelvin,49.88,-0.94,24505
-deadlock,McGinnis,Drifter,49.91,-0.91,99408
-deadlock,McGinnis,Nurse Harrow,50.16,-0.66,43711
-deadlock,McGinnis,Deadman Danny,50.64,-0.18,36197
-deadlock,McGinnis,Infernus,51.22,0.4,71920
-deadlock,McGinnis,Calico,51.73,0.92,33697
-deadlock,McGinnis,Mo & Krill,51.84,1.02,23068
-deadlock,McGinnis,Solomon,52.02,1.2,22808
-deadlock,McGinnis,Billy,52.13,1.31,72727
-deadlock,McGinnis,Apollo,52.2,1.39,47214
-deadlock,McGinnis,Celeste,52.43,1.61,58516
-deadlock,McGinnis,Bebop,52.87,2.05,59615
-deadlock,McGinnis,Vindicta,52.88,2.06,47082
-deadlock,McGinnis,Violet,53.27,2.46,35733
-deadlock,McGinnis,Grey Talon,53.36,2.54,30578
-deadlock,McGinnis,Wraith,53.67,2.86,51797
-deadlock,McGinnis,Yamato,54.02,3.2,41073
-deadlock,McGinnis,Rem,54.02,3.2,71095
-deadlock,McGinnis,Vyper,54.05,3.23,35315
-deadlock,McGinnis,Silver,54.22,3.4,65813
-deadlock,McGinnis,Viscous,54.63,3.81,25419
-deadlock,McGinnis,Holliday,54.87,4.05,28813
-deadlock,McGinnis,Shiv,55.03,4.21,94006
-deadlock,McGinnis,Paradox,55.07,4.25,37700
-deadlock,McGinnis,The Doorman,55.35,4.53,29783
-deadlock,McGinnis,Venator,55.75,4.93,74005
-deadlock,McGinnis,Sinclair,56.09,5.27,23399
-deadlock,McGinnis,Pocket,57.02,6.2,26840
-deadlock,McGinnis,Mina,57.09,6.27,51591
-deadlock,McGinnis,Mirage,57.59,6.78,27345
-deadlock,Paradox,Graves,39.29,-7.3,152406
-deadlock,Paradox,Paige,40.36,-6.23,89512
-deadlock,Paradox,Rat King,40.48,-6.12,124661
-deadlock,Paradox,Seven,40.57,-6.03,103209
-deadlock,Paradox,Lady Geist,41.93,-4.66,77200
-deadlock,Paradox,Victor,42.38,-4.22,72709
-deadlock,Paradox,Baba,42.58,-4.02,29206
-deadlock,Paradox,Haze,42.93,-3.67,167608
-deadlock,Paradox,Dynamo,43.88,-2.72,63834
-deadlock,Paradox,Kelvin,44.03,-2.56,42596
-deadlock,Paradox,Deadman Danny,44.42,-2.18,72787
-deadlock,Paradox,Lash,44.83,-1.77,156163
-deadlock,Paradox,Warden,44.84,-1.76,90720
-deadlock,Paradox,Drifter,44.9,-1.7,122474
-deadlock,Paradox,McGinnis,44.93,-1.67,37700
-deadlock,Paradox,Abrams,44.96,-1.64,121963
-deadlock,Paradox,Nurse Harrow,45.13,-1.46,79887
-deadlock,Paradox,Ivy,45.33,-1.27,52431
-deadlock,Paradox,Apollo,46.16,-0.44,99318
-deadlock,Paradox,Violet,46.99,0.39,70622
-deadlock,Paradox,Calico,47.09,0.5,65179
-deadlock,Paradox,Billy,47.15,0.55,126429
-deadlock,Paradox,Infernus,47.24,0.65,103074
-deadlock,Paradox,Celeste,47.87,1.27,118256
-deadlock,Paradox,Mo & Krill,47.92,1.33,63933
-deadlock,Paradox,Vyper,48.02,1.42,39899
-deadlock,Paradox,Solomon,48.25,1.66,44582
-deadlock,Paradox,Yamato,48.49,1.89,97372
-deadlock,Paradox,Silver,48.51,1.91,108258
-deadlock,Paradox,Bebop,48.71,2.11,207447
-deadlock,Paradox,Vindicta,49.1,2.51,138424
-deadlock,Paradox,Rem,49.16,2.56,120787
-deadlock,Paradox,Grey Talon,49.26,2.66,80436
-deadlock,Paradox,Wraith,49.44,2.84,63294
-deadlock,Paradox,Holliday,49.49,2.89,115136
-deadlock,Paradox,Shiv,50.19,3.59,116799
-deadlock,Paradox,The Doorman,50.6,4.0,79259
-deadlock,Paradox,Viscous,50.63,4.03,52938
-deadlock,Paradox,Venator,50.65,4.05,153084
-deadlock,Paradox,Sinclair,50.85,4.25,43257
-deadlock,Paradox,Mina,51.92,5.32,144304
-deadlock,Paradox,Pocket,52.41,5.81,90734
-deadlock,Paradox,Mirage,52.48,5.89,35124
-deadlock,Dynamo,Seven,45.26,-6.96,143187
-deadlock,Dynamo,Graves,45.48,-6.75,125383
-deadlock,Dynamo,Paige,45.99,-6.23,157627
-deadlock,Dynamo,Rat King,46.94,-5.29,120540
-deadlock,Dynamo,Victor,47.97,-4.26,117156
-deadlock,Dynamo,Haze,48.1,-4.12,125157
-deadlock,Dynamo,Lady Geist,48.13,-4.09,112580
-deadlock,Dynamo,Baba,48.61,-3.61,30738
-deadlock,Dynamo,Kelvin,49.88,-2.35,36555
-deadlock,Dynamo,Ivy,50.33,-1.9,91310
-deadlock,Dynamo,McGinnis,50.42,-1.81,72580
-deadlock,Dynamo,Nurse Harrow,50.59,-1.64,84436
-deadlock,Dynamo,Abrams,50.96,-1.27,123744
-deadlock,Dynamo,Lash,51.11,-1.12,99087
-deadlock,Dynamo,Deadman Danny,51.33,-0.9,57631
-deadlock,Dynamo,Warden,51.47,-0.75,59096
-deadlock,Dynamo,Vindicta,51.85,-0.37,64686
-deadlock,Dynamo,Drifter,51.97,-0.26,171928
-deadlock,Dynamo,Infernus,52.72,0.49,152682
-deadlock,Dynamo,Billy,53.13,0.91,153538
-deadlock,Dynamo,Solomon,53.14,0.91,45962
-deadlock,Dynamo,Mo & Krill,53.48,1.26,46448
-deadlock,Dynamo,Calico,53.49,1.26,56571
-deadlock,Dynamo,Celeste,53.55,1.32,101644
-deadlock,Dynamo,Apollo,53.67,1.44,79580
-deadlock,Dynamo,Violet,54.22,2.0,67189
-deadlock,Dynamo,Wraith,54.26,2.03,96174
-deadlock,Dynamo,Grey Talon,54.26,2.04,45232
-deadlock,Dynamo,Bebop,55.21,2.98,110062
-deadlock,Dynamo,Shiv,55.28,3.06,167555
-deadlock,Dynamo,Yamato,55.36,3.14,63034
-deadlock,Dynamo,Sinclair,55.56,3.34,51486
-deadlock,Dynamo,Vyper,55.57,3.35,66145
-deadlock,Dynamo,Rem,55.58,3.35,136326
-deadlock,Dynamo,Holliday,55.81,3.59,43604
-deadlock,Dynamo,Viscous,56.06,3.83,48900
-deadlock,Dynamo,Paradox,56.12,3.89,63834
-deadlock,Dynamo,Silver,56.15,3.92,109147
-deadlock,Dynamo,Mirage,57.17,4.95,53293
-deadlock,Dynamo,The Doorman,57.24,5.01,64248
-deadlock,Dynamo,Venator,57.34,5.11,142586
-deadlock,Dynamo,Mina,57.35,5.13,86452
-deadlock,Dynamo,Pocket,58.34,6.11,46910
-deadlock,Kelvin,Seven,44.73,-7.22,53257
-deadlock,Kelvin,Graves,44.91,-7.04,57526
-deadlock,Kelvin,Haze,45.57,-6.38,65684
-deadlock,Kelvin,Paige,45.65,-6.3,48152
-deadlock,Kelvin,Rat King,46.72,-5.23,54608
-deadlock,Kelvin,Baba,48.48,-3.47,13288
-deadlock,Kelvin,Warden,48.64,-3.3,32413
-deadlock,Kelvin,Lady Geist,49.09,-2.86,44707
-deadlock,Kelvin,Nurse Harrow,49.89,-2.05,35180
-deadlock,Kelvin,Victor,50.07,-1.88,42242
-deadlock,Kelvin,McGinnis,50.12,-1.82,24505
-deadlock,Kelvin,Dynamo,50.12,-1.82,36555
-deadlock,Kelvin,Abrams,50.32,-1.63,54043
-deadlock,Kelvin,Drifter,50.92,-1.03,60050
-deadlock,Kelvin,Ivy,50.97,-0.98,31723
-deadlock,Kelvin,Lash,51.43,-0.51,53859
-deadlock,Kelvin,Infernus,51.5,-0.45,57291
-deadlock,Kelvin,Deadman Danny,51.73,-0.22,28284
-deadlock,Kelvin,Apollo,51.95,0.0,37530
-deadlock,Kelvin,Vindicta,52.68,0.74,45181
-deadlock,Kelvin,Billy,52.74,0.79,59057
-deadlock,Kelvin,Celeste,53.17,1.23,45260
-deadlock,Kelvin,Violet,53.37,1.42,28565
-deadlock,Kelvin,Bebop,53.5,1.55,65091
-deadlock,Kelvin,Silver,53.63,1.68,45721
-deadlock,Kelvin,Calico,53.64,1.69,26886
-deadlock,Kelvin,Wraith,53.73,1.78,39521
-deadlock,Kelvin,Mo & Krill,53.74,1.79,23064
-deadlock,Kelvin,Shiv,53.94,1.99,65182
-deadlock,Kelvin,Vyper,53.94,2.0,24477
-deadlock,Kelvin,Holliday,54.54,2.6,32495
-deadlock,Kelvin,Yamato,54.73,2.78,36614
-deadlock,Kelvin,Rem,54.82,2.87,52875
-deadlock,Kelvin,Solomon,55.17,3.22,19098
-deadlock,Kelvin,Grey Talon,55.37,3.42,28253
-deadlock,Kelvin,Viscous,55.51,3.56,22442
-deadlock,Kelvin,Paradox,55.97,4.02,42596
-deadlock,Kelvin,Venator,56.23,4.29,60119
-deadlock,Kelvin,Mirage,56.74,4.79,18781
-deadlock,Kelvin,Sinclair,56.78,4.84,20964
-deadlock,Kelvin,The Doorman,56.99,5.04,31642
-deadlock,Kelvin,Pocket,58.02,6.08,32377
-deadlock,Kelvin,Mina,58.71,6.77,50239
-deadlock,Haze,Graves,48.13,-6.43,228310
-deadlock,Haze,Paige,48.49,-6.07,146155
-deadlock,Haze,Seven,49.06,-5.5,229257
-deadlock,Haze,Rat King,50.07,-4.49,158390
-deadlock,Haze,Baba,50.88,-3.68,42661
-deadlock,Haze,Victor,51.09,-3.47,152293
-deadlock,Haze,Lady Geist,51.34,-3.22,168128
-deadlock,Haze,Deadman Danny,51.68,-2.87,99801
-deadlock,Haze,Dynamo,51.9,-2.66,125157
-deadlock,Haze,Abrams,52.03,-2.53,166111
-deadlock,Haze,Drifter,52.21,-2.35,248543
-deadlock,Haze,Lash,52.24,-2.31,226943
-deadlock,Haze,McGinnis,53.1,-1.46,75103
-deadlock,Haze,Warden,53.21,-1.35,150726
-deadlock,Haze,Ivy,53.34,-1.22,97131
-deadlock,Haze,Nurse Harrow,53.5,-1.06,107553
-deadlock,Haze,Calico,54.18,-0.38,104959
-deadlock,Haze,Kelvin,54.43,-0.12,65684
-deadlock,Haze,Violet,54.78,0.23,102450
-deadlock,Haze,Billy,54.9,0.34,199116
-deadlock,Haze,Vindicta,55.08,0.53,181643
-deadlock,Haze,Vyper,55.22,0.66,90130
-deadlock,Haze,Apollo,55.33,0.78,129080
-deadlock,Haze,Infernus,55.43,0.87,198653
-deadlock,Haze,Solomon,55.6,1.04,66986
-deadlock,Haze,Mo & Krill,56.06,1.5,75777
-deadlock,Haze,Holliday,56.07,1.51,115160
-deadlock,Haze,Celeste,56.31,1.75,169667
-deadlock,Haze,Bebop,56.38,1.83,252718
-deadlock,Haze,Yamato,56.45,1.9,135071
-deadlock,Haze,Silver,56.48,1.92,171052
-deadlock,Haze,Wraith,56.68,2.12,142526
-deadlock,Haze,Grey Talon,56.89,2.33,107521
-deadlock,Haze,Paradox,57.07,2.51,167608
-deadlock,Haze,Venator,57.66,3.1,262561
-deadlock,Haze,Rem,57.9,3.35,166974
-deadlock,Haze,The Doorman,58.01,3.45,111469
-deadlock,Haze,Viscous,58.47,3.92,74305
-deadlock,Haze,Mina,58.85,4.3,214210
-deadlock,Haze,Pocket,59.15,4.6,113683
-deadlock,Haze,Sinclair,59.31,4.75,67627
-deadlock,Haze,Shiv,59.64,5.08,176923
-deadlock,Haze,Mirage,60.0,5.45,71341
-deadlock,Holliday,Graves,40.33,-7.17,119978
-deadlock,Holliday,Rat King,41.55,-5.96,94596
-deadlock,Holliday,Seven,41.73,-5.77,80061
-deadlock,Holliday,Paige,41.74,-5.76,60806
-deadlock,Holliday,Baba,43.11,-4.39,20215
-deadlock,Holliday,Victor,43.38,-4.12,50463
-deadlock,Holliday,Lady Geist,43.52,-3.98,53440
-deadlock,Holliday,Haze,43.93,-3.57,115160
-deadlock,Holliday,Dynamo,44.19,-3.31,43604
-deadlock,Holliday,McGinnis,45.13,-2.37,28813
-deadlock,Holliday,Lash,45.18,-2.32,122465
-deadlock,Holliday,Deadman Danny,45.37,-2.13,53664
-deadlock,Holliday,Kelvin,45.46,-2.04,32495
-deadlock,Holliday,Warden,45.66,-1.84,65796
-deadlock,Holliday,Abrams,45.91,-1.59,88613
-deadlock,Holliday,Nurse Harrow,45.99,-1.51,59813
-deadlock,Holliday,Drifter,46.32,-1.18,99308
-deadlock,Holliday,Ivy,46.73,-0.77,39774
-deadlock,Holliday,Billy,47.34,-0.16,87873
-deadlock,Holliday,Apollo,47.98,0.47,75397
-deadlock,Holliday,Violet,48.36,0.86,50447
-deadlock,Holliday,Vindicta,48.38,0.88,100747
-deadlock,Holliday,Celeste,48.57,1.06,89039
-deadlock,Holliday,Mo & Krill,48.57,1.07,46438
-deadlock,Holliday,Calico,48.69,1.19,52709
-deadlock,Holliday,Solomon,48.74,1.24,32674
-deadlock,Holliday,Infernus,48.75,1.25,72389
-deadlock,Holliday,Bebop,49.16,1.66,160196
-deadlock,Holliday,Yamato,49.38,1.88,71477
-deadlock,Holliday,Silver,49.48,1.98,82031
-deadlock,Holliday,Grey Talon,49.64,2.14,58872
-deadlock,Holliday,Vyper,50.14,2.64,31743
-deadlock,Holliday,Rem,50.19,2.69,89066
-deadlock,Holliday,Wraith,50.2,2.7,48327
-deadlock,Holliday,Paradox,50.51,3.01,115136
-deadlock,Holliday,Shiv,51.12,3.62,86616
-deadlock,Holliday,Viscous,51.19,3.68,41430
-deadlock,Holliday,The Doorman,51.21,3.71,61098
-deadlock,Holliday,Venator,51.36,3.86,110197
-deadlock,Holliday,Sinclair,51.65,4.14,32977
-deadlock,Holliday,Mina,52.81,5.31,105192
-deadlock,Holliday,Pocket,52.91,5.41,72352
-deadlock,Holliday,Mirage,52.95,5.45,27012
-deadlock,Bebop,Paige,41.76,-6.51,144182
-deadlock,Bebop,Seven,42.23,-6.04,179044
-deadlock,Bebop,Graves,42.46,-5.81,229141
-deadlock,Bebop,Rat King,42.65,-5.62,195895
-deadlock,Bebop,Haze,43.62,-4.66,252718
-deadlock,Bebop,Baba,44.07,-4.2,40665
-deadlock,Bebop,Lady Geist,44.51,-3.76,140029
-deadlock,Bebop,Dynamo,44.79,-3.48,110062
-deadlock,Bebop,Victor,45.88,-2.39,119043
-deadlock,Bebop,Ivy,45.93,-2.34,89651
-deadlock,Bebop,Warden,46.5,-1.77,129454
-deadlock,Bebop,Kelvin,46.5,-1.77,65091
-deadlock,Bebop,Lash,46.59,-1.68,244217
-deadlock,Bebop,Deadman Danny,46.79,-1.48,101520
-deadlock,Bebop,Abrams,46.91,-1.36,200729
-deadlock,Bebop,Drifter,46.93,-1.34,198049
-deadlock,Bebop,McGinnis,47.13,-1.14,59615
-deadlock,Bebop,Nurse Harrow,47.78,-0.49,114124
-deadlock,Bebop,Apollo,48.55,0.28,145948
-deadlock,Bebop,Infernus,48.6,0.33,161152
-deadlock,Bebop,Calico,48.89,0.62,105375
-deadlock,Bebop,Solomon,49.21,0.94,64248
-deadlock,Bebop,Vindicta,49.23,0.96,174005
-deadlock,Bebop,Billy,49.53,1.26,200591
-deadlock,Bebop,Violet,49.61,1.34,96388
-deadlock,Bebop,Celeste,49.74,1.47,171328
-deadlock,Bebop,Mo & Krill,50.33,2.06,97799
-deadlock,Bebop,Grey Talon,50.35,2.08,118101
-deadlock,Bebop,Vyper,50.71,2.44,62517
-deadlock,Bebop,Silver,50.75,2.48,168291
-deadlock,Bebop,Wraith,50.84,2.57,105380
-deadlock,Bebop,Holliday,50.84,2.57,160196
-deadlock,Bebop,Shiv,50.95,2.68,217412
-deadlock,Bebop,Viscous,51.02,2.75,77740
-deadlock,Bebop,Yamato,51.09,2.82,150852
-deadlock,Bebop,Paradox,51.29,3.02,207447
-deadlock,Bebop,Sinclair,51.49,3.22,77447
-deadlock,Bebop,Rem,51.73,3.46,174231
-deadlock,Bebop,Venator,52.5,4.23,218692
-deadlock,Bebop,The Doorman,52.69,4.42,121659
-deadlock,Bebop,Pocket,53.12,4.85,106460
-deadlock,Bebop,Mina,53.47,5.2,205073
-deadlock,Bebop,Mirage,53.48,5.21,58243
-deadlock,Calico,Graves,42.06,-7.17,95738
-deadlock,Calico,Paige,42.89,-6.34,71324
-deadlock,Calico,Seven,43.63,-5.6,84351
-deadlock,Calico,Rat King,44.73,-4.5,91131
-deadlock,Calico,Baba,45.73,-3.5,18220
-deadlock,Calico,Haze,45.82,-3.41,104959
-deadlock,Calico,Victor,46.01,-3.22,64426
-deadlock,Calico,Lady Geist,46.01,-3.22,73811
-deadlock,Calico,Kelvin,46.36,-2.87,26886
-deadlock,Calico,Dynamo,46.51,-2.72,56571
-deadlock,Calico,Deadman Danny,46.51,-2.72,44720
-deadlock,Calico,Lash,47.42,-1.81,84517
-deadlock,Calico,Ivy,47.67,-1.57,45711
-deadlock,Calico,Warden,47.71,-1.53,53765
-deadlock,Calico,Drifter,47.74,-1.5,123676
-deadlock,Calico,Abrams,47.73,-1.5,78039
-deadlock,Calico,Nurse Harrow,47.94,-1.29,54614
-deadlock,Calico,McGinnis,48.27,-0.97,33697
-deadlock,Calico,Apollo,49.0,-0.23,62301
-deadlock,Calico,Vindicta,49.43,0.19,67515
-deadlock,Calico,Billy,49.5,0.27,80139
-deadlock,Calico,Mo & Krill,50.36,1.13,35299
-deadlock,Calico,Violet,50.4,1.16,45053
-deadlock,Calico,Celeste,50.65,1.42,73977
-deadlock,Calico,Silver,50.82,1.59,75991
-deadlock,Calico,Infernus,50.95,1.72,79790
-deadlock,Calico,Bebop,51.11,1.88,105375
-deadlock,Calico,Solomon,51.26,2.03,28425
-deadlock,Calico,Holliday,51.31,2.08,52709
-deadlock,Calico,Yamato,51.32,2.09,65952
-deadlock,Calico,Vyper,51.76,2.53,37992
-deadlock,Calico,Grey Talon,51.8,2.57,44693
-deadlock,Calico,Rem,52.44,3.2,80648
-deadlock,Calico,Shiv,52.47,3.24,122540
-deadlock,Calico,Wraith,52.54,3.31,55697
-deadlock,Calico,Viscous,52.88,3.65,35209
-deadlock,Calico,Paradox,52.91,3.67,65179
-deadlock,Calico,Sinclair,53.07,3.84,33387
-deadlock,Calico,Venator,53.24,4.01,93824
-deadlock,Calico,The Doorman,53.54,4.3,46129
-deadlock,Calico,Pocket,54.31,5.08,38403
-deadlock,Calico,Mina,54.61,5.38,85530
-deadlock,Calico,Mirage,55.94,6.7,29593
-deadlock,Grey Talon,Graves,41.27,-6.74,95075
-deadlock,Grey Talon,Paige,41.32,-6.7,58836
-deadlock,Grey Talon,Seven,42.44,-5.57,75958
-deadlock,Grey Talon,Rat King,42.65,-5.37,81997
-deadlock,Grey Talon,Haze,43.11,-4.9,107521
-deadlock,Grey Talon,Kelvin,44.63,-3.38,28253
-deadlock,Grey Talon,Lady Geist,44.71,-3.3,60141
-deadlock,Grey Talon,Victor,44.84,-3.18,55270
-deadlock,Grey Talon,Baba,45.61,-2.41,17851
-deadlock,Grey Talon,Dynamo,45.74,-2.28,45232
-deadlock,Grey Talon,Abrams,46.04,-1.98,71537
-deadlock,Grey Talon,Lash,46.06,-1.96,93604
-deadlock,Grey Talon,Drifter,46.2,-1.82,103941
-deadlock,Grey Talon,Warden,46.4,-1.62,54212
-deadlock,Grey Talon,Ivy,46.51,-1.51,38364
-deadlock,Grey Talon,McGinnis,46.64,-1.37,30578
-deadlock,Grey Talon,Nurse Harrow,47.21,-0.81,49349
-deadlock,Grey Talon,Deadman Danny,47.63,-0.39,43302
-deadlock,Grey Talon,Calico,48.2,0.19,44693
-deadlock,Grey Talon,Apollo,48.39,0.38,59982
-deadlock,Grey Talon,Violet,48.52,0.5,42685
-deadlock,Grey Talon,Billy,48.67,0.65,68074
-deadlock,Grey Talon,Infernus,49.01,0.99,74274
-deadlock,Grey Talon,Vindicta,49.37,1.35,78350
-deadlock,Grey Talon,Bebop,49.65,1.63,118101
-deadlock,Grey Talon,Yamato,49.75,1.73,63141
-deadlock,Grey Talon,Mo & Krill,49.83,1.81,34220
-deadlock,Grey Talon,Celeste,50.08,2.06,73201
-deadlock,Grey Talon,Solomon,50.13,2.11,27878
-deadlock,Grey Talon,Vyper,50.16,2.15,34566
-deadlock,Grey Talon,Holliday,50.36,2.35,58872
-deadlock,Grey Talon,Wraith,50.39,2.37,49192
-deadlock,Grey Talon,Silver,50.42,2.4,67357
-deadlock,Grey Talon,Rem,50.66,2.65,76498
-deadlock,Grey Talon,Paradox,50.74,2.73,80436
-deadlock,Grey Talon,Shiv,51.13,3.12,88263
-deadlock,Grey Talon,Viscous,51.57,3.56,34279
-deadlock,Grey Talon,Venator,51.93,3.91,93282
-deadlock,Grey Talon,The Doorman,52.2,4.18,48622
-deadlock,Grey Talon,Sinclair,52.23,4.21,31309
-deadlock,Grey Talon,Mirage,52.74,4.72,27054
-deadlock,Grey Talon,Mina,53.41,5.39,87012
-deadlock,Grey Talon,Pocket,54.41,6.39,53596
-deadlock,Shiv,Graves,38.98,-7.72,188888
-deadlock,Shiv,Paige,39.73,-6.97,154196
-deadlock,Shiv,Seven,39.98,-6.72,179224
-deadlock,Shiv,Haze,40.36,-6.34,176923
-deadlock,Shiv,Rat King,42.6,-4.1,227518
-deadlock,Shiv,Baba,43.74,-2.96,46177
-deadlock,Shiv,Lady Geist,44.22,-2.49,178138
-deadlock,Shiv,Lash,44.7,-2.01,178440
-deadlock,Shiv,Dynamo,44.72,-1.99,167555
-deadlock,Shiv,Deadman Danny,44.88,-1.82,97217
-deadlock,Shiv,Victor,44.9,-1.8,171293
-deadlock,Shiv,McGinnis,44.97,-1.74,94006
-deadlock,Shiv,Warden,45.27,-1.44,117564
-deadlock,Shiv,Ivy,45.62,-1.09,114570
-deadlock,Shiv,Drifter,45.65,-1.06,298742
-deadlock,Shiv,Nurse Harrow,45.81,-0.89,119034
-deadlock,Shiv,Kelvin,46.06,-0.64,65182
-deadlock,Shiv,Abrams,46.43,-0.28,207387
-deadlock,Shiv,Vindicta,47.16,0.45,125937
-deadlock,Shiv,Infernus,47.49,0.79,203736
-deadlock,Shiv,Calico,47.53,0.83,122540
-deadlock,Shiv,Apollo,47.82,1.12,138558
-deadlock,Shiv,Violet,48.07,1.37,101103
-deadlock,Shiv,Solomon,48.24,1.53,64240
-deadlock,Shiv,Celeste,48.41,1.71,167218
-deadlock,Shiv,Wraith,48.47,1.76,119404
-deadlock,Shiv,Billy,48.51,1.81,224971
-deadlock,Shiv,Vyper,48.75,2.05,86562
-deadlock,Shiv,Grey Talon,48.87,2.16,88263
-deadlock,Shiv,Holliday,48.88,2.18,86616
-deadlock,Shiv,Bebop,49.05,2.35,217412
-deadlock,Shiv,Yamato,49.46,2.76,142116
-deadlock,Shiv,Mo & Krill,49.56,2.86,85621
-deadlock,Shiv,Silver,49.56,2.86,182195
-deadlock,Shiv,Paradox,49.81,3.1,116799
-deadlock,Shiv,Rem,50.08,3.38,165757
-deadlock,Shiv,Viscous,50.65,3.95,80538
-deadlock,Shiv,The Doorman,50.69,3.99,89124
-deadlock,Shiv,Sinclair,51.05,4.35,67084
-deadlock,Shiv,Venator,51.15,4.44,206907
-deadlock,Shiv,Mina,52.04,5.34,170733
-deadlock,Shiv,Mirage,52.18,5.47,79008
-deadlock,Shiv,Pocket,52.48,5.78,92730
-deadlock,Ivy,Graves,44.14,-7.05,89150
-deadlock,Ivy,Seven,45.11,-6.07,97769
-deadlock,Ivy,Rat King,45.28,-5.91,83598
-deadlock,Ivy,Paige,45.54,-5.65,98090
-deadlock,Ivy,Haze,46.66,-4.53,97131
-deadlock,Ivy,Lady Geist,47.91,-3.28,79511
-deadlock,Ivy,Baba,48.21,-2.97,21139
-deadlock,Ivy,Victor,48.63,-2.55,77561
-deadlock,Ivy,Kelvin,49.03,-2.16,31723
-deadlock,Ivy,Deadman Danny,49.34,-1.85,43924
-deadlock,Ivy,Warden,49.35,-1.84,51396
-deadlock,Ivy,Lash,49.44,-1.75,79720
-deadlock,Ivy,Dynamo,49.67,-1.51,91310
-deadlock,Ivy,Nurse Harrow,49.78,-1.4,57111
-deadlock,Ivy,Drifter,49.84,-1.34,121473
-deadlock,Ivy,Abrams,49.99,-1.19,85927
-deadlock,Ivy,McGinnis,50.41,-0.78,45380
-deadlock,Ivy,Vindicta,51.69,0.5,54943
-deadlock,Ivy,Infernus,51.71,0.52,98071
-deadlock,Ivy,Apollo,51.97,0.79,59279
-deadlock,Ivy,Billy,52.18,0.99,100066
-deadlock,Ivy,Calico,52.33,1.14,45711
-deadlock,Ivy,Mo & Krill,52.6,1.41,36024
-deadlock,Ivy,Violet,52.68,1.5,46234
-deadlock,Ivy,Vyper,52.83,1.65,43966
-deadlock,Ivy,Solomon,53.07,1.88,30570
-deadlock,Ivy,Celeste,53.08,1.9,71639
-deadlock,Ivy,Holliday,53.27,2.08,39774
-deadlock,Ivy,Grey Talon,53.49,2.31,38364
-deadlock,Ivy,Rem,53.7,2.52,89516
-deadlock,Ivy,Yamato,53.94,2.75,53698
-deadlock,Ivy,Wraith,54.0,2.81,64682
-deadlock,Ivy,Bebop,54.07,2.89,89651
-deadlock,Ivy,Silver,54.15,2.96,75453
-deadlock,Ivy,Shiv,54.38,3.2,114570
-deadlock,Ivy,Viscous,54.66,3.48,38234
-deadlock,Ivy,Paradox,54.67,3.49,52431
-deadlock,Ivy,The Doorman,55.37,4.18,47248
-deadlock,Ivy,Venator,55.6,4.41,96789
-deadlock,Ivy,Sinclair,55.67,4.48,33026
-deadlock,Ivy,Mina,56.31,5.12,74609
-deadlock,Ivy,Mirage,56.46,5.27,34065
-deadlock,Ivy,Pocket,57.28,6.09,40242
-deadlock,Warden,Graves,45.41,-6.47,107533
-deadlock,Warden,Seven,45.53,-6.35,100531
-deadlock,Warden,Rat King,45.82,-6.06,103166
-deadlock,Warden,Paige,45.89,-5.99,62892
-deadlock,Warden,Haze,46.79,-5.09,150726
-deadlock,Warden,Baba,47.38,-4.5,22061
-deadlock,Warden,Dynamo,48.53,-3.35,59096
-deadlock,Warden,Lady Geist,48.87,-3.01,66610
-deadlock,Warden,Victor,49.23,-2.65,70615
-deadlock,Warden,Lash,49.53,-2.35,112617
-deadlock,Warden,Deadman Danny,49.8,-2.08,53062
-deadlock,Warden,Nurse Harrow,49.96,-1.92,57391
-deadlock,Warden,Abrams,50.58,-1.3,95143
-deadlock,Warden,McGinnis,50.63,-1.25,36047
-deadlock,Warden,Ivy,50.65,-1.23,51396
-deadlock,Warden,Drifter,50.66,-1.22,109263
-deadlock,Warden,Infernus,51.0,-0.88,105127
-deadlock,Warden,Kelvin,51.36,-0.52,32413
-deadlock,Warden,Vindicta,51.8,-0.08,94805
-deadlock,Warden,Calico,52.29,0.42,53765
-deadlock,Warden,Mo & Krill,52.57,0.69,44809
-deadlock,Warden,Apollo,52.69,0.81,66775
-deadlock,Warden,Violet,52.88,1.01,54550
-deadlock,Warden,Billy,53.03,1.15,100070
-deadlock,Warden,Solomon,53.44,1.56,35807
-deadlock,Warden,Bebop,53.5,1.62,129454
-deadlock,Warden,Grey Talon,53.6,1.72,54212
-deadlock,Warden,Celeste,53.75,1.87,88079
-deadlock,Warden,Wraith,53.84,1.97,65738
-deadlock,Warden,Vyper,54.26,2.38,36883
-deadlock,Warden,Holliday,54.34,2.46,65796
-deadlock,Warden,Silver,54.36,2.48,86505
-deadlock,Warden,Shiv,54.73,2.86,117564
-deadlock,Warden,Yamato,54.78,2.91,66784
-deadlock,Warden,Paradox,55.16,3.29,90720
-deadlock,Warden,Rem,55.42,3.54,84449
-deadlock,Warden,Viscous,55.65,3.77,42338
-deadlock,Warden,The Doorman,56.13,4.25,58219
-deadlock,Warden,Sinclair,56.18,4.3,33586
-deadlock,Warden,Venator,56.25,4.37,132270
-deadlock,Warden,Mirage,56.61,4.73,34488
-deadlock,Warden,Mina,57.07,5.19,105725
-deadlock,Warden,Pocket,57.94,6.07,64042
-deadlock,Yamato,Graves,40.21,-7.38,124524
-deadlock,Yamato,Paige,40.3,-7.29,79323
-deadlock,Yamato,Seven,41.12,-6.47,105528
-deadlock,Yamato,Rat King,42.68,-4.91,124431
-deadlock,Yamato,Haze,43.55,-4.04,135071
-deadlock,Yamato,Lady Geist,43.8,-3.79,88474
-deadlock,Yamato,Baba,43.86,-3.73,24855
-deadlock,Yamato,Dynamo,44.64,-2.95,63034
-deadlock,Yamato,Victor,44.9,-2.69,78886
-deadlock,Yamato,Warden,45.22,-2.37,66784
-deadlock,Yamato,Kelvin,45.27,-2.32,36614
-deadlock,Yamato,McGinnis,45.98,-1.61,41073
-deadlock,Yamato,Lash,46.03,-1.56,118829
-deadlock,Yamato,Ivy,46.06,-1.53,53698
-deadlock,Yamato,Abrams,46.07,-1.52,104207
-deadlock,Yamato,Drifter,46.32,-1.27,145823
-deadlock,Yamato,Nurse Harrow,46.44,-1.15,65784
-deadlock,Yamato,Deadman Danny,46.65,-0.94,59288
-deadlock,Yamato,Apollo,47.68,0.09,80926
-deadlock,Yamato,Solomon,47.87,0.28,36667
-deadlock,Yamato,Mo & Krill,48.29,0.7,47482
-deadlock,Yamato,Billy,48.28,0.7,112179
-deadlock,Yamato,Violet,48.38,0.79,59636
-deadlock,Yamato,Infernus,48.63,1.04,103375
-deadlock,Yamato,Calico,48.68,1.09,65952
-deadlock,Yamato,Celeste,48.68,1.09,104877
-deadlock,Yamato,Bebop,48.91,1.32,150852
-deadlock,Yamato,Vindicta,49.74,2.16,96591
-deadlock,Yamato,Silver,50.08,2.5,96082
-deadlock,Yamato,Grey Talon,50.25,2.67,63141
-deadlock,Yamato,Shiv,50.54,2.95,142116
-deadlock,Yamato,Vyper,50.54,2.95,40839
-deadlock,Yamato,Holliday,50.62,3.03,71477
-deadlock,Yamato,Wraith,50.65,3.06,64019
-deadlock,Yamato,Viscous,50.67,3.08,45389
-deadlock,Yamato,Rem,51.25,3.66,100432
-deadlock,Yamato,The Doorman,51.39,3.8,61624
-deadlock,Yamato,Paradox,51.51,3.92,97372
-deadlock,Yamato,Sinclair,51.83,4.24,38687
-deadlock,Yamato,Venator,51.91,4.33,123942
-deadlock,Yamato,Mina,52.13,4.54,126595
-deadlock,Yamato,Pocket,53.09,5.5,67478
-deadlock,Yamato,Mirage,53.32,5.74,36295
-deadlock,Lash,Graves,45.29,-6.78,185945
-deadlock,Lash,Seven,45.44,-6.63,160199
-deadlock,Lash,Rat King,45.88,-6.19,143870
-deadlock,Lash,Paige,46.02,-6.05,113642
-deadlock,Lash,Baba,47.35,-4.73,35509
-deadlock,Lash,Haze,47.76,-4.32,226943
-deadlock,Lash,Lady Geist,48.27,-3.8,109541
-deadlock,Lash,Kelvin,48.57,-3.51,53859
-deadlock,Lash,Victor,48.85,-3.22,106631
-deadlock,Lash,Dynamo,48.89,-3.18,99087
-deadlock,Lash,Abrams,50.12,-1.95,168182
-deadlock,Lash,McGinnis,50.37,-1.71,52935
-deadlock,Lash,Warden,50.47,-1.6,112617
-deadlock,Lash,Ivy,50.56,-1.51,79720
-deadlock,Lash,Deadman Danny,50.83,-1.24,84813
-deadlock,Lash,Drifter,51.12,-0.95,175735
-deadlock,Lash,Nurse Harrow,51.58,-0.5,91719
-deadlock,Lash,Apollo,51.73,-0.34,121235
-deadlock,Lash,Billy,52.19,0.11,175484
-deadlock,Lash,Vindicta,52.2,0.13,136905
-deadlock,Lash,Calico,52.58,0.51,84517
-deadlock,Lash,Celeste,53.02,0.94,143374
-deadlock,Lash,Violet,53.17,1.09,85556
-deadlock,Lash,Infernus,53.37,1.29,144659
-deadlock,Lash,Bebop,53.41,1.34,244217
-deadlock,Lash,Mo & Krill,53.6,1.52,80752
-deadlock,Lash,Solomon,53.79,1.72,54388
-deadlock,Lash,Grey Talon,53.94,1.87,93604
-deadlock,Lash,Yamato,53.97,1.9,118829
-deadlock,Lash,Wraith,54.3,2.22,99387
-deadlock,Lash,Vyper,54.48,2.4,61853
-deadlock,Lash,Silver,54.59,2.51,134693
-deadlock,Lash,Holliday,54.82,2.74,122465
-deadlock,Lash,Paradox,55.17,3.1,156163
-deadlock,Lash,Shiv,55.3,3.23,178440
-deadlock,Lash,Rem,55.45,3.38,138938
-deadlock,Lash,Viscous,56.03,3.96,65607
-deadlock,Lash,Venator,56.26,4.19,195298
-deadlock,Lash,Sinclair,56.3,4.22,61240
-deadlock,Lash,The Doorman,56.35,4.28,96449
-deadlock,Lash,Mina,56.64,4.57,179170
-deadlock,Lash,Pocket,57.15,5.08,98821
-deadlock,Lash,Mirage,57.77,5.7,54318
-deadlock,Viscous,Graves,38.57,-7.67,69851
-deadlock,Viscous,Seven,39.92,-6.32,60053
-deadlock,Viscous,Rat King,40.43,-5.81,68360
-deadlock,Viscous,Haze,41.53,-4.72,74305
-deadlock,Viscous,Paige,41.57,-4.68,53020
-deadlock,Viscous,Baba,42.47,-3.77,14992
-deadlock,Viscous,Victor,43.05,-3.19,51429
-deadlock,Viscous,Lady Geist,43.13,-3.11,50018
-deadlock,Viscous,Abrams,43.91,-2.33,60657
-deadlock,Viscous,Dynamo,43.94,-2.3,48900
-deadlock,Viscous,Lash,43.97,-2.27,65607
-deadlock,Viscous,Deadman Danny,44.01,-2.24,34476
-deadlock,Viscous,Warden,44.35,-1.89,42338
-deadlock,Viscous,Kelvin,44.49,-1.76,22442
-deadlock,Viscous,Nurse Harrow,45.03,-1.21,40472
-deadlock,Viscous,Drifter,45.21,-1.04,77988
-deadlock,Viscous,Ivy,45.34,-0.91,38234
-deadlock,Viscous,McGinnis,45.37,-0.87,25419
-deadlock,Viscous,Vindicta,46.78,0.53,54074
-deadlock,Viscous,Apollo,46.98,0.73,46182
-deadlock,Viscous,Calico,47.12,0.87,35209
-deadlock,Viscous,Billy,47.31,1.06,65188
-deadlock,Viscous,Celeste,47.41,1.17,54258
-deadlock,Viscous,Violet,47.54,1.3,34929
-deadlock,Viscous,Solomon,47.84,1.6,24018
-deadlock,Viscous,Infernus,47.98,1.74,61273
-deadlock,Viscous,Mo & Krill,48.13,1.89,27575
-deadlock,Viscous,Vyper,48.17,1.93,30104
-deadlock,Viscous,Grey Talon,48.43,2.18,34279
-deadlock,Viscous,Rem,48.42,2.18,65518
-deadlock,Viscous,Holliday,48.81,2.57,41430
-deadlock,Viscous,Silver,48.93,2.69,57898
-deadlock,Viscous,Bebop,48.98,2.73,77740
-deadlock,Viscous,Wraith,49.13,2.89,37711
-deadlock,Viscous,Yamato,49.33,3.08,45389
-deadlock,Viscous,Shiv,49.35,3.11,80538
-deadlock,Viscous,Paradox,49.37,3.13,52938
-deadlock,Viscous,Venator,50.12,3.88,68217
-deadlock,Viscous,Sinclair,50.49,4.24,26445
-deadlock,Viscous,The Doorman,50.67,4.42,39572
-deadlock,Viscous,Pocket,51.34,5.1,36699
-deadlock,Viscous,Mirage,51.65,5.4,22269
-deadlock,Viscous,Mina,51.92,5.67,58528
-deadlock,Pocket,Graves,37.83,-6.66,98834
-deadlock,Pocket,Seven,38.08,-6.41,79833
-deadlock,Pocket,Paige,38.37,-6.12,53088
-deadlock,Pocket,Rat King,38.63,-5.87,85847
-deadlock,Pocket,Lady Geist,40.33,-4.17,57393
-deadlock,Pocket,Baba,40.59,-3.9,20620
-deadlock,Pocket,Victor,40.61,-3.88,54447
-deadlock,Pocket,Haze,40.85,-3.64,113683
-deadlock,Pocket,Dynamo,41.66,-2.83,46910
-deadlock,Pocket,Kelvin,41.98,-2.51,32377
-deadlock,Pocket,Warden,42.06,-2.44,64042
-deadlock,Pocket,Deadman Danny,42.66,-1.83,46803
-deadlock,Pocket,Ivy,42.72,-1.77,40242
-deadlock,Pocket,Abrams,42.84,-1.65,70803
-deadlock,Pocket,Lash,42.85,-1.64,98821
-deadlock,Pocket,McGinnis,42.98,-1.51,26840
-deadlock,Pocket,Drifter,43.28,-1.21,89809
-deadlock,Pocket,Nurse Harrow,44.2,-0.3,53124
-deadlock,Pocket,Mo & Krill,44.59,0.1,34336
-deadlock,Pocket,Vindicta,44.73,0.23,88834
-deadlock,Pocket,Apollo,45.25,0.76,62993
-deadlock,Pocket,Infernus,45.43,0.93,75104
-deadlock,Pocket,Grey Talon,45.59,1.1,53596
-deadlock,Pocket,Solomon,45.63,1.14,29690
-deadlock,Pocket,Calico,45.69,1.2,38403
-deadlock,Pocket,Billy,45.81,1.32,64551
-deadlock,Pocket,Violet,45.87,1.38,48527
-deadlock,Pocket,Celeste,45.92,1.43,77781
-deadlock,Pocket,Vyper,46.63,2.14,28923
-deadlock,Pocket,Wraith,46.68,2.19,45183
-deadlock,Pocket,Bebop,46.88,2.39,106460
-deadlock,Pocket,Yamato,46.91,2.42,67478
-deadlock,Pocket,Holliday,47.09,2.6,72352
-deadlock,Pocket,Shiv,47.52,3.03,92730
-deadlock,Pocket,Paradox,47.59,3.1,90734
-deadlock,Pocket,Silver,47.6,3.11,73484
-deadlock,Pocket,Sinclair,47.75,3.26,32071
-deadlock,Pocket,Rem,47.78,3.29,80193
-deadlock,Pocket,The Doorman,48.59,4.1,52440
-deadlock,Pocket,Viscous,48.66,4.17,36699
-deadlock,Pocket,Venator,48.9,4.41,100279
-deadlock,Pocket,Mina,49.19,4.7,101589
-deadlock,Pocket,Mirage,49.65,5.16,30471
-deadlock,Mirage,Graves,37.01,-7.32,60036
-deadlock,Mirage,Paige,38.03,-6.3,53463
-deadlock,Mirage,Rat King,38.83,-5.51,53107
-deadlock,Mirage,Seven,39.14,-5.2,62390
-deadlock,Mirage,Haze,40.0,-4.34,71341
-deadlock,Mirage,Lady Geist,40.39,-3.95,49122
-deadlock,Mirage,Baba,40.96,-3.37,13651
-deadlock,Mirage,Victor,41.39,-2.94,47306
-deadlock,Mirage,Lash,42.23,-2.11,54318
-deadlock,Mirage,Drifter,42.32,-2.02,75694
-deadlock,Mirage,McGinnis,42.41,-1.93,27345
-deadlock,Mirage,Deadman Danny,42.45,-1.88,29034
-deadlock,Mirage,Abrams,42.8,-1.54,53601
-deadlock,Mirage,Dynamo,42.83,-1.51,53293
-deadlock,Mirage,Kelvin,43.26,-1.07,18781
-deadlock,Mirage,Nurse Harrow,43.31,-1.02,32276
-deadlock,Mirage,Warden,43.39,-0.94,34488
-deadlock,Mirage,Ivy,43.54,-0.79,34065
-deadlock,Mirage,Calico,44.06,-0.27,29593
-deadlock,Mirage,Apollo,44.96,0.63,39096
-deadlock,Mirage,Billy,45.28,0.95,61478
-deadlock,Mirage,Violet,45.42,1.08,31086
-deadlock,Mirage,Solomon,45.88,1.54,20029
-deadlock,Mirage,Mo & Krill,45.89,1.56,23471
-deadlock,Mirage,Celeste,46.15,1.81,48346
-deadlock,Mirage,Vindicta,46.33,2.0,36078
-deadlock,Mirage,Infernus,46.45,2.11,60969
-deadlock,Mirage,Bebop,46.52,2.18,58243
-deadlock,Mirage,Silver,46.65,2.31,49461
-deadlock,Mirage,Yamato,46.68,2.34,36295
-deadlock,Mirage,Holliday,47.05,2.72,27012
-deadlock,Mirage,Wraith,47.06,2.73,38807
-deadlock,Mirage,Vyper,47.18,2.85,26214
-deadlock,Mirage,Grey Talon,47.26,2.93,27054
-deadlock,Mirage,Paradox,47.52,3.18,35124
-deadlock,Mirage,Rem,47.55,3.21,48575
-deadlock,Mirage,Shiv,47.82,3.49,79008
-deadlock,Mirage,The Doorman,47.96,3.63,29815
-deadlock,Mirage,Viscous,48.35,4.02,22269
-deadlock,Mirage,Sinclair,48.83,4.5,21434
-deadlock,Mirage,Venator,49.14,4.8,64942
-deadlock,Mirage,Mina,49.18,4.84,56682
-deadlock,Mirage,Pocket,50.35,6.02,30471
-deadlock,Vyper,Graves,39.48,-7.89,73588
-deadlock,Vyper,Paige,41.13,-6.24,64763
-deadlock,Vyper,Seven,41.96,-5.41,80283
-deadlock,Vyper,Rat King,42.81,-4.56,72052
-deadlock,Vyper,Baba,43.32,-4.05,16409
-deadlock,Vyper,Lady Geist,43.85,-3.52,60304
-deadlock,Vyper,Deadman Danny,44.37,-3.0,36110
-deadlock,Vyper,Dynamo,44.43,-2.94,66145
-deadlock,Vyper,Haze,44.78,-2.59,90130
-deadlock,Vyper,Victor,45.14,-2.23,61275
-deadlock,Vyper,Lash,45.52,-1.85,61853
-deadlock,Vyper,Warden,45.74,-1.63,36883
-deadlock,Vyper,McGinnis,45.95,-1.42,35315
-deadlock,Vyper,Kelvin,46.06,-1.31,24477
-deadlock,Vyper,Abrams,46.31,-1.06,62283
-deadlock,Vyper,Nurse Harrow,46.56,-0.81,41865
-deadlock,Vyper,Drifter,46.66,-0.71,100697
-deadlock,Vyper,Ivy,47.17,-0.2,43966
-deadlock,Vyper,Billy,47.37,-0.0,72915
-deadlock,Vyper,Apollo,47.57,0.2,48028
-deadlock,Vyper,Vindicta,47.8,0.43,50483
-deadlock,Vyper,Calico,48.24,0.87,37992
-deadlock,Vyper,Infernus,48.47,1.1,72776
-deadlock,Vyper,Solomon,48.64,1.27,24880
-deadlock,Vyper,Violet,48.69,1.32,36923
-deadlock,Vyper,Celeste,48.75,1.38,61184
-deadlock,Vyper,Mo & Krill,48.9,1.53,25734
-deadlock,Vyper,Bebop,49.29,1.92,62517
-deadlock,Vyper,Yamato,49.46,2.1,40839
-deadlock,Vyper,Grey Talon,49.84,2.47,34566
-deadlock,Vyper,Holliday,49.86,2.49,31743
-deadlock,Vyper,Wraith,50.05,2.68,49083
-deadlock,Vyper,Silver,50.18,2.81,63310
-deadlock,Vyper,Rem,50.47,3.1,64101
-deadlock,Vyper,Shiv,51.25,3.88,86562
-deadlock,Vyper,Venator,51.58,4.21,87462
-deadlock,Vyper,Sinclair,51.61,4.24,26854
-deadlock,Vyper,The Doorman,51.82,4.45,35509
-deadlock,Vyper,Viscous,51.83,4.46,30104
-deadlock,Vyper,Paradox,51.98,4.61,39899
-deadlock,Vyper,Mina,52.11,4.74,63207
-deadlock,Vyper,Mirage,52.82,5.45,26214
-deadlock,Vyper,Pocket,53.37,6.0,28923
-deadlock,Sinclair,Graves,40.33,-5.63,68924
-deadlock,Sinclair,Haze,40.69,-5.26,67627
-deadlock,Sinclair,Paige,41.07,-4.88,51267
-deadlock,Sinclair,Seven,41.14,-4.82,64420
-deadlock,Sinclair,Rat King,41.36,-4.59,57280
-deadlock,Sinclair,Baba,41.72,-4.24,13199
-deadlock,Sinclair,Lady Geist,42.36,-3.59,45121
-deadlock,Sinclair,Drifter,43.18,-2.77,75796
-deadlock,Sinclair,Kelvin,43.22,-2.74,20964
-deadlock,Sinclair,Victor,43.55,-2.41,43392
-deadlock,Sinclair,Lash,43.7,-2.25,61240
-deadlock,Sinclair,Warden,43.82,-2.13,33586
-deadlock,Sinclair,McGinnis,43.91,-2.04,23399
-deadlock,Sinclair,Deadman Danny,43.92,-2.04,30734
-deadlock,Sinclair,Abrams,43.94,-2.01,53838
-deadlock,Sinclair,Ivy,44.33,-1.62,33026
-deadlock,Sinclair,Dynamo,44.44,-1.52,51486
-deadlock,Sinclair,Nurse Harrow,45.1,-0.86,34527
-deadlock,Sinclair,Mo & Krill,45.95,-0.01,23691
-deadlock,Sinclair,Infernus,46.13,0.17,59127
-deadlock,Sinclair,Billy,46.21,0.26,60205
-deadlock,Sinclair,Vindicta,46.89,0.93,50790
-deadlock,Sinclair,Calico,46.93,0.97,33387
-deadlock,Sinclair,Apollo,47.07,1.11,41126
-deadlock,Sinclair,Violet,47.43,1.47,30272
-deadlock,Sinclair,Grey Talon,47.77,1.81,31309
-deadlock,Sinclair,Solomon,47.88,1.93,19139
-deadlock,Sinclair,Celeste,48.1,2.14,50591
-deadlock,Sinclair,Yamato,48.17,2.22,38687
-deadlock,Sinclair,Holliday,48.35,2.4,32977
-deadlock,Sinclair,Vyper,48.39,2.44,26854
-deadlock,Sinclair,Bebop,48.51,2.56,77447
-deadlock,Sinclair,Shiv,48.95,2.99,67084
-deadlock,Sinclair,Silver,48.99,3.03,49812
-deadlock,Sinclair,Paradox,49.15,3.19,43257
-deadlock,Sinclair,Wraith,49.26,3.3,38955
-deadlock,Sinclair,Viscous,49.51,3.56,26445
-deadlock,Sinclair,Venator,49.67,3.71,60807
-deadlock,Sinclair,Rem,49.67,3.72,54575
-deadlock,Sinclair,The Doorman,50.51,4.55,33395
-deadlock,Sinclair,Mirage,51.17,5.21,21434
-deadlock,Sinclair,Mina,51.48,5.52,57007
-deadlock,Sinclair,Pocket,52.25,6.3,32071
-deadlock,Mina,Graves,37.75,-6.87,200730
-deadlock,Mina,Rat King,37.95,-6.68,135157
-deadlock,Mina,Paige,38.27,-6.36,111632
-deadlock,Mina,Seven,39.19,-5.43,163802
-deadlock,Mina,Victor,40.7,-3.93,107382
-deadlock,Mina,Lady Geist,40.89,-3.73,129260
-deadlock,Mina,Haze,41.15,-3.48,214210
-deadlock,Mina,Kelvin,41.29,-3.34,50239
-deadlock,Mina,Baba,41.78,-2.84,38476
-deadlock,Mina,Nurse Harrow,42.55,-2.08,85472
-deadlock,Mina,Dynamo,42.65,-1.98,86452
-deadlock,Mina,McGinnis,42.91,-1.71,51591
-deadlock,Mina,Warden,42.93,-1.69,105725
-deadlock,Mina,Drifter,43.03,-1.59,207622
-deadlock,Mina,Abrams,43.21,-1.41,130777
-deadlock,Mina,Lash,43.36,-1.27,179170
-deadlock,Mina,Ivy,43.69,-0.93,74609
-deadlock,Mina,Deadman Danny,44.06,-0.56,86324
-deadlock,Mina,Mo & Krill,45.28,0.66,58248
-deadlock,Mina,Calico,45.39,0.76,85530
-deadlock,Mina,Apollo,45.52,0.9,118253
-deadlock,Mina,Billy,45.72,1.1,141261
-deadlock,Mina,Celeste,45.92,1.29,159594
-deadlock,Mina,Vindicta,46.1,1.48,138435
-deadlock,Mina,Violet,46.11,1.49,88879
-deadlock,Mina,Infernus,46.32,1.69,149105
-deadlock,Mina,Bebop,46.53,1.91,205073
-deadlock,Mina,Grey Talon,46.59,1.97,87012
-deadlock,Mina,Solomon,46.94,2.31,51703
-deadlock,Mina,Holliday,47.19,2.56,105192
-deadlock,Mina,Silver,47.32,2.7,139628
-deadlock,Mina,Wraith,47.48,2.85,101840
-deadlock,Mina,Rem,47.57,2.94,135340
-deadlock,Mina,Yamato,47.87,3.24,126595
-deadlock,Mina,Vyper,47.89,3.27,63207
-deadlock,Mina,Shiv,47.96,3.33,170733
-deadlock,Mina,Viscous,48.08,3.46,58528
-deadlock,Mina,Paradox,48.08,3.46,144304
-deadlock,Mina,Venator,48.37,3.74,184098
-deadlock,Mina,The Doorman,48.43,3.8,86863
-deadlock,Mina,Sinclair,48.52,3.9,57007
-deadlock,Mina,Pocket,50.81,6.18,101589
-deadlock,Mina,Mirage,50.82,6.2,56682
-deadlock,Drifter,Graves,44.4,-7.1,224311
-deadlock,Drifter,Paige,45.3,-6.2,176393
-deadlock,Drifter,Seven,45.37,-6.13,229090
-deadlock,Drifter,Rat King,46.68,-4.82,227661
-deadlock,Drifter,Baba,47.15,-4.35,47972
-deadlock,Drifter,Haze,47.79,-3.71,248543
-deadlock,Drifter,Lady Geist,47.94,-3.57,193284
-deadlock,Drifter,Dynamo,48.03,-3.47,171928
-deadlock,Drifter,Lash,48.88,-2.63,175735
-deadlock,Drifter,Victor,49.07,-2.43,177328
-deadlock,Drifter,Kelvin,49.08,-2.42,60050
-deadlock,Drifter,Warden,49.34,-2.16,109263
-deadlock,Drifter,Deadman Danny,49.6,-1.91,107898
-deadlock,Drifter,Abrams,49.86,-1.65,181001
-deadlock,Drifter,McGinnis,50.09,-1.41,99408
-deadlock,Drifter,Ivy,50.16,-1.35,121473
-deadlock,Drifter,Nurse Harrow,50.38,-1.13,128112
-deadlock,Drifter,Mo & Krill,52.13,0.62,66662
-deadlock,Drifter,Calico,52.26,0.76,123676
-deadlock,Drifter,Vindicta,52.29,0.79,147216
-deadlock,Drifter,Infernus,52.41,0.9,201706
-deadlock,Drifter,Apollo,52.41,0.91,149446
-deadlock,Drifter,Violet,52.55,1.05,108152
-deadlock,Drifter,Billy,52.97,1.47,195909
-deadlock,Drifter,Bebop,53.07,1.57,198049
-deadlock,Drifter,Solomon,53.23,1.73,70430
-deadlock,Drifter,Vyper,53.34,1.83,100697
-deadlock,Drifter,Celeste,53.65,2.14,182876
-deadlock,Drifter,Holliday,53.68,2.17,99308
-deadlock,Drifter,Yamato,53.68,2.18,145823
-deadlock,Drifter,Grey Talon,53.8,2.29,103941
-deadlock,Drifter,Silver,54.06,2.55,187201
-deadlock,Drifter,Wraith,54.25,2.75,149573
-deadlock,Drifter,Shiv,54.35,2.85,298742
-deadlock,Drifter,Viscous,54.79,3.29,77988
-deadlock,Drifter,Rem,54.81,3.3,192304
-deadlock,Drifter,Paradox,55.1,3.59,122474
-deadlock,Drifter,Venator,55.86,4.36,243717
-deadlock,Drifter,The Doorman,56.15,4.64,102233
-deadlock,Drifter,Pocket,56.72,5.22,89809
-deadlock,Drifter,Sinclair,56.82,5.31,75796
-deadlock,Drifter,Mina,56.97,5.46,207622
-deadlock,Drifter,Mirage,57.68,6.18,75694
-deadlock,Venator,Paige,38.44,-7.08,141947
-deadlock,Venator,Graves,38.73,-6.79,215860
-deadlock,Venator,Rat King,38.92,-6.6,183937
-deadlock,Venator,Seven,40.12,-5.4,218918
-deadlock,Venator,Lady Geist,42.11,-3.42,160749
-deadlock,Venator,Haze,42.34,-3.18,262561
-deadlock,Venator,Dynamo,42.66,-2.86,142586
-deadlock,Venator,Baba,42.81,-2.71,42110
-deadlock,Venator,Victor,43.02,-2.5,151458
-deadlock,Venator,Nurse Harrow,43.49,-2.03,98527
-deadlock,Venator,Deadman Danny,43.72,-1.8,98704
-deadlock,Venator,Lash,43.74,-1.79,195298
-deadlock,Venator,Warden,43.75,-1.77,132270
-deadlock,Venator,Kelvin,43.77,-1.76,60119
-deadlock,Venator,Abrams,43.88,-1.64,170756
-deadlock,Venator,Drifter,44.14,-1.39,243717
-deadlock,Venator,McGinnis,44.25,-1.27,74005
-deadlock,Venator,Ivy,44.4,-1.12,96789
-deadlock,Venator,Apollo,46.4,0.88,129945
-deadlock,Venator,Billy,46.64,1.12,209882
-deadlock,Venator,Infernus,46.74,1.22,178327
-deadlock,Venator,Calico,46.76,1.23,93824
-deadlock,Venator,Celeste,47.02,1.49,160691
-deadlock,Venator,Violet,47.04,1.51,96497
-deadlock,Venator,Solomon,47.08,1.56,60601
-deadlock,Venator,Vindicta,47.15,1.63,158084
-deadlock,Venator,Bebop,47.5,1.98,218692
-deadlock,Venator,Mo & Krill,47.71,2.19,79742
-deadlock,Venator,Grey Talon,48.07,2.55,93282
-deadlock,Venator,Yamato,48.09,2.56,123942
-deadlock,Venator,Vyper,48.42,2.9,87462
-deadlock,Venator,Holliday,48.64,3.11,110197
-deadlock,Venator,Silver,48.65,3.13,173602
-deadlock,Venator,Shiv,48.85,3.33,206907
-deadlock,Venator,Wraith,48.94,3.42,137033
-deadlock,Venator,Rem,48.98,3.46,149698
-deadlock,Venator,Paradox,49.35,3.83,153084
-deadlock,Venator,Viscous,49.88,4.35,68217
-deadlock,Venator,The Doorman,49.97,4.44,98358
-deadlock,Venator,Sinclair,50.33,4.81,60807
-deadlock,Venator,Mirage,50.86,5.34,64942
-deadlock,Venator,Pocket,51.1,5.57,100279
-deadlock,Venator,Mina,51.63,6.11,184098
-deadlock,Victor,Graves,46.22,-6.76,130889
-deadlock,Victor,Paige,46.65,-6.34,111888
-deadlock,Victor,Seven,47.13,-5.86,148906
-deadlock,Victor,Rat King,48.3,-4.68,145275
-deadlock,Victor,Haze,48.91,-4.08,152293
-deadlock,Victor,Baba,49.7,-3.28,30052
-deadlock,Victor,Lady Geist,49.92,-3.07,118892
-deadlock,Victor,Kelvin,49.93,-3.05,42242
-deadlock,Victor,Warden,50.77,-2.21,70615
-deadlock,Victor,Drifter,50.93,-2.06,177328
-deadlock,Victor,Deadman Danny,51.15,-1.84,61144
-deadlock,Victor,Lash,51.15,-1.83,106631
-deadlock,Victor,Ivy,51.37,-1.62,77561
-deadlock,Victor,Nurse Harrow,51.58,-1.41,68873
-deadlock,Victor,Dynamo,52.03,-0.95,117156
-deadlock,Victor,Abrams,52.2,-0.78,121250
-deadlock,Victor,McGinnis,52.83,-0.15,63864
-deadlock,Victor,Infernus,53.09,0.1,135430
-deadlock,Victor,Apollo,53.31,0.33,85448
-deadlock,Victor,Vindicta,53.33,0.35,86045
-deadlock,Victor,Billy,53.71,0.72,153373
-deadlock,Victor,Calico,53.99,1.0,64426
-deadlock,Victor,Mo & Krill,54.01,1.03,51916
-deadlock,Victor,Bebop,54.12,1.14,119043
-deadlock,Victor,Solomon,54.49,1.51,42214
-deadlock,Victor,Violet,54.53,1.54,62762
-deadlock,Victor,Vyper,54.86,1.88,61275
-deadlock,Victor,Shiv,55.1,2.11,171293
-deadlock,Victor,Yamato,55.1,2.12,78886
-deadlock,Victor,Grey Talon,55.16,2.18,55270
-deadlock,Victor,Celeste,55.21,2.23,106551
-deadlock,Victor,Wraith,55.47,2.48,94981
-deadlock,Victor,Silver,55.63,2.64,116600
-deadlock,Victor,Sinclair,56.45,3.47,43392
-deadlock,Victor,Holliday,56.62,3.64,50463
-deadlock,Victor,Viscous,56.95,3.96,51429
-deadlock,Victor,Venator,56.98,4.0,151458
-deadlock,Victor,Rem,57.04,4.05,106476
-deadlock,Victor,The Doorman,57.41,4.43,63310
-deadlock,Victor,Paradox,57.62,4.64,72709
-deadlock,Victor,Mirage,58.61,5.62,47306
-deadlock,Victor,Mina,59.3,6.32,107382
-deadlock,Victor,Pocket,59.39,6.4,54447
-deadlock,Paige,Seven,50.52,-5.95,158570
-deadlock,Paige,Rat King,51.16,-5.31,125278
-deadlock,Paige,Graves,51.32,-5.14,156704
-deadlock,Paige,Haze,51.51,-4.96,146155
-deadlock,Paige,Baba,52.3,-4.17,31856
-deadlock,Paige,Victor,53.35,-3.11,111888
-deadlock,Paige,Lady Geist,53.41,-3.06,113328
-deadlock,Paige,Lash,53.98,-2.49,113642
-deadlock,Paige,Dynamo,54.01,-2.46,157627
-deadlock,Paige,Warden,54.11,-2.36,62892
-deadlock,Paige,Kelvin,54.35,-2.12,48152
-deadlock,Paige,Ivy,54.46,-2.01,98090
-deadlock,Paige,Deadman Danny,54.64,-1.83,65427
-deadlock,Paige,Drifter,54.7,-1.77,176393
-deadlock,Paige,Abrams,54.7,-1.77,126143
-deadlock,Paige,Nurse Harrow,54.88,-1.59,89290
-deadlock,Paige,McGinnis,56.37,-0.1,80227
-deadlock,Paige,Vindicta,56.72,0.25,94192
-deadlock,Paige,Solomon,56.96,0.49,47637
-deadlock,Paige,Infernus,57.08,0.61,151457
-deadlock,Paige,Calico,57.11,0.64,71324
-deadlock,Paige,Apollo,57.45,0.99,89475
-deadlock,Paige,Mo & Krill,57.5,1.03,55099
-deadlock,Paige,Billy,57.61,1.15,154348
-deadlock,Paige,Violet,58.08,1.61,71519
-deadlock,Paige,Bebop,58.24,1.77,144182
-deadlock,Paige,Holliday,58.26,1.8,60806
-deadlock,Paige,Celeste,58.42,1.95,113381
-deadlock,Paige,Viscous,58.43,1.97,53020
-deadlock,Paige,Rem,58.6,2.14,151530
-deadlock,Paige,Grey Talon,58.68,2.21,58836
-deadlock,Paige,Vyper,58.87,2.4,64763
-deadlock,Paige,Sinclair,58.93,2.46,51267
-deadlock,Paige,Silver,59.36,2.89,114121
-deadlock,Paige,Wraith,59.48,3.01,98604
-deadlock,Paige,The Doorman,59.54,3.08,68547
-deadlock,Paige,Paradox,59.64,3.17,89512
-deadlock,Paige,Yamato,59.7,3.24,79323
-deadlock,Paige,Shiv,60.27,3.8,154196
-deadlock,Paige,Venator,61.56,5.09,141947
-deadlock,Paige,Pocket,61.63,5.16,53088
-deadlock,Paige,Mina,61.73,5.26,111632
-deadlock,Paige,Mirage,61.97,5.5,53463
-deadlock,Mo & Krill,Seven,41.67,-6.9,68632
-deadlock,Mo & Krill,Paige,42.5,-6.08,55099
-deadlock,Mo & Krill,Graves,43.01,-5.57,81728
-deadlock,Mo & Krill,Baba,43.56,-5.02,15455
-deadlock,Mo & Krill,Haze,43.94,-4.64,75777
-deadlock,Mo & Krill,Rat King,44.12,-4.46,69752
-deadlock,Mo & Krill,Lady Geist,44.8,-3.78,47752
-deadlock,Mo & Krill,Victor,45.99,-2.59,51916
-deadlock,Mo & Krill,Kelvin,46.26,-2.32,23064
-deadlock,Mo & Krill,Lash,46.4,-2.18,80752
-deadlock,Mo & Krill,Deadman Danny,46.45,-2.12,31898
-deadlock,Mo & Krill,Dynamo,46.52,-2.06,46448
-deadlock,Mo & Krill,Nurse Harrow,46.83,-1.75,36813
-deadlock,Mo & Krill,Abrams,47.38,-1.19,69190
-deadlock,Mo & Krill,Ivy,47.4,-1.17,36024
-deadlock,Mo & Krill,Warden,47.43,-1.15,44809
-deadlock,Mo & Krill,Vindicta,47.71,-0.87,45569
-deadlock,Mo & Krill,Drifter,47.87,-0.71,66662
-deadlock,Mo & Krill,Infernus,48.08,-0.49,67859
-deadlock,Mo & Krill,McGinnis,48.16,-0.42,23068
-deadlock,Mo & Krill,Violet,49.21,0.63,32538
-deadlock,Mo & Krill,Billy,49.5,0.93,75852
-deadlock,Mo & Krill,Calico,49.64,1.06,35299
-deadlock,Mo & Krill,Bebop,49.67,1.09,97799
-deadlock,Mo & Krill,Celeste,49.8,1.23,60198
-deadlock,Mo & Krill,Solomon,50.04,1.46,23046
-deadlock,Mo & Krill,Grey Talon,50.17,1.59,34220
-deadlock,Mo & Krill,Apollo,50.19,1.62,49298
-deadlock,Mo & Krill,Shiv,50.44,1.86,85621
-deadlock,Mo & Krill,Wraith,50.84,2.26,44706
-deadlock,Mo & Krill,Silver,50.89,2.31,60182
-deadlock,Mo & Krill,Vyper,51.1,2.52,25734
-deadlock,Mo & Krill,Holliday,51.43,2.85,46438
-deadlock,Mo & Krill,Yamato,51.71,3.13,47482
-deadlock,Mo & Krill,Viscous,51.87,3.29,27575
-deadlock,Mo & Krill,Rem,52.03,3.45,56484
-deadlock,Mo & Krill,Paradox,52.08,3.5,63933
-deadlock,Mo & Krill,Venator,52.29,3.71,79742
-deadlock,Mo & Krill,The Doorman,53.62,5.04,40521
-deadlock,Mo & Krill,Sinclair,54.05,5.48,23691
-deadlock,Mo & Krill,Mirage,54.11,5.53,23471
-deadlock,Mo & Krill,Mina,54.72,6.14,58248
-deadlock,Mo & Krill,Pocket,55.41,6.83,34336
+deadlock,Ivy,Graves,44.14,-7.0,88424
+deadlock,Ivy,Seven,45.01,-6.13,97418
+deadlock,Ivy,Rat King,45.21,-5.93,82924
+deadlock,Ivy,Paige,45.48,-5.66,97618
+deadlock,Ivy,Haze,46.56,-4.59,96539
+deadlock,Ivy,Lady Geist,48.02,-3.12,77026
+deadlock,Ivy,Baba,48.3,-2.84,20570
+deadlock,Ivy,Victor,48.52,-2.62,76454
+deadlock,Ivy,Warden,49.23,-1.92,51498
+deadlock,Ivy,Kelvin,49.26,-1.88,30230
+deadlock,Ivy,Lash,49.29,-1.85,79441
+deadlock,Ivy,Deadman Danny,49.45,-1.69,43325
+deadlock,Ivy,Dynamo,49.54,-1.6,90904
+deadlock,Ivy,Drifter,49.7,-1.44,121120
+deadlock,Ivy,Nurse Harrow,49.82,-1.32,56365
+deadlock,Ivy,Abrams,49.94,-1.2,84860
+deadlock,Ivy,McGinnis,50.3,-0.84,45061
+deadlock,Ivy,Infernus,51.62,0.47,97489
+deadlock,Ivy,Vindicta,51.72,0.58,54709
+deadlock,Ivy,Apollo,51.9,0.76,58422
+deadlock,Ivy,Billy,52.2,1.06,98958
+deadlock,Ivy,Calico,52.24,1.1,45765
+deadlock,Ivy,Mo & Krill,52.54,1.4,35697
+deadlock,Ivy,Violet,52.57,1.43,46109
+deadlock,Ivy,Vyper,52.6,1.46,43921
+deadlock,Ivy,Celeste,52.93,1.79,71226
+deadlock,Ivy,Solomon,53.05,1.9,30285
+deadlock,Ivy,Holliday,53.31,2.16,38936
+deadlock,Ivy,Grey Talon,53.56,2.42,38001
+deadlock,Ivy,Rem,53.57,2.43,89418
+deadlock,Ivy,Yamato,53.91,2.77,53334
+deadlock,Ivy,Bebop,54.03,2.89,89291
+deadlock,Ivy,Silver,54.1,2.96,75247
+deadlock,Ivy,Wraith,54.12,2.98,62665
+deadlock,Ivy,Shiv,54.34,3.2,115949
+deadlock,Ivy,Viscous,54.56,3.42,37873
+deadlock,Ivy,Paradox,54.67,3.53,51512
+deadlock,Ivy,The Doorman,55.38,4.24,47113
+deadlock,Ivy,Sinclair,55.6,4.45,32832
+deadlock,Ivy,Venator,55.6,4.46,96423
+deadlock,Ivy,Mina,56.32,5.17,73924
+deadlock,Ivy,Mirage,56.48,5.33,33938
+deadlock,Ivy,Pocket,57.18,6.04,39847
+deadlock,Warden,Graves,45.45,-6.47,108154
+deadlock,Warden,Seven,45.52,-6.39,101689
+deadlock,Warden,Rat King,45.87,-6.05,103828
+deadlock,Warden,Paige,45.91,-6.0,63454
+deadlock,Warden,Haze,46.82,-5.1,152196
+deadlock,Warden,Baba,47.41,-4.5,21865
+deadlock,Warden,Dynamo,48.49,-3.43,59694
+deadlock,Warden,Lady Geist,49.06,-2.86,65903
+deadlock,Warden,Victor,49.19,-2.73,70726
+deadlock,Warden,Lash,49.45,-2.46,113756
+deadlock,Warden,Nurse Harrow,49.98,-1.94,57609
+deadlock,Warden,Deadman Danny,49.99,-1.93,53163
+deadlock,Warden,Drifter,50.58,-1.34,110320
+deadlock,Warden,Abrams,50.64,-1.28,95803
+deadlock,Warden,McGinnis,50.66,-1.26,36258
+deadlock,Warden,Ivy,50.77,-1.14,51498
+deadlock,Warden,Infernus,51.01,-0.91,106206
+deadlock,Warden,Kelvin,51.56,-0.36,31973
+deadlock,Warden,Vindicta,51.9,-0.02,95600
+deadlock,Warden,Calico,52.27,0.36,54445
+deadlock,Warden,Mo & Krill,52.63,0.71,45079
+deadlock,Warden,Apollo,52.68,0.76,66969
+deadlock,Warden,Violet,52.9,0.99,55017
+deadlock,Warden,Billy,53.17,1.25,100555
+deadlock,Warden,Solomon,53.43,1.51,36054
+deadlock,Warden,Bebop,53.53,1.61,130638
+deadlock,Warden,Celeste,53.72,1.8,88710
+deadlock,Warden,Grey Talon,53.72,1.81,54533
+deadlock,Warden,Wraith,54.02,2.11,65165
+deadlock,Warden,Vyper,54.22,2.3,37219
+deadlock,Warden,Silver,54.36,2.44,87298
+deadlock,Warden,Holliday,54.51,2.6,65840
+deadlock,Warden,Shiv,54.72,2.8,120541
+deadlock,Warden,Yamato,54.82,2.9,67087
+deadlock,Warden,Paradox,55.32,3.41,90791
+deadlock,Warden,Rem,55.42,3.5,85249
+deadlock,Warden,Viscous,55.61,3.7,42642
+deadlock,Warden,The Doorman,56.17,4.26,58713
+deadlock,Warden,Sinclair,56.25,4.34,33759
+deadlock,Warden,Venator,56.25,4.34,133569
+deadlock,Warden,Mirage,56.6,4.68,34985
+deadlock,Warden,Mina,57.16,5.24,106223
+deadlock,Warden,Pocket,57.96,6.05,64450
+deadlock,Yamato,Graves,40.27,-7.34,123632
+deadlock,Yamato,Paige,40.36,-7.25,79278
+deadlock,Yamato,Seven,41.1,-6.51,105731
+deadlock,Yamato,Rat King,42.59,-5.02,123548
+deadlock,Yamato,Haze,43.53,-4.08,134857
+deadlock,Yamato,Lady Geist,43.93,-3.68,86161
+deadlock,Yamato,Baba,44.01,-3.6,24250
+deadlock,Yamato,Dynamo,44.65,-2.95,63055
+deadlock,Yamato,Victor,44.94,-2.67,78011
+deadlock,Yamato,Warden,45.18,-2.42,67087
+deadlock,Yamato,Kelvin,45.52,-2.09,35323
+deadlock,Yamato,McGinnis,45.96,-1.65,40920
+deadlock,Yamato,Lash,46.05,-1.56,118922
+deadlock,Yamato,Abrams,46.06,-1.55,103389
+deadlock,Yamato,Ivy,46.09,-1.52,53334
+deadlock,Yamato,Drifter,46.28,-1.33,145948
+deadlock,Yamato,Nurse Harrow,46.46,-1.15,65334
+deadlock,Yamato,Deadman Danny,46.7,-0.91,58460
+deadlock,Yamato,Apollo,47.69,0.09,80246
+deadlock,Yamato,Solomon,47.79,0.18,36511
+deadlock,Yamato,Mo & Krill,48.33,0.72,47233
+deadlock,Yamato,Billy,48.33,0.73,111345
+deadlock,Yamato,Violet,48.34,0.73,59667
+deadlock,Yamato,Celeste,48.63,1.02,104559
+deadlock,Yamato,Calico,48.65,1.04,66155
+deadlock,Yamato,Infernus,48.68,1.07,103168
+deadlock,Yamato,Bebop,48.95,1.34,150667
+deadlock,Yamato,Vindicta,49.73,2.13,96370
+deadlock,Yamato,Silver,50.07,2.46,95854
+deadlock,Yamato,Grey Talon,50.26,2.66,62637
+deadlock,Yamato,Shiv,50.52,2.91,144779
+deadlock,Yamato,Vyper,50.55,2.94,40832
+deadlock,Yamato,Viscous,50.64,3.04,45258
+deadlock,Yamato,Holliday,50.68,3.07,70788
+deadlock,Yamato,Wraith,50.88,3.27,62508
+deadlock,Yamato,Rem,51.23,3.62,100541
+deadlock,Yamato,The Doorman,51.39,3.78,61547
+deadlock,Yamato,Paradox,51.56,3.95,96112
+deadlock,Yamato,Sinclair,51.8,4.19,38521
+deadlock,Yamato,Venator,51.89,4.28,123780
+deadlock,Yamato,Mina,52.24,4.63,125803
+deadlock,Yamato,Pocket,53.09,5.48,67072
+deadlock,Yamato,Mirage,53.25,5.64,36298
+deadlock,Lash,Graves,45.37,-6.76,186108
+deadlock,Lash,Seven,45.45,-6.68,161237
+deadlock,Lash,Rat King,45.89,-6.24,144306
+deadlock,Lash,Paige,46.12,-6.01,114257
+deadlock,Lash,Baba,47.59,-4.54,34932
+deadlock,Lash,Haze,47.77,-4.36,227959
+deadlock,Lash,Lady Geist,48.46,-3.67,107690
+deadlock,Lash,Dynamo,48.88,-3.26,99633
+deadlock,Lash,Victor,48.89,-3.24,106253
+deadlock,Lash,Kelvin,48.97,-3.16,52350
+deadlock,Lash,Abrams,50.17,-1.96,168387
+deadlock,Lash,McGinnis,50.31,-1.83,53082
+deadlock,Lash,Warden,50.55,-1.59,113756
+deadlock,Lash,Ivy,50.71,-1.42,79441
+deadlock,Lash,Deadman Danny,50.98,-1.15,84448
+deadlock,Lash,Drifter,51.1,-1.04,177023
+deadlock,Lash,Nurse Harrow,51.71,-0.42,91663
+deadlock,Lash,Apollo,51.81,-0.32,120976
+deadlock,Lash,Billy,52.25,0.12,175356
+deadlock,Lash,Vindicta,52.29,0.16,137551
+deadlock,Lash,Calico,52.58,0.45,85282
+deadlock,Lash,Celeste,53.01,0.88,143883
+deadlock,Lash,Violet,53.17,1.04,86213
+deadlock,Lash,Infernus,53.38,1.24,145490
+deadlock,Lash,Bebop,53.43,1.3,245940
+deadlock,Lash,Mo & Krill,53.59,1.46,81115
+deadlock,Lash,Solomon,53.73,1.6,54572
+deadlock,Lash,Yamato,53.95,1.82,118922
+deadlock,Lash,Grey Talon,53.97,1.84,93713
+deadlock,Lash,Wraith,54.43,2.29,97624
+deadlock,Lash,Vyper,54.5,2.37,62274
+deadlock,Lash,Silver,54.55,2.42,135494
+deadlock,Lash,Holliday,55.02,2.88,121871
+deadlock,Lash,Paradox,55.28,3.15,155411
+deadlock,Lash,Shiv,55.32,3.19,182380
+deadlock,Lash,Rem,55.42,3.28,140242
+deadlock,Lash,Viscous,56.12,3.98,65849
+deadlock,Lash,Sinclair,56.29,4.16,61503
+deadlock,Lash,Venator,56.31,4.18,196668
+deadlock,Lash,The Doorman,56.45,4.31,96981
+deadlock,Lash,Mina,56.77,4.64,179312
+deadlock,Lash,Pocket,57.3,5.16,99075
+deadlock,Lash,Mirage,57.83,5.69,54869
+deadlock,Viscous,Graves,38.67,-7.62,69726
+deadlock,Viscous,Seven,39.96,-6.33,60466
+deadlock,Viscous,Rat King,40.44,-5.85,68213
+deadlock,Viscous,Haze,41.49,-4.8,74482
+deadlock,Viscous,Paige,41.56,-4.73,53203
+deadlock,Viscous,Baba,42.6,-3.69,14665
+deadlock,Viscous,Victor,43.01,-3.28,51151
+deadlock,Viscous,Lady Geist,43.29,-3.0,48922
+deadlock,Viscous,Dynamo,43.84,-2.45,48932
+deadlock,Viscous,Lash,43.88,-2.41,65849
+deadlock,Viscous,Abrams,44.11,-2.18,60487
+deadlock,Viscous,Deadman Danny,44.24,-2.05,34211
+deadlock,Viscous,Warden,44.39,-1.9,42642
+deadlock,Viscous,Kelvin,44.68,-1.61,21747
+deadlock,Viscous,Nurse Harrow,45.06,-1.23,40191
+deadlock,Viscous,Drifter,45.19,-1.1,78297
+deadlock,Viscous,McGinnis,45.33,-0.96,25412
+deadlock,Viscous,Ivy,45.44,-0.85,37873
+deadlock,Viscous,Vindicta,46.9,0.61,54148
+deadlock,Viscous,Calico,47.04,0.75,35329
+deadlock,Viscous,Apollo,47.07,0.78,45825
+deadlock,Viscous,Billy,47.35,1.06,64880
+deadlock,Viscous,Celeste,47.4,1.11,54293
+deadlock,Viscous,Violet,47.5,1.21,35049
+deadlock,Viscous,Solomon,47.9,1.61,23951
+deadlock,Viscous,Infernus,48.0,1.71,61338
+deadlock,Viscous,Vyper,48.16,1.87,30181
+deadlock,Viscous,Mo & Krill,48.26,1.97,27559
+deadlock,Viscous,Rem,48.45,2.16,66033
+deadlock,Viscous,Grey Talon,48.48,2.19,34171
+deadlock,Viscous,Silver,48.86,2.57,58123
+deadlock,Viscous,Holliday,48.99,2.7,41107
+deadlock,Viscous,Bebop,49.07,2.78,77917
+deadlock,Viscous,Wraith,49.28,2.99,37066
+deadlock,Viscous,Shiv,49.3,3.01,82278
+deadlock,Viscous,Yamato,49.36,3.07,45258
+deadlock,Viscous,Paradox,49.49,3.2,52563
+deadlock,Viscous,Venator,50.27,3.98,68400
+deadlock,Viscous,Sinclair,50.36,4.07,26433
+deadlock,Viscous,The Doorman,50.79,4.5,39639
+deadlock,Viscous,Pocket,51.47,5.18,36673
+deadlock,Viscous,Mirage,51.62,5.33,22409
+deadlock,Viscous,Mina,51.99,5.7,58334
+deadlock,Pocket,Graves,37.87,-6.59,98336
+deadlock,Pocket,Seven,37.99,-6.48,80011
+deadlock,Pocket,Paige,38.42,-6.05,53121
+deadlock,Pocket,Rat King,38.58,-5.89,85493
+deadlock,Pocket,Lady Geist,40.56,-3.91,55934
+deadlock,Pocket,Victor,40.56,-3.9,53897
+deadlock,Pocket,Baba,40.64,-3.82,20122
+deadlock,Pocket,Haze,40.88,-3.58,113669
+deadlock,Pocket,Dynamo,41.5,-2.97,46917
+deadlock,Pocket,Warden,42.04,-2.43,64450
+deadlock,Pocket,Kelvin,42.25,-2.21,31284
+deadlock,Pocket,Lash,42.7,-1.76,99075
+deadlock,Pocket,Abrams,42.74,-1.73,70389
+deadlock,Pocket,Deadman Danny,42.76,-1.7,46254
+deadlock,Pocket,Ivy,42.82,-1.65,39847
+deadlock,Pocket,McGinnis,42.84,-1.63,26807
+deadlock,Pocket,Drifter,43.21,-1.26,89784
+deadlock,Pocket,Nurse Harrow,44.14,-0.33,52746
+deadlock,Pocket,Mo & Krill,44.49,0.02,34200
+deadlock,Pocket,Vindicta,44.63,0.16,88818
+deadlock,Pocket,Apollo,45.21,0.74,62391
+deadlock,Pocket,Infernus,45.44,0.97,74927
+deadlock,Pocket,Solomon,45.55,1.08,29571
+deadlock,Pocket,Calico,45.6,1.14,38581
+deadlock,Pocket,Grey Talon,45.64,1.18,53315
+deadlock,Pocket,Violet,45.73,1.27,48591
+deadlock,Pocket,Billy,45.76,1.3,64216
+deadlock,Pocket,Celeste,45.82,1.35,77624
+deadlock,Pocket,Vyper,46.59,2.13,29028
+deadlock,Pocket,Wraith,46.74,2.27,44041
+deadlock,Pocket,Bebop,46.82,2.35,106553
+deadlock,Pocket,Yamato,46.91,2.44,67072
+deadlock,Pocket,Holliday,47.17,2.71,71524
+deadlock,Pocket,Shiv,47.42,2.95,94207
+deadlock,Pocket,Silver,47.49,3.02,73605
+deadlock,Pocket,Paradox,47.65,3.18,89716
+deadlock,Pocket,Sinclair,47.66,3.19,32048
+deadlock,Pocket,Rem,47.7,3.23,80646
+deadlock,Pocket,The Doorman,48.53,4.06,52383
+deadlock,Pocket,Viscous,48.53,4.06,36673
+deadlock,Pocket,Venator,48.96,4.49,100247
+deadlock,Pocket,Mina,49.15,4.68,101078
+deadlock,Pocket,Mirage,49.64,5.17,30567
+deadlock,Mirage,Graves,37.15,-7.24,60139
+deadlock,Mirage,Paige,38.06,-6.33,53871
+deadlock,Mirage,Rat King,38.86,-5.53,53199
+deadlock,Mirage,Seven,39.2,-5.19,63042
+deadlock,Mirage,Haze,39.98,-4.41,71860
+deadlock,Mirage,Lady Geist,40.46,-3.92,48253
+deadlock,Mirage,Victor,41.36,-3.02,47151
+deadlock,Mirage,Baba,41.4,-2.99,13459
+deadlock,Mirage,Lash,42.17,-2.21,54869
+deadlock,Mirage,Drifter,42.25,-2.13,76193
+deadlock,Mirage,McGinnis,42.47,-1.91,27521
+deadlock,Mirage,Deadman Danny,42.57,-1.82,28904
+deadlock,Mirage,Abrams,42.89,-1.5,53792
+deadlock,Mirage,Dynamo,42.91,-1.48,53727
+deadlock,Mirage,Warden,43.4,-0.98,34985
+deadlock,Mirage,Nurse Harrow,43.45,-0.93,32312
+deadlock,Mirage,Ivy,43.52,-0.86,33938
+deadlock,Mirage,Kelvin,43.65,-0.73,18258
+deadlock,Mirage,Calico,44.08,-0.31,29894
+deadlock,Mirage,Apollo,45.04,0.65,39036
+deadlock,Mirage,Billy,45.35,0.96,61524
+deadlock,Mirage,Violet,45.52,1.13,31396
+deadlock,Mirage,Solomon,45.76,1.37,20106
+deadlock,Mirage,Mo & Krill,46.06,1.67,23593
+deadlock,Mirage,Celeste,46.13,1.75,48509
+deadlock,Mirage,Vindicta,46.36,1.97,36305
+deadlock,Mirage,Infernus,46.48,2.09,61393
+deadlock,Mirage,Bebop,46.62,2.23,58674
+deadlock,Mirage,Silver,46.63,2.24,49828
+deadlock,Mirage,Yamato,46.75,2.36,36298
+deadlock,Mirage,Vyper,46.99,2.6,26466
+deadlock,Mirage,Wraith,47.23,2.84,38199
+deadlock,Mirage,Holliday,47.29,2.91,26917
+deadlock,Mirage,Grey Talon,47.42,3.04,27103
+deadlock,Mirage,Rem,47.59,3.21,49050
+deadlock,Mirage,Paradox,47.67,3.29,34930
+deadlock,Mirage,Shiv,47.81,3.43,81138
+deadlock,Mirage,The Doorman,47.96,3.57,29993
+deadlock,Mirage,Viscous,48.38,3.99,22409
+deadlock,Mirage,Sinclair,48.9,4.52,21480
+deadlock,Mirage,Venator,49.15,4.76,65250
+deadlock,Mirage,Mina,49.24,4.85,56810
+deadlock,Mirage,Pocket,50.36,5.98,30567
+deadlock,Vyper,Graves,39.63,-7.81,73483
+deadlock,Vyper,Paige,41.14,-6.3,65243
+deadlock,Vyper,Seven,42.01,-5.43,80966
+deadlock,Vyper,Rat King,42.91,-4.53,71936
+deadlock,Vyper,Baba,43.59,-3.85,16137
+deadlock,Vyper,Lady Geist,44.12,-3.33,59055
+deadlock,Vyper,Dynamo,44.38,-3.06,66500
+deadlock,Vyper,Deadman Danny,44.49,-2.95,35937
+deadlock,Vyper,Haze,44.81,-2.64,90535
+deadlock,Vyper,Victor,45.17,-2.27,61086
+deadlock,Vyper,Lash,45.5,-1.95,62274
+deadlock,Vyper,Warden,45.78,-1.66,37219
+deadlock,Vyper,McGinnis,45.99,-1.45,35359
+deadlock,Vyper,Kelvin,46.32,-1.12,23795
+deadlock,Vyper,Abrams,46.38,-1.07,62514
+deadlock,Vyper,Nurse Harrow,46.64,-0.81,41943
+deadlock,Vyper,Drifter,46.73,-0.71,101650
+deadlock,Vyper,Billy,47.39,-0.05,72875
+deadlock,Vyper,Ivy,47.4,-0.04,43921
+deadlock,Vyper,Apollo,47.67,0.22,47898
+deadlock,Vyper,Vindicta,47.83,0.39,50719
+deadlock,Vyper,Calico,48.2,0.76,38407
+deadlock,Vyper,Infernus,48.53,1.09,73019
+deadlock,Vyper,Solomon,48.67,1.22,24967
+deadlock,Vyper,Celeste,48.74,1.29,61447
+deadlock,Vyper,Violet,48.76,1.32,37193
+deadlock,Vyper,Mo & Krill,48.89,1.44,25778
+deadlock,Vyper,Bebop,49.4,1.96,62755
+deadlock,Vyper,Yamato,49.45,2.01,40832
+deadlock,Vyper,Holliday,49.99,2.55,31609
+deadlock,Vyper,Grey Talon,50.04,2.6,34543
+deadlock,Vyper,Wraith,50.25,2.81,48202
+deadlock,Vyper,Silver,50.28,2.84,63647
+deadlock,Vyper,Rem,50.51,3.07,64571
+deadlock,Vyper,Shiv,51.25,3.81,88494
+deadlock,Vyper,Sinclair,51.62,4.18,26902
+deadlock,Vyper,Venator,51.66,4.21,87937
+deadlock,Vyper,The Doorman,51.8,4.35,35661
+deadlock,Vyper,Viscous,51.84,4.39,30181
+deadlock,Vyper,Paradox,52.12,4.68,39643
+deadlock,Vyper,Mina,52.17,4.73,63253
+deadlock,Vyper,Mirage,53.01,5.57,26466
+deadlock,Vyper,Pocket,53.41,5.96,29028
+deadlock,Sinclair,Graves,40.34,-5.64,68680
+deadlock,Sinclair,Haze,40.69,-5.29,67635
+deadlock,Sinclair,Seven,41.07,-4.91,64674
+deadlock,Sinclair,Paige,41.11,-4.87,51285
+deadlock,Sinclair,Rat King,41.44,-4.54,57039
+deadlock,Sinclair,Baba,42.01,-3.97,12925
+deadlock,Sinclair,Lady Geist,42.5,-3.48,44262
+deadlock,Sinclair,Drifter,43.16,-2.83,76041
+deadlock,Sinclair,Kelvin,43.69,-2.29,20347
+deadlock,Sinclair,Lash,43.71,-2.27,61503
+deadlock,Sinclair,Warden,43.75,-2.23,33759
+deadlock,Sinclair,Victor,43.76,-2.22,43122
+deadlock,Sinclair,McGinnis,43.89,-2.09,23395
+deadlock,Sinclair,Abrams,43.96,-2.02,53598
+deadlock,Sinclair,Deadman Danny,44.06,-1.92,30440
+deadlock,Sinclair,Dynamo,44.37,-1.61,51624
+deadlock,Sinclair,Ivy,44.4,-1.58,32832
+deadlock,Sinclair,Nurse Harrow,45.2,-0.78,34373
+deadlock,Sinclair,Mo & Krill,45.93,-0.05,23620
+deadlock,Sinclair,Infernus,46.19,0.21,59160
+deadlock,Sinclair,Billy,46.2,0.22,59960
+deadlock,Sinclair,Vindicta,46.89,0.91,50821
+deadlock,Sinclair,Calico,46.92,0.93,33590
+deadlock,Sinclair,Apollo,46.96,0.98,40878
+deadlock,Sinclair,Violet,47.34,1.36,30435
+deadlock,Sinclair,Grey Talon,47.85,1.87,31220
+deadlock,Sinclair,Solomon,47.9,1.92,19103
+deadlock,Sinclair,Celeste,48.1,2.12,50418
+deadlock,Sinclair,Yamato,48.2,2.22,38521
+deadlock,Sinclair,Vyper,48.38,2.4,26902
+deadlock,Sinclair,Holliday,48.48,2.5,32740
+deadlock,Sinclair,Bebop,48.52,2.54,77634
+deadlock,Sinclair,Shiv,48.87,2.88,68250
+deadlock,Sinclair,Silver,49.03,3.05,49877
+deadlock,Sinclair,Paradox,49.24,3.26,42841
+deadlock,Sinclair,Wraith,49.42,3.44,38122
+deadlock,Sinclair,Rem,49.48,3.5,54849
+deadlock,Sinclair,Viscous,49.64,3.66,26433
+deadlock,Sinclair,Venator,49.72,3.74,60936
+deadlock,Sinclair,The Doorman,50.44,4.46,33347
+deadlock,Sinclair,Mirage,51.1,5.12,21480
+deadlock,Sinclair,Mina,51.52,5.54,56706
+deadlock,Sinclair,Pocket,52.34,6.36,32048
+deadlock,Mina,Graves,37.75,-6.85,199683
+deadlock,Mina,Rat King,37.84,-6.76,134230
+deadlock,Mina,Paige,38.21,-6.39,111529
+deadlock,Mina,Seven,39.16,-5.44,163803
+deadlock,Mina,Victor,40.71,-3.89,106323
+deadlock,Mina,Lady Geist,40.98,-3.62,126040
+deadlock,Mina,Haze,41.09,-3.51,213702
+deadlock,Mina,Kelvin,41.54,-3.06,48561
+deadlock,Mina,Baba,41.75,-2.85,37509
+deadlock,Mina,Nurse Harrow,42.53,-2.07,84931
+deadlock,Mina,Dynamo,42.55,-2.05,86271
+deadlock,Mina,Warden,42.84,-1.75,106223
+deadlock,Mina,McGinnis,42.85,-1.75,51256
+deadlock,Mina,Drifter,42.95,-1.65,207819
+deadlock,Mina,Lash,43.23,-1.37,179312
+deadlock,Mina,Abrams,43.27,-1.33,129810
+deadlock,Mina,Ivy,43.68,-0.91,73924
+deadlock,Mina,Deadman Danny,44.06,-0.54,85320
+deadlock,Mina,Mo & Krill,45.27,0.67,57967
+deadlock,Mina,Calico,45.3,0.7,86039
+deadlock,Mina,Apollo,45.54,0.94,116958
+deadlock,Mina,Billy,45.77,1.17,140128
+deadlock,Mina,Celeste,45.81,1.21,159009
+deadlock,Mina,Violet,46.0,1.4,88923
+deadlock,Mina,Vindicta,46.09,1.49,138191
+deadlock,Mina,Infernus,46.24,1.64,148894
+deadlock,Mina,Bebop,46.48,1.88,205167
+deadlock,Mina,Grey Talon,46.67,2.07,86653
+deadlock,Mina,Solomon,46.98,2.38,51338
+deadlock,Mina,Silver,47.19,2.59,139558
+deadlock,Mina,Holliday,47.27,2.67,103995
+deadlock,Mina,Rem,47.5,2.9,135667
+deadlock,Mina,Wraith,47.58,2.98,99219
+deadlock,Mina,Yamato,47.76,3.16,125803
+deadlock,Mina,Vyper,47.83,3.23,63253
+deadlock,Mina,Shiv,47.94,3.34,173257
+deadlock,Mina,Viscous,48.01,3.41,58334
+deadlock,Mina,Paradox,48.06,3.47,142512
+deadlock,Mina,Venator,48.36,3.76,183669
+deadlock,Mina,The Doorman,48.41,3.81,86609
+deadlock,Mina,Sinclair,48.48,3.88,56706
+deadlock,Mina,Mirage,50.76,6.16,56810
+deadlock,Mina,Pocket,50.85,6.25,101078
+deadlock,Drifter,Graves,44.53,-7.04,224200
+deadlock,Drifter,Paige,45.38,-6.19,177488
+deadlock,Drifter,Seven,45.4,-6.18,230701
+deadlock,Drifter,Rat King,46.63,-4.94,227633
+deadlock,Drifter,Baba,47.39,-4.18,47206
+deadlock,Drifter,Haze,47.85,-3.72,249438
+deadlock,Drifter,Dynamo,48.03,-3.55,172680
+deadlock,Drifter,Lady Geist,48.15,-3.42,189515
+deadlock,Drifter,Lash,48.9,-2.67,177023
+deadlock,Drifter,Victor,49.17,-2.41,176588
+deadlock,Drifter,Warden,49.42,-2.15,110320
+deadlock,Drifter,Kelvin,49.45,-2.13,58258
+deadlock,Drifter,Deadman Danny,49.73,-1.84,107254
+deadlock,Drifter,Abrams,50.0,-1.57,180828
+deadlock,Drifter,McGinnis,50.12,-1.46,99563
+deadlock,Drifter,Ivy,50.3,-1.27,121120
+deadlock,Drifter,Nurse Harrow,50.44,-1.13,128075
+deadlock,Drifter,Calico,52.21,0.64,124822
+deadlock,Drifter,Mo & Krill,52.23,0.66,66805
+deadlock,Drifter,Vindicta,52.33,0.76,148029
+deadlock,Drifter,Apollo,52.4,0.83,149160
+deadlock,Drifter,Infernus,52.47,0.9,202468
+deadlock,Drifter,Violet,52.55,0.97,109130
+deadlock,Drifter,Billy,53.05,1.47,195657
+deadlock,Drifter,Bebop,53.14,1.56,198902
+deadlock,Drifter,Vyper,53.27,1.69,101650
+deadlock,Drifter,Solomon,53.31,1.74,70586
+deadlock,Drifter,Celeste,53.63,2.06,183682
+deadlock,Drifter,Yamato,53.72,2.15,145948
+deadlock,Drifter,Holliday,53.83,2.26,98725
+deadlock,Drifter,Grey Talon,53.87,2.3,103951
+deadlock,Drifter,Silver,54.11,2.54,188376
+deadlock,Drifter,Shiv,54.32,2.75,305648
+deadlock,Drifter,Wraith,54.47,2.9,147070
+deadlock,Drifter,Rem,54.78,3.2,193905
+deadlock,Drifter,Viscous,54.81,3.24,78297
+deadlock,Drifter,Paradox,55.25,3.67,121536
+deadlock,Drifter,Venator,55.99,4.42,244982
+deadlock,Drifter,The Doorman,56.25,4.67,102734
+deadlock,Drifter,Pocket,56.79,5.22,89784
+deadlock,Drifter,Sinclair,56.84,5.27,76041
+deadlock,Drifter,Mina,57.05,5.48,207819
+deadlock,Drifter,Mirage,57.75,6.17,76193
+deadlock,Venator,Paige,38.46,-7.06,142386
+deadlock,Venator,Graves,38.72,-6.79,215507
+deadlock,Venator,Rat King,38.85,-6.67,183626
+deadlock,Venator,Seven,40.08,-5.44,220429
+deadlock,Venator,Lady Geist,42.28,-3.24,157335
+deadlock,Venator,Haze,42.34,-3.17,263415
+deadlock,Venator,Dynamo,42.59,-2.92,143091
+deadlock,Venator,Baba,42.99,-2.52,41363
+deadlock,Venator,Victor,43.01,-2.5,150701
+deadlock,Venator,Nurse Harrow,43.54,-1.97,98112
+deadlock,Venator,Lash,43.69,-1.83,196668
+deadlock,Venator,Warden,43.75,-1.77,133569
+deadlock,Venator,Deadman Danny,43.8,-1.71,98015
+deadlock,Venator,Abrams,43.85,-1.66,170391
+deadlock,Venator,Drifter,44.01,-1.51,244982
+deadlock,Venator,Kelvin,44.07,-1.44,58289
+deadlock,Venator,McGinnis,44.23,-1.28,74088
+deadlock,Venator,Ivy,44.4,-1.12,96423
+deadlock,Venator,Apollo,46.35,0.84,129216
+deadlock,Venator,Billy,46.65,1.14,209203
+deadlock,Venator,Infernus,46.69,1.17,178914
+deadlock,Venator,Calico,46.7,1.19,94504
+deadlock,Venator,Violet,46.96,1.45,96989
+deadlock,Venator,Celeste,46.97,1.46,160814
+deadlock,Venator,Solomon,47.04,1.53,60589
+deadlock,Venator,Vindicta,47.17,1.66,158527
+deadlock,Venator,Bebop,47.5,1.98,219636
+deadlock,Venator,Mo & Krill,47.69,2.18,79776
+deadlock,Venator,Yamato,48.11,2.6,123780
+deadlock,Venator,Grey Talon,48.11,2.6,93190
+deadlock,Venator,Vyper,48.34,2.83,87937
+deadlock,Venator,Silver,48.62,3.11,174528
+deadlock,Venator,Holliday,48.77,3.26,109249
+deadlock,Venator,Shiv,48.79,3.28,211300
+deadlock,Venator,Rem,48.89,3.38,150788
+deadlock,Venator,Wraith,49.14,3.63,134180
+deadlock,Venator,Paradox,49.32,3.81,151895
+deadlock,Venator,Viscous,49.73,4.22,68400
+deadlock,Venator,The Doorman,49.91,4.4,98636
+deadlock,Venator,Sinclair,50.28,4.77,60936
+deadlock,Venator,Mirage,50.85,5.34,65250
+deadlock,Venator,Pocket,51.04,5.53,100247
+deadlock,Venator,Mina,51.64,6.13,183669
+deadlock,Paige,Seven,50.47,-6.0,159372
+deadlock,Paige,Rat King,51.09,-5.37,125455
+deadlock,Paige,Graves,51.35,-5.12,156786
+deadlock,Paige,Haze,51.51,-4.95,146410
+deadlock,Paige,Baba,52.45,-4.02,31456
+deadlock,Paige,Victor,53.39,-3.08,111265
+deadlock,Paige,Lady Geist,53.63,-2.84,111403
+deadlock,Paige,Lash,53.88,-2.58,114257
+deadlock,Paige,Dynamo,53.92,-2.55,158407
+deadlock,Paige,Warden,54.09,-2.38,63454
+deadlock,Paige,Ivy,54.52,-1.95,97618
+deadlock,Paige,Kelvin,54.58,-1.89,46780
+deadlock,Paige,Drifter,54.62,-1.85,177488
+deadlock,Paige,Deadman Danny,54.66,-1.81,65127
+deadlock,Paige,Abrams,54.7,-1.77,126223
+deadlock,Paige,Nurse Harrow,54.86,-1.61,89249
+deadlock,Paige,McGinnis,56.4,-0.07,80363
+deadlock,Paige,Vindicta,56.66,0.2,94707
+deadlock,Paige,Calico,56.94,0.48,71925
+deadlock,Paige,Solomon,56.96,0.49,47719
+deadlock,Paige,Infernus,57.02,0.55,151743
+deadlock,Paige,Apollo,57.45,0.99,89160
+deadlock,Paige,Mo & Krill,57.51,1.04,55115
+deadlock,Paige,Billy,57.61,1.15,154134
+deadlock,Paige,Violet,58.1,1.63,71990
+deadlock,Paige,Bebop,58.26,1.79,144699
+deadlock,Paige,Celeste,58.34,1.87,113690
+deadlock,Paige,Holliday,58.35,1.88,60523
+deadlock,Paige,Viscous,58.44,1.98,53203
+deadlock,Paige,Rem,58.63,2.17,152923
+deadlock,Paige,Grey Talon,58.75,2.28,58909
+deadlock,Paige,Vyper,58.86,2.39,65243
+deadlock,Paige,Sinclair,58.89,2.42,51285
+deadlock,Paige,Silver,59.3,2.84,114973
+deadlock,Paige,The Doorman,59.52,3.06,68892
+deadlock,Paige,Wraith,59.53,3.06,96816
+deadlock,Paige,Yamato,59.64,3.17,79278
+deadlock,Paige,Paradox,59.73,3.26,88845
+deadlock,Paige,Shiv,60.25,3.79,157111
+deadlock,Paige,Venator,61.54,5.08,142386
+deadlock,Paige,Pocket,61.58,5.12,53121
+deadlock,Paige,Mina,61.79,5.32,111529
+deadlock,Paige,Mirage,61.94,5.47,53871
+deadlock,The Doorman,Graves,38.45,-7.31,106476
+deadlock,The Doorman,Rat King,39.08,-6.67,84259
+deadlock,The Doorman,Seven,40.04,-5.72,88908
+deadlock,The Doorman,Paige,40.48,-5.28,68892
+deadlock,The Doorman,Lady Geist,41.9,-3.86,61912
+deadlock,The Doorman,Haze,41.97,-3.79,111749
+deadlock,The Doorman,Baba,42.13,-3.63,19356
+deadlock,The Doorman,Victor,42.56,-3.2,63023
+deadlock,The Doorman,Dynamo,42.61,-3.15,64458
+deadlock,The Doorman,Deadman Danny,43.27,-2.49,47380
+deadlock,The Doorman,Kelvin,43.27,-2.49,30703
+deadlock,The Doorman,Lash,43.55,-2.2,96981
+deadlock,The Doorman,Drifter,43.75,-2.0,102734
+deadlock,The Doorman,Warden,43.83,-1.93,58713
+deadlock,The Doorman,Abrams,43.86,-1.89,84056
+deadlock,The Doorman,Ivy,44.62,-1.14,47113
+deadlock,The Doorman,McGinnis,44.66,-1.1,29842
+deadlock,The Doorman,Nurse Harrow,44.81,-0.95,55670
+deadlock,The Doorman,Apollo,46.07,0.31,65326
+deadlock,The Doorman,Violet,46.3,0.54,46840
+deadlock,The Doorman,Mo & Krill,46.35,0.6,40492
+deadlock,The Doorman,Calico,46.43,0.67,46563
+deadlock,The Doorman,Solomon,47.13,1.37,29909
+deadlock,The Doorman,Billy,47.22,1.47,90334
+deadlock,The Doorman,Vindicta,47.23,1.48,76712
+deadlock,The Doorman,Infernus,47.27,1.51,80346
+deadlock,The Doorman,Celeste,47.27,1.52,78798
+deadlock,The Doorman,Bebop,47.31,1.55,122387
+deadlock,The Doorman,Grey Talon,47.98,2.22,48533
+deadlock,The Doorman,Vyper,48.2,2.44,35661
+deadlock,The Doorman,Yamato,48.61,2.86,61547
+deadlock,The Doorman,Silver,48.63,2.88,78361
+deadlock,The Doorman,Holliday,48.82,3.06,60619
+deadlock,The Doorman,Wraith,48.83,3.08,53108
+deadlock,The Doorman,Viscous,49.21,3.45,39639
+deadlock,The Doorman,Shiv,49.23,3.47,90815
+deadlock,The Doorman,Rem,49.23,3.48,91982
+deadlock,The Doorman,Paradox,49.46,3.71,78550
+deadlock,The Doorman,Sinclair,49.56,3.8,33347
+deadlock,The Doorman,Venator,50.09,4.33,98636
+deadlock,The Doorman,Pocket,51.47,5.71,52383
+deadlock,The Doorman,Mina,51.59,5.84,86609
+deadlock,The Doorman,Mirage,52.04,6.29,29993
+deadlock,Billy,Graves,41.32,-7.57,189313
+deadlock,Billy,Paige,42.39,-6.51,154134
+deadlock,Billy,Seven,42.52,-6.37,192225
+deadlock,Billy,Rat King,44.32,-4.58,185482
+deadlock,Billy,Baba,44.54,-4.35,40744
+deadlock,Billy,Haze,45.07,-3.83,198483
+deadlock,Billy,Lady Geist,45.83,-3.06,137665
+deadlock,Billy,Victor,46.3,-2.6,151649
+deadlock,Billy,Deadman Danny,46.5,-2.39,72721
+deadlock,Billy,Nurse Harrow,46.73,-2.17,78477
+deadlock,Billy,Dynamo,46.8,-2.09,153027
+deadlock,Billy,Warden,46.83,-2.06,100555
+deadlock,Billy,Drifter,46.95,-1.94,195657
+deadlock,Billy,Kelvin,47.43,-1.47,56894
+deadlock,Billy,Lash,47.75,-1.14,175356
+deadlock,Billy,Abrams,47.77,-1.12,191086
+deadlock,Billy,Ivy,47.8,-1.09,98958
+deadlock,Billy,McGinnis,47.92,-0.97,72407
+deadlock,Billy,Apollo,49.77,0.88,121662
+deadlock,Billy,Vindicta,49.97,1.08,104809
+deadlock,Billy,Celeste,50.06,1.16,149315
+deadlock,Billy,Infernus,50.3,1.4,175508
+deadlock,Billy,Violet,50.4,1.5,80716
+deadlock,Billy,Bebop,50.4,1.51,200165
+deadlock,Billy,Calico,50.44,1.54,80326
+deadlock,Billy,Solomon,50.46,1.56,54868
+deadlock,Billy,Mo & Krill,50.57,1.67,75257
+deadlock,Billy,Grey Talon,51.35,2.46,67681
+deadlock,Billy,Shiv,51.39,2.5,228870
+deadlock,Billy,Silver,51.46,2.57,159664
+deadlock,Billy,Yamato,51.67,2.77,111345
+deadlock,Billy,Wraith,52.54,3.64,112335
+deadlock,Billy,Vyper,52.61,3.71,72875
+deadlock,Billy,Viscous,52.65,3.76,64880
+deadlock,Billy,Holliday,52.72,3.83,86728
+deadlock,Billy,The Doorman,52.78,3.88,90334
+deadlock,Billy,Paradox,52.92,4.03,124451
+deadlock,Billy,Rem,53.31,4.41,125809
+deadlock,Billy,Venator,53.35,4.45,209203
+deadlock,Billy,Sinclair,53.8,4.9,59960
+deadlock,Billy,Pocket,54.24,5.34,64216
+deadlock,Billy,Mina,54.23,5.34,140128
+deadlock,Billy,Mirage,54.65,5.76,61524
+deadlock,Graves,Paige,48.65,-8.34,156786
+deadlock,Graves,Seven,49.58,-7.4,186891
+deadlock,Graves,Rat King,49.94,-7.05,183084
+deadlock,Graves,Haze,51.81,-5.18,227872
+deadlock,Graves,Baba,52.31,-4.68,42514
+deadlock,Graves,Lady Geist,52.6,-4.39,130406
+deadlock,Graves,McGinnis,53.65,-3.34,120377
+deadlock,Graves,Victor,53.8,-3.19,129567
+deadlock,Graves,Dynamo,54.44,-2.55,125177
+deadlock,Graves,Warden,54.55,-2.43,108154
+deadlock,Graves,Lash,54.63,-2.36,186108
+deadlock,Graves,Nurse Harrow,54.96,-2.03,105559
+deadlock,Graves,Deadman Danny,54.99,-1.99,95121
+deadlock,Graves,Kelvin,55.4,-1.59,55565
+deadlock,Graves,Drifter,55.47,-1.52,224200
+deadlock,Graves,Abrams,55.69,-1.3,163637
+deadlock,Graves,Ivy,55.86,-1.13,88424
+deadlock,Graves,Mo & Krill,56.93,-0.06,81318
+deadlock,Graves,Celeste,57.47,0.48,174827
+deadlock,Graves,Bebop,57.54,0.55,229070
+deadlock,Graves,Solomon,57.68,0.69,64624
+deadlock,Graves,Infernus,57.73,0.74,177408
+deadlock,Graves,Vindicta,57.78,0.79,160163
+deadlock,Graves,Calico,57.81,0.82,95930
+deadlock,Graves,Violet,58.04,1.05,103104
+deadlock,Graves,Apollo,58.42,1.43,132246
+deadlock,Graves,Billy,58.68,1.69,189313
+deadlock,Graves,Grey Talon,58.78,1.79,94607
+deadlock,Graves,Wraith,58.79,1.8,113496
+deadlock,Graves,Sinclair,59.66,2.67,68680
+deadlock,Graves,Holliday,59.71,2.72,118406
+deadlock,Graves,Yamato,59.73,2.74,123632
+deadlock,Graves,Vyper,60.37,3.38,73483
+deadlock,Graves,Rem,60.62,3.63,175288
+deadlock,Graves,Paradox,60.66,3.67,150227
+deadlock,Graves,Shiv,60.96,3.97,191889
+deadlock,Graves,Venator,61.28,4.29,215507
+deadlock,Graves,Viscous,61.33,4.34,69726
+deadlock,Graves,Silver,61.38,4.39,153712
+deadlock,Graves,The Doorman,61.55,4.56,106476
+deadlock,Graves,Pocket,62.13,5.14,98336
+deadlock,Graves,Mina,62.25,5.26,199683
+deadlock,Graves,Mirage,62.85,5.86,60139
+deadlock,Apollo,Graves,41.58,-7.85,132246
+deadlock,Apollo,Paige,42.55,-6.89,89160
+deadlock,Apollo,Seven,43.28,-6.16,111819
+deadlock,Apollo,Baba,44.17,-5.27,25885
+deadlock,Apollo,Rat King,44.21,-5.23,124206
+deadlock,Apollo,Haze,44.66,-4.78,128448
+deadlock,Apollo,Lady Geist,45.45,-3.99,85719
+deadlock,Apollo,Dynamo,46.22,-3.21,79070
+deadlock,Apollo,Victor,46.7,-2.73,84127
+deadlock,Apollo,Warden,47.32,-2.11,66969
+deadlock,Apollo,Drifter,47.6,-1.84,149160
+deadlock,Apollo,Nurse Harrow,47.67,-1.77,66774
+deadlock,Apollo,McGinnis,47.71,-1.72,46908
+deadlock,Apollo,Abrams,47.82,-1.61,106411
+deadlock,Apollo,Ivy,48.1,-1.34,58422
+deadlock,Apollo,Lash,48.19,-1.24,120976
+deadlock,Apollo,Kelvin,48.35,-1.08,35940
+deadlock,Apollo,Deadman Danny,48.41,-1.03,60219
+deadlock,Apollo,Violet,49.8,0.37,60604
+deadlock,Apollo,Mo & Krill,49.85,0.41,48773
+deadlock,Apollo,Infernus,50.1,0.66,106047
+deadlock,Apollo,Billy,50.23,0.79,121662
+deadlock,Apollo,Solomon,50.29,0.85,38982
+deadlock,Apollo,Celeste,50.91,1.48,106485
+deadlock,Apollo,Calico,50.98,1.55,62312
+deadlock,Apollo,Vindicta,51.39,1.95,94160
+deadlock,Apollo,Bebop,51.47,2.04,145290
+deadlock,Apollo,Grey Talon,51.61,2.18,59426
+deadlock,Apollo,Holliday,52.13,2.7,73983
+deadlock,Apollo,Shiv,52.17,2.74,140818
+deadlock,Apollo,Yamato,52.31,2.87,80246
+deadlock,Apollo,Vyper,52.33,2.9,47898
+deadlock,Apollo,Silver,52.38,2.95,99108
+deadlock,Apollo,Wraith,52.69,3.25,71762
+deadlock,Apollo,Viscous,52.93,3.49,45825
+deadlock,Apollo,Rem,53.0,3.57,104766
+deadlock,Apollo,Sinclair,53.04,3.61,40878
+deadlock,Apollo,Venator,53.65,4.21,129216
+deadlock,Apollo,Paradox,53.92,4.49,97559
+deadlock,Apollo,The Doorman,53.93,4.5,65326
+deadlock,Apollo,Mina,54.46,5.02,116958
+deadlock,Apollo,Pocket,54.79,5.35,62391
+deadlock,Apollo,Mirage,54.96,5.53,39036
+deadlock,Deadman Danny,Seven,44.56,-7.2,87926
+deadlock,Deadman Danny,Graves,45.01,-6.76,95121
+deadlock,Deadman Danny,Paige,45.34,-6.42,65127
+deadlock,Deadman Danny,Rat King,46.04,-5.72,85687
+deadlock,Deadman Danny,Haze,48.29,-3.47,99169
+deadlock,Deadman Danny,Kelvin,48.41,-3.35,27157
+deadlock,Deadman Danny,Lady Geist,48.46,-3.3,64570
+deadlock,Deadman Danny,Dynamo,48.47,-3.29,57285
+deadlock,Deadman Danny,Baba,48.66,-3.1,19426
+deadlock,Deadman Danny,Victor,48.9,-2.86,60179
+deadlock,Deadman Danny,Lash,49.02,-2.74,84448
+deadlock,Deadman Danny,McGinnis,49.22,-2.54,35932
+deadlock,Deadman Danny,Warden,50.01,-1.75,53163
+deadlock,Deadman Danny,Drifter,50.27,-1.49,107254
+deadlock,Deadman Danny,Ivy,50.55,-1.22,43325
+deadlock,Deadman Danny,Abrams,50.78,-0.99,68503
+deadlock,Deadman Danny,Vindicta,50.84,-0.92,68693
+deadlock,Deadman Danny,Apollo,51.59,-0.17,60219
+deadlock,Deadman Danny,Nurse Harrow,51.63,-0.13,50896
+deadlock,Deadman Danny,Grey Talon,52.36,0.6,42782
+deadlock,Deadman Danny,Violet,52.83,1.07,45192
+deadlock,Deadman Danny,Infernus,52.88,1.12,77741
+deadlock,Deadman Danny,Celeste,52.89,1.13,77102
+deadlock,Deadman Danny,Bebop,53.04,1.28,100838
+deadlock,Deadman Danny,Yamato,53.3,1.54,58460
+deadlock,Deadman Danny,Calico,53.34,1.58,44582
+deadlock,Deadman Danny,Billy,53.5,1.74,72721
+deadlock,Deadman Danny,Mo & Krill,53.51,1.75,31628
+deadlock,Deadman Danny,Solomon,54.2,2.44,28844
+deadlock,Deadman Danny,Wraith,54.31,2.55,53695
+deadlock,Deadman Danny,Holliday,54.71,2.95,52493
+deadlock,Deadman Danny,Shiv,54.92,3.15,98337
+deadlock,Deadman Danny,Rem,55.17,3.41,80020
+deadlock,Deadman Danny,Silver,55.26,3.5,72936
+deadlock,Deadman Danny,Vyper,55.51,3.75,35937
+deadlock,Deadman Danny,Paradox,55.51,3.75,71278
+deadlock,Deadman Danny,Viscous,55.76,4.0,34211
+deadlock,Deadman Danny,Sinclair,55.94,4.18,30440
+deadlock,Deadman Danny,Mina,55.94,4.18,85320
+deadlock,Deadman Danny,Venator,56.2,4.44,98015
+deadlock,Deadman Danny,The Doorman,56.73,4.97,47380
+deadlock,Deadman Danny,Pocket,57.24,5.48,46254
+deadlock,Deadman Danny,Mirage,57.43,5.67,28904
+deadlock,Rem,Graves,39.38,-7.17,175288
+deadlock,Rem,Seven,39.63,-6.92,149316
+deadlock,Rem,Paige,41.37,-5.18,152923
+deadlock,Rem,Rat King,41.42,-5.13,161880
+deadlock,Rem,Haze,42.08,-4.47,167930
+deadlock,Rem,Baba,42.8,-3.75,33640
+deadlock,Rem,Lady Geist,42.9,-3.65,115218
+deadlock,Rem,Victor,43.05,-3.5,106329
+deadlock,Rem,Dynamo,44.41,-2.14,137368
+deadlock,Rem,Abrams,44.43,-2.12,118501
+deadlock,Rem,Warden,44.58,-1.97,85249
+deadlock,Rem,Lash,44.58,-1.97,140242
+deadlock,Rem,Deadman Danny,44.83,-1.72,80020
+deadlock,Rem,Drifter,45.22,-1.33,193905
+deadlock,Rem,Kelvin,45.39,-1.16,51555
+deadlock,Rem,McGinnis,46.02,-0.53,71424
+deadlock,Rem,Nurse Harrow,46.04,-0.51,93883
+deadlock,Rem,Ivy,46.43,-0.12,89418
+deadlock,Rem,Billy,46.69,0.14,125809
+deadlock,Rem,Apollo,47.0,0.45,104766
+deadlock,Rem,Infernus,47.18,0.63,141822
+deadlock,Rem,Calico,47.53,0.98,81646
+deadlock,Rem,Violet,47.55,1.0,78669
+deadlock,Rem,Celeste,47.95,1.4,130439
+deadlock,Rem,Mo & Krill,48.0,1.45,56757
+deadlock,Rem,Bebop,48.31,1.76,175403
+deadlock,Rem,Vindicta,48.32,1.77,130015
+deadlock,Rem,Yamato,48.77,2.22,100541
+deadlock,Rem,Silver,49.13,2.58,131025
+deadlock,Rem,Solomon,49.13,2.58,54040
+deadlock,Rem,Grey Talon,49.43,2.88,76710
+deadlock,Rem,Vyper,49.49,2.94,64571
+deadlock,Rem,Wraith,49.7,3.15,94165
+deadlock,Rem,Shiv,49.96,3.41,169787
+deadlock,Rem,Holliday,49.99,3.44,88852
+deadlock,Rem,Sinclair,50.52,3.97,54849
+deadlock,Rem,The Doorman,50.77,4.22,91982
+deadlock,Rem,Paradox,50.95,4.4,120452
+deadlock,Rem,Venator,51.11,4.56,150788
+deadlock,Rem,Viscous,51.55,5.0,66033
+deadlock,Rem,Pocket,52.3,5.75,80646
+deadlock,Rem,Mirage,52.41,5.86,49050
+deadlock,Rem,Mina,52.5,5.95,135667
+deadlock,Silver,Graves,38.62,-8.67,153712
+deadlock,Silver,Seven,40.55,-6.74,146011
+deadlock,Silver,Paige,40.7,-6.6,114973
+deadlock,Silver,Rat King,41.75,-5.54,159790
+deadlock,Silver,Baba,42.78,-4.51,32996
+deadlock,Silver,Haze,43.56,-3.73,172028
+deadlock,Silver,Dynamo,43.85,-3.44,109733
+deadlock,Silver,Lady Geist,44.14,-3.15,109314
+deadlock,Silver,Victor,44.46,-2.83,116091
+deadlock,Silver,Deadman Danny,44.74,-2.55,72936
+deadlock,Silver,Lash,45.45,-1.84,135494
+deadlock,Silver,Warden,45.64,-1.65,87298
+deadlock,Silver,McGinnis,45.82,-1.48,65934
+deadlock,Silver,Drifter,45.89,-1.41,188376
+deadlock,Silver,Ivy,45.9,-1.39,75247
+deadlock,Silver,Nurse Harrow,46.27,-1.02,83255
+deadlock,Silver,Abrams,46.29,-1.01,136139
+deadlock,Silver,Kelvin,46.73,-0.56,44548
+deadlock,Silver,Apollo,47.62,0.33,99108
+deadlock,Silver,Violet,47.73,0.44,77126
+deadlock,Silver,Billy,48.54,1.25,159664
+deadlock,Silver,Solomon,48.6,1.31,49710
+deadlock,Silver,Celeste,48.76,1.47,130853
+deadlock,Silver,Infernus,48.79,1.5,139526
+deadlock,Silver,Mo & Krill,49.08,1.79,60278
+deadlock,Silver,Vindicta,49.14,1.85,118989
+deadlock,Silver,Calico,49.14,1.85,76668
+deadlock,Silver,Bebop,49.3,2.0,169201
+deadlock,Silver,Grey Talon,49.62,2.33,67439
+deadlock,Silver,Vyper,49.72,2.43,63647
+deadlock,Silver,Yamato,49.93,2.64,95854
+deadlock,Silver,Shiv,50.49,3.2,186857
+deadlock,Silver,Wraith,50.62,3.33,89307
+deadlock,Silver,Holliday,50.62,3.33,81591
+deadlock,Silver,Rem,50.87,3.58,131025
+deadlock,Silver,Sinclair,50.97,3.68,49877
+deadlock,Silver,Viscous,51.14,3.85,58123
+deadlock,Silver,The Doorman,51.37,4.07,78361
+deadlock,Silver,Venator,51.38,4.09,174528
+deadlock,Silver,Paradox,51.59,4.3,107638
+deadlock,Silver,Pocket,52.51,5.22,73605
+deadlock,Silver,Mina,52.81,5.52,139558
+deadlock,Silver,Mirage,53.37,6.08,49828
+deadlock,Celeste,Paige,41.66,-6.83,113690
+deadlock,Celeste,Seven,41.79,-6.7,147721
+deadlock,Celeste,Rat King,42.13,-6.36,153340
+deadlock,Celeste,Graves,42.53,-5.96,174827
+deadlock,Celeste,Haze,43.67,-4.82,169806
+deadlock,Celeste,Lady Geist,44.54,-3.95,112347
+deadlock,Celeste,Victor,44.82,-3.67,105768
+deadlock,Celeste,Baba,45.6,-2.89,34113
+deadlock,Celeste,Warden,46.28,-2.21,88710
+deadlock,Celeste,Drifter,46.37,-2.12,183682
+deadlock,Celeste,Dynamo,46.46,-2.03,101793
+deadlock,Celeste,Lash,46.99,-1.5,143883
+deadlock,Celeste,Ivy,47.07,-1.42,71226
+deadlock,Celeste,Deadman Danny,47.11,-1.38,77102
+deadlock,Celeste,Abrams,47.15,-1.34,129763
+deadlock,Celeste,Kelvin,47.24,-1.25,43934
+deadlock,Celeste,Nurse Harrow,47.54,-0.95,80207
+deadlock,Celeste,McGinnis,47.64,-0.85,58364
+deadlock,Celeste,Infernus,48.97,0.48,134239
+deadlock,Celeste,Apollo,49.09,0.6,106485
+deadlock,Celeste,Calico,49.3,0.81,74427
+deadlock,Celeste,Vindicta,49.43,0.94,116522
+deadlock,Celeste,Violet,49.75,1.26,80806
+deadlock,Celeste,Billy,49.94,1.45,149315
+deadlock,Celeste,Grey Talon,50.03,1.54,72920
+deadlock,Celeste,Mo & Krill,50.26,1.77,60128
+deadlock,Celeste,Bebop,50.31,1.82,171801
+deadlock,Celeste,Solomon,50.4,1.92,48672
+deadlock,Celeste,Silver,51.24,2.75,130853
+deadlock,Celeste,Vyper,51.26,2.77,61447
+deadlock,Celeste,Wraith,51.37,2.88,90820
+deadlock,Celeste,Yamato,51.37,2.89,104559
+deadlock,Celeste,Shiv,51.55,3.06,170662
+deadlock,Celeste,Holliday,51.69,3.2,88315
+deadlock,Celeste,Sinclair,51.9,3.41,50418
+deadlock,Celeste,Rem,52.05,3.56,130439
+deadlock,Celeste,Paradox,52.17,3.68,117265
+deadlock,Celeste,Viscous,52.6,4.11,54293
+deadlock,Celeste,The Doorman,52.73,4.24,78798
+deadlock,Celeste,Venator,53.03,4.54,160814
+deadlock,Celeste,Mirage,53.87,5.38,48509
+deadlock,Celeste,Pocket,54.18,5.69,77624
+deadlock,Celeste,Mina,54.19,5.7,159009
+deadlock,Rat King,Seven,48.86,-6.85,153240
+deadlock,Rat King,Paige,48.91,-6.81,125455
+deadlock,Rat King,Haze,49.99,-5.73,158441
+deadlock,Rat King,Graves,50.06,-5.66,183084
+deadlock,Rat King,Victor,51.8,-3.92,143540
+deadlock,Rat King,Lady Geist,51.96,-3.75,143047
+deadlock,Rat King,Abrams,52.97,-2.74,159805
+deadlock,Rat King,Dynamo,53.01,-2.7,120264
+deadlock,Rat King,Drifter,53.37,-2.35,227633
+deadlock,Rat King,Nurse Harrow,53.52,-2.2,104019
+deadlock,Rat King,Baba,53.53,-2.19,37732
+deadlock,Rat King,Kelvin,53.66,-2.05,52746
+deadlock,Rat King,Deadman Danny,53.96,-1.76,85687
+deadlock,Rat King,Lash,54.11,-1.61,144306
+deadlock,Rat King,Warden,54.13,-1.58,103828
+deadlock,Rat King,Ivy,54.79,-0.93,82924
+deadlock,Rat King,Calico,55.23,-0.49,91233
+deadlock,Rat King,Billy,55.68,-0.03,185482
+deadlock,Rat King,Apollo,55.79,0.08,124206
+deadlock,Rat King,Mo & Krill,55.9,0.18,69436
+deadlock,Rat King,Infernus,55.97,0.25,155152
+deadlock,Rat King,Vindicta,56.3,0.58,142428
+deadlock,Rat King,McGinnis,56.38,0.66,77449
+deadlock,Rat King,Vyper,57.09,1.37,71936
+deadlock,Rat King,Violet,57.22,1.5,79239
+deadlock,Rat King,Shiv,57.38,1.66,232169
+deadlock,Rat King,Yamato,57.41,1.69,123548
+deadlock,Rat King,Bebop,57.41,1.69,195833
+deadlock,Rat King,Grey Talon,57.42,1.7,81530
+deadlock,Rat King,Celeste,57.87,2.15,153340
+deadlock,Rat King,Solomon,58.23,2.52,54034
+deadlock,Rat King,Silver,58.25,2.54,159790
+deadlock,Rat King,Wraith,58.41,2.69,98897
+deadlock,Rat King,Sinclair,58.56,2.84,57039
+deadlock,Rat King,Rem,58.58,2.86,161880
+deadlock,Rat King,Holliday,58.62,2.91,93370
+deadlock,Rat King,Viscous,59.56,3.85,68213
+deadlock,Rat King,Paradox,59.66,3.95,123028
+deadlock,Rat King,The Doorman,60.92,5.2,84259
+deadlock,Rat King,Mirage,61.14,5.43,53199
+deadlock,Rat King,Venator,61.15,5.44,183626
+deadlock,Rat King,Pocket,61.42,5.71,85493
+deadlock,Rat King,Mina,62.16,6.44,134230
+deadlock,Solomon,Rat King,41.77,-6.65,54034
+deadlock,Solomon,Seven,42.08,-6.33,59065
+deadlock,Solomon,Graves,42.32,-6.09,64624
+deadlock,Solomon,Paige,43.04,-5.38,47719
+deadlock,Solomon,Haze,44.38,-4.04,66860
+deadlock,Solomon,Baba,44.76,-3.66,13286
+deadlock,Solomon,Lady Geist,44.99,-3.42,42646
+deadlock,Solomon,Kelvin,45.04,-3.38,18448
+deadlock,Solomon,Victor,45.39,-3.03,41908
+deadlock,Solomon,Deadman Danny,45.8,-2.62,28844
+deadlock,Solomon,Lash,46.27,-2.15,54572
+deadlock,Solomon,Abrams,46.33,-2.08,49001
+deadlock,Solomon,Warden,46.57,-1.84,36054
+deadlock,Solomon,Drifter,46.69,-1.73,70586
+deadlock,Solomon,Dynamo,46.88,-1.54,45935
+deadlock,Solomon,Ivy,46.95,-1.46,30285
+deadlock,Solomon,Nurse Harrow,47.91,-0.51,34091
+deadlock,Solomon,McGinnis,48.04,-0.38,22727
+deadlock,Solomon,Vindicta,48.2,-0.22,42347
+deadlock,Solomon,Calico,48.76,0.34,28535
+deadlock,Solomon,Violet,49.38,0.96,29998
+deadlock,Solomon,Billy,49.54,1.13,54868
+deadlock,Solomon,Celeste,49.6,1.18,48672
+deadlock,Solomon,Apollo,49.71,1.29,38982
+deadlock,Solomon,Infernus,49.81,1.39,52670
+deadlock,Solomon,Grey Talon,49.83,1.41,27757
+deadlock,Solomon,Mo & Krill,50.02,1.61,22919
+deadlock,Solomon,Rem,50.87,2.45,54040
+deadlock,Solomon,Bebop,50.92,2.5,64199
+deadlock,Solomon,Holliday,51.28,2.86,32164
+deadlock,Solomon,Vyper,51.33,2.91,24967
+deadlock,Solomon,Silver,51.4,2.98,49710
+deadlock,Solomon,Wraith,51.49,3.07,36403
+deadlock,Solomon,Shiv,51.7,3.28,65217
+deadlock,Solomon,Paradox,51.7,3.28,44113
+deadlock,Solomon,Viscous,52.1,3.68,23951
+deadlock,Solomon,Sinclair,52.1,3.68,19103
+deadlock,Solomon,Yamato,52.21,3.79,36511
+deadlock,Solomon,The Doorman,52.87,4.46,29909
+deadlock,Solomon,Venator,52.96,4.54,60589
+deadlock,Solomon,Mina,53.02,4.6,51338
+deadlock,Solomon,Mirage,54.24,5.82,20106
+deadlock,Solomon,Pocket,54.45,6.03,29571
+deadlock,Violet,Paige,41.9,-7.04,71990
+deadlock,Violet,Graves,41.96,-6.98,103104
+deadlock,Violet,Rat King,42.78,-6.17,79239
+deadlock,Violet,Seven,43.36,-5.59,90404
+deadlock,Violet,Lady Geist,45.15,-3.8,65733
+deadlock,Violet,Haze,45.22,-3.73,103116
+deadlock,Violet,Victor,45.49,-3.46,62476
+deadlock,Violet,Baba,45.73,-3.22,21177
+deadlock,Violet,Dynamo,45.84,-3.11,67459
+deadlock,Violet,Lash,46.83,-2.12,86213
+deadlock,Violet,McGinnis,46.84,-2.1,35843
+deadlock,Violet,Abrams,46.96,-1.99,72628
+deadlock,Violet,Warden,47.1,-1.85,55017
+deadlock,Violet,Deadman Danny,47.17,-1.78,45192
+deadlock,Violet,Kelvin,47.21,-1.73,27793
+deadlock,Violet,Ivy,47.43,-1.52,46109
+deadlock,Violet,Drifter,47.45,-1.49,109130
+deadlock,Violet,Nurse Harrow,48.07,-0.88,50902
+deadlock,Violet,Billy,49.6,0.65,80716
+deadlock,Violet,Calico,49.61,0.66,45462
+deadlock,Violet,Infernus,49.81,0.86,85787
+deadlock,Violet,Apollo,50.2,1.25,60604
+deadlock,Violet,Celeste,50.25,1.3,80806
+deadlock,Violet,Bebop,50.37,1.42,97097
+deadlock,Violet,Solomon,50.62,1.68,29998
+deadlock,Violet,Vindicta,50.66,1.71,70470
+deadlock,Violet,Mo & Krill,50.88,1.93,32589
+deadlock,Violet,Vyper,51.24,2.29,37193
+deadlock,Violet,Grey Talon,51.58,2.63,42630
+deadlock,Violet,Yamato,51.66,2.72,59667
+deadlock,Violet,Holliday,51.85,2.91,50052
+deadlock,Violet,Shiv,51.94,2.99,103082
+deadlock,Violet,Wraith,52.08,3.13,53914
+deadlock,Violet,Silver,52.27,3.32,77126
+deadlock,Violet,Rem,52.45,3.5,78669
+deadlock,Violet,Viscous,52.5,3.55,35049
+deadlock,Violet,Sinclair,52.66,3.71,30435
+deadlock,Violet,Venator,53.04,4.09,96989
+deadlock,Violet,Paradox,53.19,4.25,70164
+deadlock,Violet,The Doorman,53.7,4.76,46840
+deadlock,Violet,Mina,54.0,5.05,88923
+deadlock,Violet,Pocket,54.27,5.32,48591
+deadlock,Violet,Mirage,54.48,5.54,31396
+deadlock,Nurse Harrow,Seven,44.41,-6.78,92910
+deadlock,Nurse Harrow,Graves,45.04,-6.15,105559
+deadlock,Nurse Harrow,Paige,45.14,-6.05,89249
+deadlock,Nurse Harrow,Baba,46.13,-5.06,22350
+deadlock,Nurse Harrow,Haze,46.4,-4.79,107068
+deadlock,Nurse Harrow,Rat King,46.48,-4.7,104019
+deadlock,Nurse Harrow,Lady Geist,47.74,-3.44,77550
+deadlock,Nurse Harrow,Lash,48.29,-2.9,91663
+deadlock,Nurse Harrow,Deadman Danny,48.37,-2.82,50896
+deadlock,Nurse Harrow,Victor,48.45,-2.74,68107
+deadlock,Nurse Harrow,Dynamo,49.42,-1.76,84260
+deadlock,Nurse Harrow,Drifter,49.56,-1.63,128075
+deadlock,Nurse Harrow,McGinnis,49.71,-1.48,43558
+deadlock,Nurse Harrow,Warden,50.02,-1.17,57609
+deadlock,Nurse Harrow,Ivy,50.18,-1.01,56365
+deadlock,Nurse Harrow,Kelvin,50.44,-0.75,33875
+deadlock,Nurse Harrow,Abrams,50.5,-0.68,78301
+deadlock,Nurse Harrow,Infernus,51.28,0.1,88512
+deadlock,Nurse Harrow,Vindicta,51.37,0.18,79616
+deadlock,Nurse Harrow,Violet,51.93,0.75,50902
+deadlock,Nurse Harrow,Calico,52.01,0.83,54792
+deadlock,Nurse Harrow,Solomon,52.09,0.91,34091
+deadlock,Nurse Harrow,Bebop,52.22,1.03,113827
+deadlock,Nurse Harrow,Apollo,52.33,1.15,66774
+deadlock,Nurse Harrow,Celeste,52.46,1.27,80207
+deadlock,Nurse Harrow,Grey Talon,52.79,1.61,48927
+deadlock,Nurse Harrow,Mo & Krill,53.26,2.07,36548
+deadlock,Nurse Harrow,Billy,53.27,2.09,78477
+deadlock,Nurse Harrow,Vyper,53.36,2.18,41943
+deadlock,Nurse Harrow,Yamato,53.54,2.35,65334
+deadlock,Nurse Harrow,Silver,53.73,2.54,83255
+deadlock,Nurse Harrow,Rem,53.96,2.77,93883
+deadlock,Nurse Harrow,Shiv,54.07,2.89,120725
+deadlock,Nurse Harrow,Wraith,54.08,2.89,60032
+deadlock,Nurse Harrow,Holliday,54.11,2.92,58782
+deadlock,Nurse Harrow,Sinclair,54.8,3.62,34373
+deadlock,Nurse Harrow,Paradox,54.84,3.65,78582
+deadlock,Nurse Harrow,Viscous,54.94,3.75,40191
+deadlock,Nurse Harrow,The Doorman,55.19,4.01,55670
+deadlock,Nurse Harrow,Pocket,55.86,4.68,52746
+deadlock,Nurse Harrow,Venator,56.46,5.27,98112
+deadlock,Nurse Harrow,Mirage,56.55,5.36,32312
+deadlock,Nurse Harrow,Mina,57.47,6.29,84931
+deadlock,Baba,Rat King,46.47,-7.17,37732
+deadlock,Baba,Seven,47.14,-6.51,38208
+deadlock,Baba,Paige,47.55,-6.09,31456
+deadlock,Baba,Graves,47.69,-5.96,42514
+deadlock,Baba,Haze,49.08,-4.56,41891
+deadlock,Baba,Victor,50.2,-3.44,29133
+deadlock,Baba,Lady Geist,50.96,-2.68,29031
+deadlock,Baba,Dynamo,51.17,-2.47,30281
+deadlock,Baba,Deadman Danny,51.34,-2.3,19426
+deadlock,Baba,Kelvin,51.68,-1.96,12535
+deadlock,Baba,Ivy,51.7,-1.95,20570
+deadlock,Baba,McGinnis,52.19,-1.46,16680
+deadlock,Baba,Lash,52.41,-1.23,34932
+deadlock,Baba,Warden,52.59,-1.06,21865
+deadlock,Baba,Drifter,52.61,-1.04,47206
+deadlock,Baba,Vindicta,52.82,-0.82,28014
+deadlock,Baba,Abrams,52.9,-0.75,33901
+deadlock,Baba,Infernus,53.47,-0.17,36991
+deadlock,Baba,Nurse Harrow,53.87,0.23,22350
+deadlock,Baba,Calico,54.12,0.48,18014
+deadlock,Baba,Violet,54.27,0.63,21177
+deadlock,Baba,Grey Talon,54.28,0.63,17424
+deadlock,Baba,Celeste,54.4,0.75,34113
+deadlock,Baba,Solomon,55.24,1.6,13286
+deadlock,Baba,Billy,55.46,1.81,40744
+deadlock,Baba,Bebop,55.79,2.15,39966
+deadlock,Baba,Apollo,55.83,2.19,25885
+deadlock,Baba,Yamato,55.99,2.35,24250
+deadlock,Baba,Wraith,56.09,2.45,23881
+deadlock,Baba,Shiv,56.21,2.57,46409
+deadlock,Baba,Mo & Krill,56.3,2.66,15066
+deadlock,Baba,Vyper,56.41,2.77,16137
+deadlock,Baba,Holliday,56.9,3.25,19585
+deadlock,Baba,Venator,57.01,3.36,41363
+deadlock,Baba,Rem,57.2,3.55,33640
+deadlock,Baba,Silver,57.22,3.58,32996
+deadlock,Baba,Paradox,57.3,3.66,28156
+deadlock,Baba,Viscous,57.4,3.76,14665
+deadlock,Baba,The Doorman,57.87,4.23,19356
+deadlock,Baba,Sinclair,57.99,4.35,12925
+deadlock,Baba,Mina,58.25,4.61,37509
+deadlock,Baba,Mirage,58.6,4.96,13459
+deadlock,Baba,Pocket,59.36,5.71,20122
+deadlock,Infernus,Graves,42.27,-6.84,177408
+deadlock,Infernus,Paige,42.98,-6.14,151743
+deadlock,Infernus,Rat King,44.03,-5.08,155152
+deadlock,Infernus,Seven,44.17,-4.94,183368
+deadlock,Infernus,Haze,44.6,-4.51,198746
+deadlock,Infernus,Lady Geist,46.1,-3.01,138592
+deadlock,Infernus,Baba,46.53,-2.58,36991
+deadlock,Infernus,Lash,46.62,-2.49,145490
+deadlock,Infernus,Victor,46.95,-2.17,134647
+deadlock,Infernus,Deadman Danny,47.12,-1.99,77741
+deadlock,Infernus,Dynamo,47.24,-1.88,153037
+deadlock,Infernus,Drifter,47.53,-1.58,202468
+deadlock,Infernus,Abrams,47.59,-1.52,151913
+deadlock,Infernus,Ivy,48.38,-0.73,97489
+deadlock,Infernus,Nurse Harrow,48.72,-0.4,88512
+deadlock,Infernus,Kelvin,48.75,-0.36,55554
+deadlock,Infernus,McGinnis,48.77,-0.35,71733
+deadlock,Infernus,Calico,48.88,-0.23,80306
+deadlock,Infernus,Warden,48.99,-0.13,106206
+deadlock,Infernus,Billy,49.7,0.59,175508
+deadlock,Infernus,Apollo,49.9,0.79,106047
+deadlock,Infernus,Solomon,50.19,1.08,52670
+deadlock,Infernus,Violet,50.19,1.08,85787
+deadlock,Infernus,Vindicta,50.4,1.29,116949
+deadlock,Infernus,Celeste,51.03,1.92,134239
+deadlock,Infernus,Grey Talon,51.08,1.97,74203
+deadlock,Infernus,Silver,51.21,2.1,139526
+deadlock,Infernus,Yamato,51.32,2.21,103168
+deadlock,Infernus,Holliday,51.36,2.25,71925
+deadlock,Infernus,Bebop,51.45,2.33,161516
+deadlock,Infernus,Vyper,51.47,2.36,73019
+deadlock,Infernus,Wraith,51.76,2.64,114552
+deadlock,Infernus,Mo & Krill,51.96,2.84,67692
+deadlock,Infernus,Viscous,52.0,2.88,61338
+deadlock,Infernus,Shiv,52.45,3.34,207789
+deadlock,Infernus,The Doorman,52.73,3.62,80346
+deadlock,Infernus,Paradox,52.82,3.7,102141
+deadlock,Infernus,Rem,52.82,3.71,141822
+deadlock,Infernus,Venator,53.31,4.2,178914
+deadlock,Infernus,Mirage,53.52,4.4,61393
+deadlock,Infernus,Mina,53.76,4.64,148894
+deadlock,Infernus,Sinclair,53.81,4.7,59160
+deadlock,Infernus,Pocket,54.56,5.45,74927
+deadlock,Seven,Paige,49.53,-6.76,159372
+deadlock,Seven,Graves,50.42,-5.88,186891
+deadlock,Seven,Haze,50.91,-5.38,230432
+deadlock,Seven,Rat King,51.14,-5.16,153240
+deadlock,Seven,Lady Geist,52.45,-3.85,144282
+deadlock,Seven,Baba,52.86,-3.44,38208
+deadlock,Seven,Victor,52.88,-3.42,148409
+deadlock,Seven,Warden,54.48,-1.82,101689
+deadlock,Seven,Lash,54.55,-1.75,161237
+deadlock,Seven,Drifter,54.6,-1.7,230701
+deadlock,Seven,Dynamo,54.79,-1.51,144178
+deadlock,Seven,Ivy,54.99,-1.31,97418
+deadlock,Seven,Abrams,55.3,-1.0,149689
+deadlock,Seven,Deadman Danny,55.44,-0.86,87926
+deadlock,Seven,Nurse Harrow,55.59,-0.71,92910
+deadlock,Seven,Kelvin,55.61,-0.69,51888
+deadlock,Seven,Infernus,55.83,-0.47,183368
+deadlock,Seven,Vindicta,55.83,-0.46,120449
+deadlock,Seven,Calico,56.35,0.05,85160
+deadlock,Seven,Violet,56.64,0.34,90404
+deadlock,Seven,Apollo,56.72,0.42,111819
+deadlock,Seven,McGinnis,56.82,0.52,79972
+deadlock,Seven,Billy,57.48,1.18,192225
+deadlock,Seven,Grey Talon,57.56,1.26,76043
+deadlock,Seven,Wraith,57.72,1.42,120832
+deadlock,Seven,Bebop,57.78,1.48,179905
+deadlock,Seven,Solomon,57.92,1.62,59065
+deadlock,Seven,Vyper,57.99,1.69,80966
+deadlock,Seven,Celeste,58.21,1.92,147721
+deadlock,Seven,Holliday,58.39,2.09,79716
+deadlock,Seven,Mo & Krill,58.41,2.11,68726
+deadlock,Seven,Yamato,58.9,2.6,105731
+deadlock,Seven,Sinclair,58.93,2.63,64674
+deadlock,Seven,Silver,59.45,3.15,146011
+deadlock,Seven,Paradox,59.54,3.24,102670
+deadlock,Seven,Venator,59.92,3.62,220429
+deadlock,Seven,The Doorman,59.96,3.66,88908
+deadlock,Seven,Viscous,60.04,3.74,60466
+deadlock,Seven,Shiv,60.05,3.75,183138
+deadlock,Seven,Rem,60.37,4.07,149316
+deadlock,Seven,Mirage,60.8,4.5,63042
+deadlock,Seven,Mina,60.84,4.54,163803
+deadlock,Seven,Pocket,62.01,5.71,80011
+deadlock,Vindicta,Graves,42.22,-7.01,160163
+deadlock,Vindicta,Paige,43.34,-5.9,94707
+deadlock,Vindicta,Rat King,43.7,-5.53,142428
+deadlock,Vindicta,Seven,44.17,-5.07,120449
+deadlock,Vindicta,Haze,44.86,-4.37,181954
+deadlock,Vindicta,Lady Geist,46.44,-2.79,85232
+deadlock,Vindicta,Victor,46.61,-2.63,85619
+deadlock,Vindicta,McGinnis,46.99,-2.25,47104
+deadlock,Vindicta,Baba,47.18,-2.06,28014
+deadlock,Vindicta,Kelvin,47.46,-1.77,43870
+deadlock,Vindicta,Drifter,47.67,-1.57,148029
+deadlock,Vindicta,Lash,47.71,-1.52,137551
+deadlock,Vindicta,Dynamo,48.0,-1.23,64822
+deadlock,Vindicta,Warden,48.1,-1.13,95600
+deadlock,Vindicta,Abrams,48.23,-1.01,97745
+deadlock,Vindicta,Ivy,48.28,-0.95,54709
+deadlock,Vindicta,Apollo,48.61,-0.62,94160
+deadlock,Vindicta,Nurse Harrow,48.63,-0.6,79616
+deadlock,Vindicta,Deadman Danny,49.16,-0.07,68693
+deadlock,Vindicta,Violet,49.34,0.11,70470
+deadlock,Vindicta,Infernus,49.6,0.37,116949
+deadlock,Vindicta,Billy,50.03,0.8,104809
+deadlock,Vindicta,Yamato,50.27,1.03,96370
+deadlock,Vindicta,Calico,50.45,1.22,68089
+deadlock,Vindicta,Celeste,50.57,1.34,116522
+deadlock,Vindicta,Grey Talon,50.58,1.35,78134
+deadlock,Vindicta,Bebop,50.76,1.53,174567
+deadlock,Vindicta,Silver,50.86,1.63,118989
+deadlock,Vindicta,Paradox,50.94,1.7,137475
+deadlock,Vindicta,Wraith,51.64,2.4,74679
+deadlock,Vindicta,Rem,51.68,2.44,130015
+deadlock,Vindicta,Holliday,51.78,2.54,100125
+deadlock,Vindicta,Solomon,51.8,2.56,42347
+deadlock,Vindicta,Vyper,52.17,2.93,50719
+deadlock,Vindicta,Mo & Krill,52.2,2.97,45501
+deadlock,Vindicta,The Doorman,52.77,3.53,76712
+deadlock,Vindicta,Shiv,52.78,3.55,128239
+deadlock,Vindicta,Venator,52.83,3.6,158527
+deadlock,Vindicta,Viscous,53.1,3.87,54148
+deadlock,Vindicta,Sinclair,53.11,3.87,50821
+deadlock,Vindicta,Mirage,53.64,4.41,36305
+deadlock,Vindicta,Mina,53.91,4.68,138191
+deadlock,Vindicta,Pocket,55.37,6.14,88818
+deadlock,Lady Geist,Paige,46.37,-7.04,111403
+deadlock,Lady Geist,Graves,47.4,-6.02,130406
+deadlock,Lady Geist,Seven,47.55,-5.86,144282
+deadlock,Lady Geist,Rat King,48.04,-5.38,143047
+deadlock,Lady Geist,Haze,48.43,-4.98,164512
+deadlock,Lady Geist,Baba,49.04,-4.38,29031
+deadlock,Lady Geist,Victor,50.01,-3.4,114894
+deadlock,Lady Geist,Warden,50.94,-2.48,65903
+deadlock,Lady Geist,Kelvin,51.01,-2.4,41996
+deadlock,Lady Geist,Deadman Danny,51.54,-1.88,64570
+deadlock,Lady Geist,Lash,51.54,-1.88,107690
+deadlock,Lady Geist,Abrams,51.65,-1.77,113743
+deadlock,Lady Geist,Dynamo,51.66,-1.75,110412
+deadlock,Lady Geist,Drifter,51.85,-1.57,189515
+deadlock,Lady Geist,Ivy,51.98,-1.43,77026
+deadlock,Lady Geist,Nurse Harrow,52.26,-1.16,77550
+deadlock,Lady Geist,McGinnis,53.55,0.13,63212
+deadlock,Lady Geist,Vindicta,53.56,0.14,85232
+deadlock,Lady Geist,Calico,53.64,0.22,72654
+deadlock,Lady Geist,Infernus,53.9,0.48,138592
+deadlock,Lady Geist,Billy,54.17,0.75,137665
+deadlock,Lady Geist,Apollo,54.55,1.14,85719
+deadlock,Lady Geist,Violet,54.85,1.44,65733
+deadlock,Lady Geist,Mo & Krill,54.91,1.49,46776
+deadlock,Lady Geist,Solomon,55.01,1.59,42646
+deadlock,Lady Geist,Grey Talon,55.23,1.82,58552
+deadlock,Lady Geist,Bebop,55.31,1.9,137317
+deadlock,Lady Geist,Celeste,55.46,2.04,112347
+deadlock,Lady Geist,Shiv,55.58,2.17,178160
+deadlock,Lady Geist,Silver,55.86,2.45,109314
+deadlock,Lady Geist,Vyper,55.88,2.47,59055
+deadlock,Lady Geist,Yamato,56.07,2.65,86161
+deadlock,Lady Geist,Wraith,56.36,2.94,95823
+deadlock,Lady Geist,Holliday,56.39,2.97,51808
+deadlock,Lady Geist,Viscous,56.71,3.3,48922
+deadlock,Lady Geist,Rem,57.1,3.69,115218
+deadlock,Lady Geist,Sinclair,57.5,4.08,44262
+deadlock,Lady Geist,Venator,57.72,4.31,157335
+deadlock,Lady Geist,Paradox,57.86,4.44,74558
+deadlock,Lady Geist,The Doorman,58.1,4.69,61912
+deadlock,Lady Geist,Mina,59.02,5.6,126040
+deadlock,Lady Geist,Pocket,59.44,6.02,55934
+deadlock,Lady Geist,Mirage,59.54,6.12,48253
+deadlock,Abrams,Graves,44.31,-7.22,163637
+deadlock,Abrams,Seven,44.7,-6.82,149689
+deadlock,Abrams,Paige,45.3,-6.22,126223
+deadlock,Abrams,Rat King,47.03,-4.5,159805
+deadlock,Abrams,Baba,47.1,-4.42,33901
+deadlock,Abrams,Victor,47.74,-3.78,119672
+deadlock,Abrams,Haze,47.93,-3.59,165606
+deadlock,Abrams,Lady Geist,48.35,-3.17,113743
+deadlock,Abrams,Dynamo,49.02,-2.5,123711
+deadlock,Abrams,Deadman Danny,49.22,-2.3,68503
+deadlock,Abrams,Warden,49.36,-2.16,95803
+deadlock,Abrams,Nurse Harrow,49.5,-2.03,78301
+deadlock,Abrams,Lash,49.83,-1.69,168387
+deadlock,Abrams,Kelvin,49.91,-1.61,52100
+deadlock,Abrams,Drifter,50.0,-1.53,180828
+deadlock,Abrams,Ivy,50.06,-1.47,84860
+deadlock,Abrams,McGinnis,50.65,-0.87,57405
+deadlock,Abrams,Vindicta,51.77,0.25,97745
+deadlock,Abrams,Apollo,52.18,0.65,106411
+deadlock,Abrams,Calico,52.2,0.67,78301
+deadlock,Abrams,Billy,52.23,0.71,191086
+deadlock,Abrams,Infernus,52.41,0.88,151913
+deadlock,Abrams,Mo & Krill,52.62,1.09,68749
+deadlock,Abrams,Celeste,52.85,1.32,129763
+deadlock,Abrams,Violet,53.04,1.51,72628
+deadlock,Abrams,Bebop,53.07,1.54,200358
+deadlock,Abrams,Shiv,53.53,2.0,211035
+deadlock,Abrams,Vyper,53.62,2.1,62514
+deadlock,Abrams,Solomon,53.67,2.14,49001
+deadlock,Abrams,Silver,53.71,2.19,136139
+deadlock,Abrams,Yamato,53.94,2.42,103389
+deadlock,Abrams,Grey Talon,53.98,2.45,70900
+deadlock,Abrams,Holliday,54.14,2.62,87446
+deadlock,Abrams,Wraith,54.48,2.96,91485
+deadlock,Abrams,Paradox,55.02,3.5,120259
+deadlock,Abrams,Rem,55.57,4.04,118501
+deadlock,Abrams,Viscous,55.89,4.36,60487
+deadlock,Abrams,Sinclair,56.04,4.51,53598
+deadlock,Abrams,The Doorman,56.14,4.61,84056
+deadlock,Abrams,Venator,56.15,4.62,170391
+deadlock,Abrams,Mina,56.73,5.2,129810
+deadlock,Abrams,Mirage,57.11,5.59,53792
+deadlock,Abrams,Pocket,57.26,5.74,70389
+deadlock,Wraith,Paige,40.47,-6.57,96816
+deadlock,Wraith,Graves,41.21,-5.83,113496
+deadlock,Wraith,Rat King,41.59,-5.45,98897
+deadlock,Wraith,Seven,42.28,-4.76,120832
+deadlock,Wraith,Haze,43.15,-3.89,139579
+deadlock,Wraith,Lady Geist,43.64,-3.4,95823
+deadlock,Wraith,Baba,43.91,-3.13,23881
+deadlock,Wraith,Victor,44.35,-2.69,92167
+deadlock,Wraith,Abrams,45.52,-1.52,91485
+deadlock,Wraith,Drifter,45.53,-1.51,147070
+deadlock,Wraith,Dynamo,45.56,-1.48,94670
+deadlock,Wraith,Lash,45.57,-1.47,97624
+deadlock,Wraith,Deadman Danny,45.69,-1.35,53695
+deadlock,Wraith,Ivy,45.88,-1.17,62665
+deadlock,Wraith,Nurse Harrow,45.92,-1.12,60032
+deadlock,Wraith,Warden,45.98,-1.06,65165
+deadlock,Wraith,McGinnis,46.07,-0.97,50745
+deadlock,Wraith,Kelvin,46.36,-0.68,37410
+deadlock,Wraith,Calico,47.23,0.19,55054
+deadlock,Wraith,Apollo,47.31,0.27,71762
+deadlock,Wraith,Billy,47.46,0.42,112335
+deadlock,Wraith,Violet,47.92,0.88,53914
+deadlock,Wraith,Infernus,48.24,1.2,114552
+deadlock,Wraith,Vindicta,48.36,1.32,74679
+deadlock,Wraith,Solomon,48.51,1.47,36403
+deadlock,Wraith,Celeste,48.63,1.58,90820
+deadlock,Wraith,Bebop,48.95,1.91,103344
+deadlock,Wraith,Mo & Krill,48.99,1.95,43789
+deadlock,Wraith,Yamato,49.12,2.08,62508
+deadlock,Wraith,Silver,49.38,2.34,89307
+deadlock,Wraith,Grey Talon,49.46,2.42,48039
+deadlock,Wraith,Holliday,49.72,2.68,46853
+deadlock,Wraith,Vyper,49.75,2.71,48202
+deadlock,Wraith,Rem,50.3,3.26,94165
+deadlock,Wraith,Paradox,50.42,3.38,61173
+deadlock,Wraith,Sinclair,50.58,3.54,38122
+deadlock,Wraith,Viscous,50.72,3.68,37066
+deadlock,Wraith,Venator,50.86,3.82,134180
+deadlock,Wraith,The Doorman,51.17,4.12,53108
+deadlock,Wraith,Shiv,51.33,4.29,119292
+deadlock,Wraith,Mina,52.42,5.38,99219
+deadlock,Wraith,Mirage,52.77,5.73,38199
+deadlock,Wraith,Pocket,53.26,6.22,44041
+deadlock,McGinnis,Seven,43.18,-7.68,79972
+deadlock,McGinnis,Paige,43.6,-7.25,80363
+deadlock,McGinnis,Rat King,43.62,-7.24,77449
+deadlock,McGinnis,Graves,46.35,-4.51,120377
+deadlock,McGinnis,Lady Geist,46.45,-4.4,63212
+deadlock,McGinnis,Haze,46.92,-3.94,75155
+deadlock,McGinnis,Victor,47.17,-3.68,63322
+deadlock,McGinnis,Baba,47.81,-3.04,16680
+deadlock,McGinnis,Warden,49.34,-1.51,36258
+deadlock,McGinnis,Abrams,49.35,-1.51,57405
+deadlock,McGinnis,Dynamo,49.63,-1.23,72572
+deadlock,McGinnis,Lash,49.69,-1.16,53082
+deadlock,McGinnis,Ivy,49.7,-1.15,45061
+deadlock,McGinnis,Drifter,49.88,-0.97,99563
+deadlock,McGinnis,Nurse Harrow,50.29,-0.57,43558
+deadlock,McGinnis,Kelvin,50.33,-0.53,23651
+deadlock,McGinnis,Deadman Danny,50.78,-0.08,35932
+deadlock,McGinnis,Infernus,51.23,0.38,71733
+deadlock,McGinnis,Calico,51.71,0.86,33922
+deadlock,McGinnis,Mo & Krill,51.84,0.98,23047
+deadlock,McGinnis,Solomon,51.96,1.11,22727
+deadlock,McGinnis,Billy,52.08,1.22,72407
+deadlock,McGinnis,Apollo,52.29,1.43,46908
+deadlock,McGinnis,Celeste,52.36,1.5,58364
+deadlock,McGinnis,Bebop,52.95,2.09,59561
+deadlock,McGinnis,Vindicta,53.01,2.16,47104
+deadlock,McGinnis,Violet,53.16,2.3,35843
+deadlock,McGinnis,Grey Talon,53.52,2.66,30481
+deadlock,McGinnis,Wraith,53.93,3.08,50745
+deadlock,McGinnis,Rem,53.98,3.12,71424
+deadlock,McGinnis,Vyper,54.01,3.15,35359
+deadlock,McGinnis,Yamato,54.04,3.19,40920
+deadlock,McGinnis,Silver,54.18,3.33,65934
+deadlock,McGinnis,Viscous,54.67,3.81,25412
+deadlock,McGinnis,Shiv,54.94,4.09,95731
+deadlock,McGinnis,Holliday,54.97,4.12,28555
+deadlock,McGinnis,Paradox,55.1,4.24,37295
+deadlock,McGinnis,The Doorman,55.34,4.49,29842
+deadlock,McGinnis,Venator,55.77,4.91,74088
+deadlock,McGinnis,Sinclair,56.11,5.26,23395
+deadlock,McGinnis,Mina,57.15,6.29,51256
+deadlock,McGinnis,Pocket,57.16,6.31,26807
+deadlock,McGinnis,Mirage,57.53,6.67,27521
+deadlock,Paradox,Graves,39.34,-7.23,150227
+deadlock,Paradox,Paige,40.27,-6.3,88845
+deadlock,Paradox,Rat King,40.34,-6.23,123028
+deadlock,Paradox,Seven,40.46,-6.11,102670
+deadlock,Paradox,Lady Geist,42.14,-4.43,74558
+deadlock,Paradox,Victor,42.38,-4.19,71330
+deadlock,Paradox,Baba,42.7,-3.87,28156
+deadlock,Paradox,Haze,42.95,-3.62,166228
+deadlock,Paradox,Dynamo,43.72,-2.85,63258
+deadlock,Paradox,Kelvin,44.31,-2.26,40606
+deadlock,Paradox,Deadman Danny,44.49,-2.07,71278
+deadlock,Paradox,Warden,44.68,-1.89,90791
+deadlock,Paradox,Lash,44.72,-1.85,155411
+deadlock,Paradox,Drifter,44.75,-1.82,121536
+deadlock,Paradox,McGinnis,44.9,-1.66,37295
+deadlock,Paradox,Abrams,44.98,-1.59,120259
+deadlock,Paradox,Nurse Harrow,45.16,-1.41,78582
+deadlock,Paradox,Ivy,45.33,-1.24,51512
+deadlock,Paradox,Apollo,46.08,-0.49,97559
+deadlock,Paradox,Violet,46.81,0.24,70164
+deadlock,Paradox,Billy,47.08,0.51,124451
+deadlock,Paradox,Calico,47.09,0.53,65014
+deadlock,Paradox,Infernus,47.18,0.61,102141
+deadlock,Paradox,Celeste,47.83,1.26,117265
+deadlock,Paradox,Vyper,47.88,1.31,39643
+deadlock,Paradox,Mo & Krill,47.99,1.43,63145
+deadlock,Paradox,Solomon,48.3,1.73,44113
+deadlock,Paradox,Silver,48.41,1.84,107638
+deadlock,Paradox,Yamato,48.44,1.87,96112
+deadlock,Paradox,Bebop,48.66,2.09,205776
+deadlock,Paradox,Rem,49.05,2.49,120452
+deadlock,Paradox,Vindicta,49.06,2.49,137475
+deadlock,Paradox,Grey Talon,49.22,2.65,79254
+deadlock,Paradox,Wraith,49.58,3.01,61173
+deadlock,Paradox,Holliday,49.58,3.01,112384
+deadlock,Paradox,Shiv,50.09,3.53,117959
+deadlock,Paradox,Viscous,50.51,3.94,52563
+deadlock,Paradox,The Doorman,50.54,3.97,78550
+deadlock,Paradox,Venator,50.68,4.11,151895
+deadlock,Paradox,Sinclair,50.76,4.19,42841
+deadlock,Paradox,Mina,51.94,5.37,142512
+deadlock,Paradox,Mirage,52.33,5.76,34930
+deadlock,Paradox,Pocket,52.35,5.78,89716
+deadlock,Dynamo,Seven,45.21,-7.08,144178
+deadlock,Dynamo,Graves,45.56,-6.73,125177
+deadlock,Dynamo,Paige,46.08,-6.21,158407
+deadlock,Dynamo,Rat King,46.99,-5.31,120264
+deadlock,Dynamo,Victor,48.04,-4.25,116392
+deadlock,Dynamo,Haze,48.18,-4.11,125391
+deadlock,Dynamo,Lady Geist,48.34,-3.96,110412
+deadlock,Dynamo,Baba,48.83,-3.46,30281
+deadlock,Dynamo,Kelvin,50.25,-2.04,35352
+deadlock,Dynamo,McGinnis,50.37,-1.92,72572
+deadlock,Dynamo,Ivy,50.46,-1.83,90904
+deadlock,Dynamo,Nurse Harrow,50.58,-1.72,84260
+deadlock,Dynamo,Abrams,50.98,-1.32,123711
+deadlock,Dynamo,Lash,51.12,-1.17,99633
+deadlock,Dynamo,Warden,51.51,-0.78,59694
+deadlock,Dynamo,Deadman Danny,51.53,-0.77,57285
+deadlock,Dynamo,Drifter,51.97,-0.32,172680
+deadlock,Dynamo,Vindicta,52.0,-0.29,64822
+deadlock,Dynamo,Infernus,52.76,0.47,153037
+deadlock,Dynamo,Solomon,53.12,0.83,45935
+deadlock,Dynamo,Billy,53.2,0.9,153027
+deadlock,Dynamo,Calico,53.52,1.22,56989
+deadlock,Dynamo,Mo & Krill,53.54,1.24,46499
+deadlock,Dynamo,Celeste,53.54,1.25,101793
+deadlock,Dynamo,Apollo,53.78,1.49,79070
+deadlock,Dynamo,Violet,54.16,1.87,67459
+deadlock,Dynamo,Grey Talon,54.35,2.06,45123
+deadlock,Dynamo,Wraith,54.44,2.14,94670
+deadlock,Dynamo,Bebop,55.25,2.96,110670
+deadlock,Dynamo,Shiv,55.31,3.02,171264
+deadlock,Dynamo,Yamato,55.35,3.05,63055
+deadlock,Dynamo,Rem,55.59,3.29,137368
+deadlock,Dynamo,Vyper,55.62,3.32,66500
+deadlock,Dynamo,Sinclair,55.63,3.33,51624
+deadlock,Dynamo,Holliday,56.02,3.73,43247
+deadlock,Dynamo,Silver,56.15,3.86,109733
+deadlock,Dynamo,Viscous,56.16,3.87,48932
+deadlock,Dynamo,Paradox,56.28,3.99,63258
+deadlock,Dynamo,Mirage,57.09,4.8,53727
+deadlock,Dynamo,The Doorman,57.39,5.1,64458
+deadlock,Dynamo,Venator,57.41,5.11,143091
+deadlock,Dynamo,Mina,57.45,5.16,86271
+deadlock,Dynamo,Pocket,58.5,6.21,46917
+deadlock,Kelvin,Seven,44.39,-7.27,51888
+deadlock,Kelvin,Graves,44.6,-7.06,55565
+deadlock,Kelvin,Haze,45.19,-6.47,63615
+deadlock,Kelvin,Paige,45.42,-6.23,46780
+deadlock,Kelvin,Rat King,46.34,-5.32,52746
+deadlock,Kelvin,Baba,48.32,-3.34,12535
+deadlock,Kelvin,Warden,48.44,-3.21,31973
+deadlock,Kelvin,Lady Geist,48.99,-2.67,41996
+deadlock,Kelvin,Nurse Harrow,49.56,-2.09,33875
+deadlock,Kelvin,McGinnis,49.67,-1.99,23651
+deadlock,Kelvin,Victor,49.71,-1.95,40579
+deadlock,Kelvin,Dynamo,49.75,-1.91,35352
+deadlock,Kelvin,Abrams,50.09,-1.57,52100
+deadlock,Kelvin,Drifter,50.55,-1.11,58258
+deadlock,Kelvin,Ivy,50.74,-0.92,30230
+deadlock,Kelvin,Lash,51.03,-0.63,52350
+deadlock,Kelvin,Infernus,51.24,-0.41,55554
+deadlock,Kelvin,Deadman Danny,51.59,-0.07,27157
+deadlock,Kelvin,Apollo,51.65,-0.01,35940
+deadlock,Kelvin,Vindicta,52.54,0.88,43870
+deadlock,Kelvin,Billy,52.57,0.92,56894
+deadlock,Kelvin,Celeste,52.76,1.1,43934
+deadlock,Kelvin,Violet,52.79,1.13,27793
+deadlock,Kelvin,Bebop,53.12,1.46,63149
+deadlock,Kelvin,Silver,53.27,1.61,44548
+deadlock,Kelvin,Calico,53.32,1.66,26276
+deadlock,Kelvin,Shiv,53.61,1.95,64370
+deadlock,Kelvin,Mo & Krill,53.62,1.96,22222
+deadlock,Kelvin,Wraith,53.64,1.99,37410
+deadlock,Kelvin,Vyper,53.68,2.02,23795
+deadlock,Kelvin,Holliday,54.39,2.73,31151
+deadlock,Kelvin,Yamato,54.48,2.82,35323
+deadlock,Kelvin,Rem,54.61,2.95,51555
+deadlock,Kelvin,Solomon,54.96,3.3,18448
+deadlock,Kelvin,Grey Talon,54.98,3.32,27232
+deadlock,Kelvin,Viscous,55.32,3.66,21747
+deadlock,Kelvin,Paradox,55.69,4.03,40606
+deadlock,Kelvin,Venator,55.93,4.27,58289
+deadlock,Kelvin,Sinclair,56.31,4.65,20347
+deadlock,Kelvin,Mirage,56.35,4.69,18258
+deadlock,Kelvin,The Doorman,56.73,5.07,30703
+deadlock,Kelvin,Pocket,57.75,6.09,31284
+deadlock,Kelvin,Mina,58.46,6.81,48561
+deadlock,Haze,Graves,48.19,-6.4,227872
+deadlock,Haze,Paige,48.49,-6.09,146410
+deadlock,Haze,Seven,49.09,-5.5,230432
+deadlock,Haze,Rat King,50.01,-4.57,158441
+deadlock,Haze,Baba,50.92,-3.66,41891
+deadlock,Haze,Victor,51.08,-3.5,151210
+deadlock,Haze,Lady Geist,51.57,-3.02,164512
+deadlock,Haze,Deadman Danny,51.71,-2.87,99169
+deadlock,Haze,Dynamo,51.82,-2.76,125391
+deadlock,Haze,Abrams,52.07,-2.51,165606
+deadlock,Haze,Drifter,52.15,-2.43,249438
+deadlock,Haze,Lash,52.23,-2.35,227959
+deadlock,Haze,McGinnis,53.08,-1.5,75155
+deadlock,Haze,Warden,53.18,-1.4,152196
+deadlock,Haze,Ivy,53.44,-1.14,96539
+deadlock,Haze,Nurse Harrow,53.6,-0.98,107068
+deadlock,Haze,Calico,54.13,-0.46,105649
+deadlock,Haze,Violet,54.78,0.2,103116
+deadlock,Haze,Kelvin,54.81,0.23,63615
+deadlock,Haze,Billy,54.93,0.35,198483
+deadlock,Haze,Vindicta,55.14,0.55,181954
+deadlock,Haze,Vyper,55.19,0.61,90535
+deadlock,Haze,Apollo,55.34,0.76,128448
+deadlock,Haze,Infernus,55.4,0.82,198746
+deadlock,Haze,Solomon,55.62,1.04,66860
+deadlock,Haze,Mo & Krill,56.13,1.54,75567
+deadlock,Haze,Holliday,56.17,1.59,114160
+deadlock,Haze,Celeste,56.33,1.75,169806
+deadlock,Haze,Bebop,56.41,1.83,253316
+deadlock,Haze,Silver,56.44,1.86,172028
+deadlock,Haze,Yamato,56.47,1.89,134857
+deadlock,Haze,Wraith,56.85,2.27,139579
+deadlock,Haze,Grey Talon,56.88,2.3,107329
+deadlock,Haze,Paradox,57.05,2.47,166228
+deadlock,Haze,Venator,57.66,3.07,263415
+deadlock,Haze,Rem,57.92,3.34,167930
+deadlock,Haze,The Doorman,58.03,3.45,111749
+deadlock,Haze,Viscous,58.51,3.93,74482
+deadlock,Haze,Mina,58.91,4.33,213702
+deadlock,Haze,Pocket,59.12,4.53,113669
+deadlock,Haze,Sinclair,59.31,4.73,67635
+deadlock,Haze,Shiv,59.6,5.02,180032
+deadlock,Haze,Mirage,60.02,5.44,71860
+deadlock,Holliday,Graves,40.29,-7.11,118406
+deadlock,Holliday,Rat King,41.38,-6.02,93370
+deadlock,Holliday,Seven,41.61,-5.78,79716
+deadlock,Holliday,Paige,41.65,-5.74,60523
+deadlock,Holliday,Baba,43.1,-4.29,19585
+deadlock,Holliday,Victor,43.25,-4.14,49713
+deadlock,Holliday,Lady Geist,43.61,-3.78,51808
+deadlock,Holliday,Haze,43.83,-3.56,114160
+deadlock,Holliday,Dynamo,43.98,-3.41,43247
+deadlock,Holliday,Lash,44.98,-2.41,121871
+deadlock,Holliday,McGinnis,45.03,-2.37,28555
+deadlock,Holliday,Deadman Danny,45.29,-2.1,52493
+deadlock,Holliday,Warden,45.49,-1.91,65840
+deadlock,Holliday,Kelvin,45.61,-1.78,31151
+deadlock,Holliday,Abrams,45.86,-1.53,87446
+deadlock,Holliday,Nurse Harrow,45.89,-1.5,58782
+deadlock,Holliday,Drifter,46.17,-1.23,98725
+deadlock,Holliday,Ivy,46.69,-0.7,38936
+deadlock,Holliday,Billy,47.28,-0.12,86728
+deadlock,Holliday,Apollo,47.87,0.48,73983
+deadlock,Holliday,Violet,48.15,0.75,50052
+deadlock,Holliday,Vindicta,48.22,0.83,100125
+deadlock,Holliday,Celeste,48.31,0.92,88315
+deadlock,Holliday,Mo & Krill,48.41,1.02,45859
+deadlock,Holliday,Calico,48.56,1.17,52631
+deadlock,Holliday,Infernus,48.64,1.25,71925
+deadlock,Holliday,Solomon,48.72,1.33,32164
+deadlock,Holliday,Bebop,49.04,1.65,158992
+deadlock,Holliday,Yamato,49.32,1.93,70788
+deadlock,Holliday,Silver,49.38,1.98,81591
+deadlock,Holliday,Grey Talon,49.56,2.17,58136
+deadlock,Holliday,Rem,50.01,2.62,88852
+deadlock,Holliday,Vyper,50.01,2.62,31609
+deadlock,Holliday,Wraith,50.28,2.89,46853
+deadlock,Holliday,Paradox,50.42,3.03,112384
+deadlock,Holliday,Shiv,50.94,3.55,87354
+deadlock,Holliday,Viscous,51.01,3.62,41107
+deadlock,Holliday,The Doorman,51.18,3.79,60619
+deadlock,Holliday,Venator,51.23,3.84,109249
+deadlock,Holliday,Sinclair,51.52,4.13,32740
+deadlock,Holliday,Mirage,52.71,5.31,26917
+deadlock,Holliday,Mina,52.73,5.34,103995
+deadlock,Holliday,Pocket,52.83,5.43,71524
+deadlock,Bebop,Paige,41.74,-6.54,144699
+deadlock,Bebop,Seven,42.22,-6.06,179905
+deadlock,Bebop,Graves,42.46,-5.82,229070
+deadlock,Bebop,Rat King,42.59,-5.69,195833
+deadlock,Bebop,Haze,43.59,-4.69,253316
+deadlock,Bebop,Baba,44.21,-4.08,39966
+deadlock,Bebop,Lady Geist,44.69,-3.6,137317
+deadlock,Bebop,Dynamo,44.75,-3.53,110670
+deadlock,Bebop,Victor,45.91,-2.37,118321
+deadlock,Bebop,Ivy,45.96,-2.32,89291
+deadlock,Bebop,Warden,46.47,-1.81,130638
+deadlock,Bebop,Lash,46.57,-1.71,245940
+deadlock,Bebop,Drifter,46.86,-1.42,198902
+deadlock,Bebop,Kelvin,46.88,-1.4,63149
+deadlock,Bebop,Abrams,46.93,-1.35,200358
+deadlock,Bebop,Deadman Danny,46.96,-1.32,100838
+deadlock,Bebop,McGinnis,47.05,-1.23,59561
+deadlock,Bebop,Nurse Harrow,47.78,-0.5,113827
+deadlock,Bebop,Apollo,48.53,0.25,145290
+deadlock,Bebop,Infernus,48.55,0.27,161516
+deadlock,Bebop,Calico,48.82,0.54,106359
+deadlock,Bebop,Solomon,49.08,0.8,64199
+deadlock,Bebop,Vindicta,49.24,0.96,174567
+deadlock,Bebop,Billy,49.6,1.32,200165
+deadlock,Bebop,Violet,49.63,1.35,97097
+deadlock,Bebop,Celeste,49.69,1.41,171801
+deadlock,Bebop,Mo & Krill,50.38,2.1,98010
+deadlock,Bebop,Grey Talon,50.41,2.13,118123
+deadlock,Bebop,Vyper,50.6,2.32,62755
+deadlock,Bebop,Silver,50.7,2.42,169201
+deadlock,Bebop,Shiv,50.92,2.64,221926
+deadlock,Bebop,Viscous,50.93,2.65,77917
+deadlock,Bebop,Holliday,50.96,2.68,158992
+deadlock,Bebop,Yamato,51.05,2.77,150667
+deadlock,Bebop,Wraith,51.05,2.77,103344
+deadlock,Bebop,Paradox,51.34,3.06,205776
+deadlock,Bebop,Sinclair,51.48,3.2,77634
+deadlock,Bebop,Rem,51.69,3.41,175403
+deadlock,Bebop,Venator,52.5,4.22,219636
+deadlock,Bebop,The Doorman,52.69,4.41,122387
+deadlock,Bebop,Pocket,53.18,4.9,106553
+deadlock,Bebop,Mirage,53.38,5.1,58674
+deadlock,Bebop,Mina,53.52,5.24,205167
+deadlock,Calico,Graves,42.19,-7.11,95930
+deadlock,Calico,Paige,43.06,-6.25,71925
+deadlock,Calico,Seven,43.65,-5.66,85160
+deadlock,Calico,Rat King,44.77,-4.53,91233
+deadlock,Calico,Haze,45.87,-3.43,105649
+deadlock,Calico,Baba,45.88,-3.42,18014
+deadlock,Calico,Victor,46.05,-3.26,64330
+deadlock,Calico,Lady Geist,46.36,-2.95,72654
+deadlock,Calico,Dynamo,46.48,-2.82,56989
+deadlock,Calico,Deadman Danny,46.66,-2.65,44582
+deadlock,Calico,Kelvin,46.68,-2.62,26276
+deadlock,Calico,Lash,47.42,-1.88,85282
+deadlock,Calico,Warden,47.73,-1.58,54445
+deadlock,Calico,Ivy,47.75,-1.55,45765
+deadlock,Calico,Drifter,47.79,-1.52,124822
+deadlock,Calico,Abrams,47.8,-1.5,78301
+deadlock,Calico,Nurse Harrow,47.99,-1.32,54792
+deadlock,Calico,McGinnis,48.29,-1.02,33922
+deadlock,Calico,Apollo,49.02,-0.29,62312
+deadlock,Calico,Vindicta,49.55,0.24,68089
+deadlock,Calico,Billy,49.56,0.26,80326
+deadlock,Calico,Violet,50.39,1.08,45462
+deadlock,Calico,Mo & Krill,50.48,1.18,35440
+deadlock,Calico,Celeste,50.7,1.39,74427
+deadlock,Calico,Silver,50.86,1.55,76668
+deadlock,Calico,Infernus,51.12,1.81,80306
+deadlock,Calico,Bebop,51.18,1.87,106359
+deadlock,Calico,Solomon,51.24,1.94,28535
+deadlock,Calico,Yamato,51.35,2.05,66155
+deadlock,Calico,Holliday,51.44,2.13,52631
+deadlock,Calico,Vyper,51.8,2.49,38407
+deadlock,Calico,Grey Talon,51.82,2.51,44925
+deadlock,Calico,Shiv,52.44,3.13,125429
+deadlock,Calico,Rem,52.47,3.16,81646
+deadlock,Calico,Wraith,52.77,3.46,55054
+deadlock,Calico,Paradox,52.91,3.6,65014
+deadlock,Calico,Viscous,52.96,3.65,35329
+deadlock,Calico,Sinclair,53.08,3.78,33590
+deadlock,Calico,Venator,53.3,4.0,94504
+deadlock,Calico,The Doorman,53.57,4.27,46563
+deadlock,Calico,Pocket,54.4,5.09,38581
+deadlock,Calico,Mina,54.7,5.39,86039
+deadlock,Calico,Mirage,55.92,6.62,29894
+deadlock,Grey Talon,Graves,41.22,-6.77,94607
+deadlock,Grey Talon,Paige,41.25,-6.74,58909
+deadlock,Grey Talon,Seven,42.44,-5.55,76043
+deadlock,Grey Talon,Rat King,42.58,-5.4,81530
+deadlock,Grey Talon,Haze,43.12,-4.87,107329
+deadlock,Grey Talon,Lady Geist,44.77,-3.22,58552
+deadlock,Grey Talon,Victor,44.78,-3.21,54688
+deadlock,Grey Talon,Kelvin,45.02,-2.97,27232
+deadlock,Grey Talon,Dynamo,45.65,-2.34,45123
+deadlock,Grey Talon,Baba,45.72,-2.26,17424
+deadlock,Grey Talon,Abrams,46.02,-1.96,70900
+deadlock,Grey Talon,Lash,46.03,-1.95,93713
+deadlock,Grey Talon,Drifter,46.13,-1.86,103951
+deadlock,Grey Talon,Warden,46.28,-1.71,54533
+deadlock,Grey Talon,Ivy,46.44,-1.55,38001
+deadlock,Grey Talon,McGinnis,46.48,-1.5,30481
+deadlock,Grey Talon,Nurse Harrow,47.21,-0.78,48927
+deadlock,Grey Talon,Deadman Danny,47.64,-0.35,42782
+deadlock,Grey Talon,Calico,48.18,0.19,44925
+deadlock,Grey Talon,Apollo,48.39,0.4,59426
+deadlock,Grey Talon,Violet,48.42,0.43,42630
+deadlock,Grey Talon,Billy,48.65,0.66,67681
+deadlock,Grey Talon,Infernus,48.92,0.93,74203
+deadlock,Grey Talon,Vindicta,49.42,1.43,78134
+deadlock,Grey Talon,Bebop,49.59,1.6,118123
+deadlock,Grey Talon,Yamato,49.74,1.75,62637
+deadlock,Grey Talon,Mo & Krill,49.93,1.95,34027
+deadlock,Grey Talon,Vyper,49.96,1.97,34543
+deadlock,Grey Talon,Celeste,49.97,1.99,72920
+deadlock,Grey Talon,Solomon,50.17,2.19,27757
+deadlock,Grey Talon,Silver,50.38,2.39,67439
+deadlock,Grey Talon,Holliday,50.44,2.45,58136
+deadlock,Grey Talon,Wraith,50.54,2.55,48039
+deadlock,Grey Talon,Rem,50.57,2.59,76710
+deadlock,Grey Talon,Paradox,50.78,2.8,79254
+deadlock,Grey Talon,Shiv,51.08,3.1,89464
+deadlock,Grey Talon,Viscous,51.52,3.54,34171
+deadlock,Grey Talon,Venator,51.89,3.9,93190
+deadlock,Grey Talon,The Doorman,52.02,4.03,48533
+deadlock,Grey Talon,Sinclair,52.15,4.17,31220
+deadlock,Grey Talon,Mirage,52.58,4.59,27103
+deadlock,Grey Talon,Mina,53.33,5.34,86653
+deadlock,Grey Talon,Pocket,54.36,6.37,53315
+deadlock,Mo & Krill,Seven,41.59,-6.98,68726
+deadlock,Mo & Krill,Paige,42.49,-6.08,55115
+deadlock,Mo & Krill,Graves,43.07,-5.5,81318
+deadlock,Mo & Krill,Baba,43.7,-4.87,15066
+deadlock,Mo & Krill,Haze,43.87,-4.7,75567
+deadlock,Mo & Krill,Rat King,44.1,-4.47,69436
+deadlock,Mo & Krill,Lady Geist,45.09,-3.48,46776
+deadlock,Mo & Krill,Victor,46.0,-2.57,51395
+deadlock,Mo & Krill,Kelvin,46.38,-2.19,22222
+deadlock,Mo & Krill,Lash,46.41,-2.16,81115
+deadlock,Mo & Krill,Dynamo,46.46,-2.11,46499
+deadlock,Mo & Krill,Deadman Danny,46.49,-2.08,31628
+deadlock,Mo & Krill,Nurse Harrow,46.74,-1.83,36548
+deadlock,Mo & Krill,Warden,47.37,-1.2,45079
+deadlock,Mo & Krill,Abrams,47.38,-1.19,68749
+deadlock,Mo & Krill,Ivy,47.46,-1.11,35697
+deadlock,Mo & Krill,Drifter,47.77,-0.8,66805
+deadlock,Mo & Krill,Vindicta,47.8,-0.77,45501
+deadlock,Mo & Krill,Infernus,48.04,-0.53,67692
+deadlock,Mo & Krill,McGinnis,48.16,-0.41,23047
+deadlock,Mo & Krill,Violet,49.12,0.55,32589
+deadlock,Mo & Krill,Billy,49.43,0.86,75257
+deadlock,Mo & Krill,Calico,49.52,0.95,35440
+deadlock,Mo & Krill,Bebop,49.62,1.05,98010
+deadlock,Mo & Krill,Celeste,49.74,1.17,60128
+deadlock,Mo & Krill,Solomon,49.98,1.4,22919
+deadlock,Mo & Krill,Grey Talon,50.07,1.49,34027
+deadlock,Mo & Krill,Apollo,50.15,1.58,48773
+deadlock,Mo & Krill,Shiv,50.39,1.82,87317
+deadlock,Mo & Krill,Silver,50.92,2.35,60278
+deadlock,Mo & Krill,Wraith,51.01,2.44,43789
+deadlock,Mo & Krill,Vyper,51.11,2.54,25778
+deadlock,Mo & Krill,Holliday,51.59,3.01,45859
+deadlock,Mo & Krill,Yamato,51.67,3.1,47233
+deadlock,Mo & Krill,Viscous,51.74,3.17,27559
+deadlock,Mo & Krill,Rem,52.0,3.43,56757
+deadlock,Mo & Krill,Paradox,52.01,3.44,63145
+deadlock,Mo & Krill,Venator,52.31,3.74,79776
+deadlock,Mo & Krill,The Doorman,53.65,5.08,40492
+deadlock,Mo & Krill,Mirage,53.94,5.37,23593
+deadlock,Mo & Krill,Sinclair,54.07,5.5,23620
+deadlock,Mo & Krill,Mina,54.73,6.16,57967
+deadlock,Mo & Krill,Pocket,55.51,6.94,34200
+deadlock,Shiv,Graves,39.04,-7.71,191889
+deadlock,Shiv,Paige,39.75,-7.01,157111
+deadlock,Shiv,Seven,39.95,-6.8,183138
+deadlock,Shiv,Haze,40.4,-6.35,180032
+deadlock,Shiv,Rat King,42.62,-4.13,232169
+deadlock,Shiv,Baba,43.79,-2.97,46409
+deadlock,Shiv,Lady Geist,44.42,-2.34,178160
+deadlock,Shiv,Lash,44.68,-2.07,182380
+deadlock,Shiv,Dynamo,44.68,-2.07,171264
+deadlock,Shiv,Victor,44.98,-1.77,173949
+deadlock,Shiv,McGinnis,45.06,-1.7,95731
+deadlock,Shiv,Deadman Danny,45.08,-1.67,98337
+deadlock,Shiv,Warden,45.28,-1.47,120541
+deadlock,Shiv,Ivy,45.66,-1.09,115949
+deadlock,Shiv,Drifter,45.68,-1.08,305648
+deadlock,Shiv,Nurse Harrow,45.93,-0.83,120725
+deadlock,Shiv,Kelvin,46.39,-0.36,64370
+deadlock,Shiv,Abrams,46.47,-0.28,211035
+deadlock,Shiv,Vindicta,47.22,0.47,128239
+deadlock,Shiv,Infernus,47.55,0.79,207789
+deadlock,Shiv,Calico,47.56,0.81,125429
+deadlock,Shiv,Apollo,47.83,1.07,140818
+deadlock,Shiv,Violet,48.06,1.3,103082
+deadlock,Shiv,Solomon,48.3,1.55,65217
+deadlock,Shiv,Celeste,48.45,1.69,170662
+deadlock,Shiv,Billy,48.61,1.85,228870
+deadlock,Shiv,Wraith,48.67,1.91,119292
+deadlock,Shiv,Vyper,48.75,1.99,88494
+deadlock,Shiv,Grey Talon,48.92,2.16,89464
+deadlock,Shiv,Holliday,49.06,2.31,87354
+deadlock,Shiv,Bebop,49.08,2.32,221926
+deadlock,Shiv,Yamato,49.48,2.73,144779
+deadlock,Shiv,Silver,49.51,2.76,186857
+deadlock,Shiv,Mo & Krill,49.61,2.85,87317
+deadlock,Shiv,Paradox,49.91,3.15,117959
+deadlock,Shiv,Rem,50.04,3.29,169787
+deadlock,Shiv,Viscous,50.7,3.95,82278
+deadlock,Shiv,The Doorman,50.77,4.01,90815
+deadlock,Shiv,Sinclair,51.13,4.38,68250
+deadlock,Shiv,Venator,51.21,4.45,211300
+deadlock,Shiv,Mina,52.06,5.3,173257
+deadlock,Shiv,Mirage,52.19,5.43,81138
+deadlock,Shiv,Pocket,52.58,5.83,94207
+deadlock,Victor,Graves,46.2,-6.78,129567
+deadlock,Victor,Paige,46.61,-6.37,111265
+deadlock,Victor,Seven,47.12,-5.86,148409
+deadlock,Victor,Rat King,48.2,-4.78,143540
+deadlock,Victor,Haze,48.92,-4.06,151210
+deadlock,Victor,Baba,49.8,-3.18,29133
+deadlock,Victor,Lady Geist,49.99,-3.0,114894
+deadlock,Victor,Kelvin,50.29,-2.69,40579
+deadlock,Victor,Warden,50.81,-2.17,70726
+deadlock,Victor,Drifter,50.83,-2.15,176588
+deadlock,Victor,Deadman Danny,51.1,-1.88,60179
+deadlock,Victor,Lash,51.11,-1.87,106253
+deadlock,Victor,Ivy,51.48,-1.5,76454
+deadlock,Victor,Nurse Harrow,51.55,-1.43,68107
+deadlock,Victor,Dynamo,51.96,-1.02,116392
+deadlock,Victor,Abrams,52.26,-0.72,119672
+deadlock,Victor,McGinnis,52.83,-0.15,63322
+deadlock,Victor,Infernus,53.05,0.07,134647
+deadlock,Victor,Apollo,53.3,0.32,84127
+deadlock,Victor,Vindicta,53.39,0.41,85619
+deadlock,Victor,Billy,53.7,0.72,151649
+deadlock,Victor,Calico,53.95,0.97,64330
+deadlock,Victor,Mo & Krill,54.0,1.02,51395
+deadlock,Victor,Bebop,54.09,1.11,118321
+deadlock,Victor,Violet,54.51,1.53,62476
+deadlock,Victor,Solomon,54.61,1.63,41908
+deadlock,Victor,Vyper,54.83,1.85,61086
+deadlock,Victor,Shiv,55.02,2.04,173949
+deadlock,Victor,Yamato,55.06,2.08,78011
+deadlock,Victor,Celeste,55.18,2.2,105768
+deadlock,Victor,Grey Talon,55.22,2.24,54688
+deadlock,Victor,Silver,55.54,2.56,116091
+deadlock,Victor,Wraith,55.65,2.67,92167
+deadlock,Victor,Sinclair,56.24,3.26,43122
+deadlock,Victor,Holliday,56.75,3.77,49713
+deadlock,Victor,Rem,56.95,3.97,106329
+deadlock,Victor,Viscous,56.99,4.01,51151
+deadlock,Victor,Venator,56.99,4.01,150701
+deadlock,Victor,The Doorman,57.44,4.46,63023
+deadlock,Victor,Paradox,57.62,4.64,71330
+deadlock,Victor,Mirage,58.64,5.65,47151
+deadlock,Victor,Mina,59.29,6.31,106323
+deadlock,Victor,Pocket,59.44,6.46,53897
