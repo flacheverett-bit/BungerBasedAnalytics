@@ -1,44 +1,44 @@
 game,hero,tier,perk,pro_share
-overwatch,Ana,minor,Local Anesthetic,7.0
-overwatch,Ana,minor,Speed Serum,93.0
-overwatch,Ana,major,Biotic Bounce,7.0
-overwatch,Ana,major,Headhunter,93.0
-overwatch,Anran,minor,Smoulder,45.0
-overwatch,Anran,minor,Heat Shield,55.0
-overwatch,Anran,major,Short Fuse,75.0
-overwatch,Anran,major,Hungering Blaze,25.0
-overwatch,Ashe,minor,Remote Detonator,92.0
-overwatch,Ashe,minor,Double-Barreled,8.0
-overwatch,Ashe,major,Viper's Sting,95.0
-overwatch,Ashe,major,Airburst,5.0
+overwatch,Ana,minor,Local Anesthetic,
+overwatch,Ana,minor,Speed Serum,
+overwatch,Ana,major,Biotic Bounce,
+overwatch,Ana,major,Headhunter,
+overwatch,Anran,minor,Smoulder,
+overwatch,Anran,minor,Heat Shield,
+overwatch,Anran,major,Short Fuse,
+overwatch,Anran,major,Hungering Blaze,
+overwatch,Ashe,minor,Remote Detonator,
+overwatch,Ashe,minor,Double-Barreled,
+overwatch,Ashe,major,Viper's Sting,
+overwatch,Ashe,major,Airburst,
 overwatch,Baptiste,minor,Expanded Field,
 overwatch,Baptiste,minor,Assault Burst,
 overwatch,Baptiste,major,Automated Healing,
 overwatch,Baptiste,major,Rocket Boots,
-overwatch,Bastion,minor,Smart Bomb,1.0
-overwatch,Bastion,minor,Configuration Reload,99.0
-overwatch,Bastion,major,Lindholm Explosives,21.0
-overwatch,Bastion,major,Self-Repair,79.0
-overwatch,Brigitte,minor,Combat Medic,96.0
-overwatch,Brigitte,minor,Morale Boost,4.0
-overwatch,Brigitte,major,Inspiring Strike,100.0
-overwatch,Brigitte,major,Whiplash,0.0
-overwatch,Cassidy,minor,Bang Bang,50.0
-overwatch,Cassidy,minor,Giddy Up,50.0
-overwatch,Cassidy,major,Rollin' Round-Up,9.0
-overwatch,Cassidy,major,Silver Bullet,91.0
-overwatch,D.Mon,minor,Beast Within,99.0
-overwatch,D.Mon,minor,MEKA Mobility,1.0
-overwatch,D.Mon,major,Overstrike,95.0
-overwatch,D.Mon,major,Focused Fusion,5.0
-overwatch,D.Va,minor,Bunny Power,4.0
-overwatch,D.Va,minor,Extended Boosters,96.0
-overwatch,D.Va,major,Shield System,43.0
-overwatch,D.Va,major,Precision Fusion,57.0
-overwatch,Doctrine,minor,Saving Grace,29.0
-overwatch,Doctrine,minor,Sanguine Siphon,71.0
-overwatch,Doctrine,major,Transfusion,97.0
-overwatch,Doctrine,major,Cost of Life,3.0
+overwatch,Bastion,minor,Smart Bomb,
+overwatch,Bastion,minor,Configuration Reload,
+overwatch,Bastion,major,Lindholm Explosives,
+overwatch,Bastion,major,Self-Repair,
+overwatch,Brigitte,minor,Combat Medic,
+overwatch,Brigitte,minor,Morale Boost,
+overwatch,Brigitte,major,Inspiring Strike,
+overwatch,Brigitte,major,Whiplash,
+overwatch,Cassidy,minor,Bang Bang,
+overwatch,Cassidy,minor,Giddy Up,
+overwatch,Cassidy,major,Rollin' Round-Up,
+overwatch,Cassidy,major,Silver Bullet,
+overwatch,D.Mon,minor,Beast Within,
+overwatch,D.Mon,minor,MEKA Mobility,
+overwatch,D.Mon,major,Overstrike,
+overwatch,D.Mon,major,Focused Fusion,
+overwatch,D.Va,minor,Bunny Power,
+overwatch,D.Va,minor,Extended Boosters,
+overwatch,D.Va,major,Shield System,
+overwatch,D.Va,major,Precision Fusion,
+overwatch,Doctrine,minor,Saving Grace,
+overwatch,Doctrine,minor,Sanguine Siphon,
+overwatch,Doctrine,major,Transfusion,
+overwatch,Doctrine,major,Cost of Life,
 overwatch,Domina,minor,Efficient Design,
 overwatch,Domina,minor,Extended Power,
 overwatch,Domina,major,Disruptive Detonation,
@@ -47,30 +47,30 @@ overwatch,Doomfist,minor,One-Two,
 overwatch,Doomfist,minor,Survival of the Fittest,
 overwatch,Doomfist,major,Aftershock,
 overwatch,Doomfist,major,Power Matrix,
-overwatch,Echo,minor,Aerial Munitions,3.0
-overwatch,Echo,minor,Partial Scan,97.0
-overwatch,Echo,major,Full Salvo,93.0
-overwatch,Echo,major,Focused Rush,7.0
-overwatch,Emre,minor,Suppressive Security,33.0
-overwatch,Emre,minor,Enhanced Agility,67.0
-overwatch,Emre,major,Heat Sink,94.0
-overwatch,Emre,major,Cyber Adhesion,6.0
-overwatch,Freja,minor,Relentless Barrage,58.0
-overwatch,Freja,minor,Momentum Boost,42.0
-overwatch,Freja,major,Aerial Recovery,81.0
-overwatch,Freja,major,Rising Winds,19.0
-overwatch,Genji,minor,Swift Cuts,20.0
-overwatch,Genji,minor,Dragon's Thirst,80.0
-overwatch,Genji,major,Blade Twisting,87.0
-overwatch,Genji,major,Meditation,13.0
-overwatch,Hanzo,minor,Sonic Disruption,56.0
-overwatch,Hanzo,minor,Dragon Fury,44.0
+overwatch,Echo,minor,Aerial Munitions,
+overwatch,Echo,minor,Partial Scan,
+overwatch,Echo,major,Full Salvo,
+overwatch,Echo,major,Focused Rush,
+overwatch,Emre,minor,Suppressive Security,
+overwatch,Emre,minor,Enhanced Agility,
+overwatch,Emre,major,Heat Sink,
+overwatch,Emre,major,Cyber Adhesion,
+overwatch,Freja,minor,Relentless Barrage,
+overwatch,Freja,minor,Momentum Boost,
+overwatch,Freja,major,Aerial Recovery,
+overwatch,Freja,major,Rising Winds,
+overwatch,Genji,minor,Swift Cuts,
+overwatch,Genji,minor,Dragon's Thirst,
+overwatch,Genji,major,Blade Twisting,
+overwatch,Genji,major,Meditation,
+overwatch,Hanzo,minor,Sonic Disruption,
+overwatch,Hanzo,minor,Dragon Fury,
 overwatch,Hanzo,major,Frost Arrow,
 overwatch,Hanzo,major,Scatter Arrows,
-overwatch,Hazard,minor,Reconstitution,5.0
-overwatch,Hazard,minor,Anarchic Zeal,95.0
-overwatch,Hazard,major,Deep Leap,94.0
-overwatch,Hazard,major,Explosive Impalements,6.0
+overwatch,Hazard,minor,Reconstitution,
+overwatch,Hazard,minor,Anarchic Zeal,
+overwatch,Hazard,major,Deep Leap,
+overwatch,Hazard,major,Explosive Impalements,
 overwatch,Hudson,minor,Storm Protection,
 overwatch,Hudson,minor,Wiretap,
 overwatch,Hudson,major,Static Recharge,
@@ -79,42 +79,42 @@ overwatch,Illari,minor,Rapid Construction,
 overwatch,Illari,minor,Summer Solstice,
 overwatch,Illari,major,Solar Flare,
 overwatch,Illari,major,Sunburn,
-overwatch,Jetpack Cat,minor,Ulterior Motive,37.0
-overwatch,Jetpack Cat,minor,Transport Shielding,63.0
-overwatch,Jetpack Cat,major,Purrfect Form,82.0
-overwatch,Jetpack Cat,major,Claws Out,18.0
-overwatch,Junker Queen,minor,Rampant Charge,94.0
-overwatch,Junker Queen,minor,Battle Shout,6.0
-overwatch,Junker Queen,major,Willy-Willy,4.0
-overwatch,Junker Queen,major,Savage Satiation,96.0
-overwatch,Junkrat,minor,Nitro Boost,85.0
-overwatch,Junkrat,minor,Bomb Voyage,15.0
+overwatch,Jetpack Cat,minor,Ulterior Motive,
+overwatch,Jetpack Cat,minor,Transport Shielding,
+overwatch,Jetpack Cat,major,Purrfect Form,
+overwatch,Jetpack Cat,major,Claws Out,
+overwatch,Junker Queen,minor,Rampant Charge,
+overwatch,Junker Queen,minor,Battle Shout,
+overwatch,Junker Queen,major,Willy-Willy,
+overwatch,Junker Queen,major,Savage Satiation,
+overwatch,Junkrat,minor,Nitro Boost,
+overwatch,Junkrat,minor,Bomb Voyage,
 overwatch,Junkrat,major,Mine Recycling,
 overwatch,Junkrat,major,Frag Cannon,
-overwatch,Juno,minor,Familiar Vitals,33.0
-overwatch,Juno,minor,Locked On,67.0
-overwatch,Juno,major,Lift Off,93.0
-overwatch,Juno,major,Faster Blaster,7.0
-overwatch,Kiriko,minor,Urgent Care,6.0
-overwatch,Kiriko,minor,Fortune Teller,94.0
-overwatch,Kiriko,major,Ready Step,2.0
-overwatch,Kiriko,major,Foxtrot,98.0
-overwatch,Lifeweaver,minor,Petal Protection,90.0
-overwatch,Lifeweaver,minor,Dashing Escape,10.0
+overwatch,Juno,minor,Familiar Vitals,
+overwatch,Juno,minor,Locked On,
+overwatch,Juno,major,Lift Off,
+overwatch,Juno,major,Faster Blaster,
+overwatch,Kiriko,minor,Urgent Care,
+overwatch,Kiriko,minor,Fortune Teller,
+overwatch,Kiriko,major,Ready Step,
+overwatch,Kiriko,major,Foxtrot,
+overwatch,Lifeweaver,minor,Petal Protection,
+overwatch,Lifeweaver,minor,Dashing Escape,
 overwatch,Lifeweaver,major,Sow the Seed,
 overwatch,Lifeweaver,major,Superbloom,
-overwatch,Lúcio,minor,Soundwave Rider,2.0
-overwatch,Lúcio,minor,Beat Drop,98.0
-overwatch,Lúcio,major,Noise Violation,97.0
-overwatch,Lúcio,major,Accelerando,3.0
-overwatch,Mauga,minor,Kinetic Bandolier,3.0
-overwatch,Mauga,minor,Pyromaniac,97.0
-overwatch,Mauga,major,Firewalker,85.0
-overwatch,Mauga,major,Combat Fuel,15.0
-overwatch,Mei,minor,Skating Rink,86.0
-overwatch,Mei,minor,Glacial Propulsion,14.0
-overwatch,Mei,major,Deep Freeze,67.0
-overwatch,Mei,major,Cryo-Storm,33.0
+overwatch,Lúcio,minor,Soundwave Rider,
+overwatch,Lúcio,minor,Beat Drop,
+overwatch,Lúcio,major,Noise Violation,
+overwatch,Lúcio,major,Accelerando,
+overwatch,Mauga,minor,Kinetic Bandolier,
+overwatch,Mauga,minor,Pyromaniac,
+overwatch,Mauga,major,Firewalker,
+overwatch,Mauga,major,Combat Fuel,
+overwatch,Mei,minor,Skating Rink,
+overwatch,Mei,minor,Glacial Propulsion,
+overwatch,Mei,major,Deep Freeze,
+overwatch,Mei,major,Cryo-Storm,
 overwatch,Mercy,minor,Angelic Resurrection,
 overwatch,Mercy,minor,Winged Reach,
 overwatch,Mercy,major,Chain Boost,
@@ -127,95 +127,95 @@ overwatch,Moira,minor,Destruction's Divide,
 overwatch,Moira,minor,Ethical Nourishment,
 overwatch,Moira,major,Reversal,
 overwatch,Moira,major,Phantom Step,
-overwatch,Orisa,minor,Defense Protocol,72.0
-overwatch,Orisa,minor,Mobile Fortification,28.0
-overwatch,Orisa,major,Heavy Javelin,90.0
-overwatch,Orisa,major,Protective Barrier,10.0
-overwatch,Pharah,minor,Concussive Force,100.0
-overwatch,Pharah,minor,Helix Shields,0.0
+overwatch,Orisa,minor,Defense Protocol,
+overwatch,Orisa,minor,Mobile Fortification,
+overwatch,Orisa,major,Heavy Javelin,
+overwatch,Orisa,major,Protective Barrier,
+overwatch,Pharah,minor,Concussive Force,
+overwatch,Pharah,minor,Helix Shields,
 overwatch,Pharah,major,Fuel Stores,
 overwatch,Pharah,major,Rocket Salvo,
-overwatch,Ramattra,minor,Relentless Form,78.0
-overwatch,Ramattra,minor,Prolonged Barrier,22.0
-overwatch,Ramattra,major,Void Surge,73.0
-overwatch,Ramattra,major,Nanite Repair,27.0
-overwatch,Reaper,minor,Soul Reaving,17.0
-overwatch,Reaper,minor,Lingering Wraith,83.0
-overwatch,Reaper,major,Shadow Blink,94.0
-overwatch,Reaper,major,Trigger Finger,6.0
-overwatch,Reinhardt,minor,Crusader's Fire,9.0
-overwatch,Reinhardt,minor,Crusader's Resolve,91.0
+overwatch,Ramattra,minor,Relentless Form,
+overwatch,Ramattra,minor,Prolonged Barrier,
+overwatch,Ramattra,major,Void Surge,
+overwatch,Ramattra,major,Nanite Repair,
+overwatch,Reaper,minor,Soul Reaving,
+overwatch,Reaper,minor,Lingering Wraith,
+overwatch,Reaper,major,Shadow Blink,
+overwatch,Reaper,major,Trigger Finger,
+overwatch,Reinhardt,minor,Crusader's Fire,
+overwatch,Reinhardt,minor,Crusader's Resolve,
 overwatch,Reinhardt,major,Shield Slam,
 overwatch,Reinhardt,major,Ignited Fury,
-overwatch,Roadhog,minor,Scrap Hook,0.0
-overwatch,Roadhog,minor,"Here, Piggy Piggy",100.0
+overwatch,Roadhog,minor,Scrap Hook,
+overwatch,Roadhog,minor,"Here, Piggy Piggy",
 overwatch,Roadhog,major,Hogdrogen Exposure,
 overwatch,Roadhog,major,Toxic Exhaust,
-overwatch,Shion,minor,Survival Instinct,1.0
-overwatch,Shion,minor,X Machina,99.0
-overwatch,Shion,major,Refuel,1.0
-overwatch,Shion,major,Faces of Death,99.0
-overwatch,Sierra,minor,Full Flight,73.0
-overwatch,Sierra,minor,Tight Grip,27.0
-overwatch,Sierra,major,Medi-Drone,0.0
-overwatch,Sierra,major,Locked In,100.0
-overwatch,Sigma,minor,Kinetic Cycle,3.0
-overwatch,Sigma,minor,Hyper Regeneration,97.0
-overwatch,Sigma,major,Hyper Strike,5.0
-overwatch,Sigma,major,Levitation,95.0
-overwatch,Sojourn,minor,Overcharged,95.0
-overwatch,Sojourn,minor,Deceleration Field,5.0
-overwatch,Sojourn,major,Friction Generators,2.0
-overwatch,Sojourn,major,Dual Thrusters,98.0
+overwatch,Shion,minor,Survival Instinct,
+overwatch,Shion,minor,X Machina,
+overwatch,Shion,major,Refuel,
+overwatch,Shion,major,Faces of Death,
+overwatch,Sierra,minor,Full Flight,
+overwatch,Sierra,minor,Tight Grip,
+overwatch,Sierra,major,Medi-Drone,
+overwatch,Sierra,major,Locked In,
+overwatch,Sigma,minor,Kinetic Cycle,
+overwatch,Sigma,minor,Hyper Regeneration,
+overwatch,Sigma,major,Hyper Strike,
+overwatch,Sigma,major,Levitation,
+overwatch,Sojourn,minor,Overcharged,
+overwatch,Sojourn,minor,Deceleration Field,
+overwatch,Sojourn,major,Friction Generators,
+overwatch,Sojourn,major,Dual Thrusters,
 overwatch,Soldier: 76,minor,Helix Propulsion,
 overwatch,Soldier: 76,minor,Tactical Salvo,
 overwatch,Soldier: 76,major,Full Stride,
 overwatch,Soldier: 76,major,Stim Pack,
-overwatch,Sombra,minor,Life Hack,98.0
-overwatch,Sombra,minor,CTRL ALT ESC,2.0
-overwatch,Sombra,major,Data Packet,9.0
-overwatch,Sombra,major,Cybersecurity,91.0
-overwatch,Symmetra,minor,Sentry Capacity,8.0
-overwatch,Symmetra,minor,Perfect Alignment,92.0
-overwatch,Symmetra,major,Hovering Barrier,0.0
-overwatch,Symmetra,major,Shield Battery,100.0
-overwatch,Torbjörn,minor,Hammer Time,96.0
-overwatch,Torbjörn,minor,Pre-Heated,4.0
-overwatch,Torbjörn,major,Anchor Bolts,6.0
-overwatch,Torbjörn,major,Overloaded Turret,94.0
-overwatch,Tracer,minor,Temporal Regen,1.0
-overwatch,Tracer,minor,Kinetic Reload,99.0
-overwatch,Tracer,major,Blink Packs,8.0
-overwatch,Tracer,major,Quantum Entanglement,92.0
-overwatch,Vendetta,minor,Extra Edge,48.0
-overwatch,Vendetta,minor,Raging Storm,52.0
-overwatch,Vendetta,major,Siphoning Strike,98.0
-overwatch,Vendetta,major,Relentless,2.0
-overwatch,Venture,minor,Deep Burrow,29.0
-overwatch,Venture,minor,Excavation Exhilaration,71.0
+overwatch,Sombra,minor,Life Hack,
+overwatch,Sombra,minor,CTRL ALT ESC,
+overwatch,Sombra,major,Data Packet,
+overwatch,Sombra,major,Cybersecurity,
+overwatch,Symmetra,minor,Sentry Capacity,
+overwatch,Symmetra,minor,Perfect Alignment,
+overwatch,Symmetra,major,Hovering Barrier,
+overwatch,Symmetra,major,Shield Battery,
+overwatch,Torbjörn,minor,Hammer Time,
+overwatch,Torbjörn,minor,Pre-Heated,
+overwatch,Torbjörn,major,Anchor Bolts,
+overwatch,Torbjörn,major,Overloaded Turret,
+overwatch,Tracer,minor,Temporal Regen,
+overwatch,Tracer,minor,Kinetic Reload,
+overwatch,Tracer,major,Blink Packs,
+overwatch,Tracer,major,Quantum Entanglement,
+overwatch,Vendetta,minor,Extra Edge,
+overwatch,Vendetta,minor,Raging Storm,
+overwatch,Vendetta,major,Siphoning Strike,
+overwatch,Vendetta,major,Relentless,
+overwatch,Venture,minor,Deep Burrow,
+overwatch,Venture,minor,Excavation Exhilaration,
 overwatch,Venture,major,SMART Extender,
 overwatch,Venture,major,Covered In Dirt,
-overwatch,Widowmaker,minor,Scoped Efficiency,60.0
-overwatch,Widowmaker,minor,Sniper's Instinct,40.0
-overwatch,Widowmaker,major,Seeker Mine,11.0
-overwatch,Widowmaker,major,Widow's Bite,89.0
-overwatch,Winston,minor,Electric Charge,3.0
-overwatch,Winston,minor,Heavy Landing,97.0
-overwatch,Winston,major,Chain Lightning,30.0
-overwatch,Winston,major,Revitalizing Barrier,70.0
+overwatch,Widowmaker,minor,Scoped Efficiency,
+overwatch,Widowmaker,minor,Sniper's Instinct,
+overwatch,Widowmaker,major,Seeker Mine,
+overwatch,Widowmaker,major,Widow's Bite,
+overwatch,Winston,minor,Electric Charge,
+overwatch,Winston,minor,Heavy Landing,
+overwatch,Winston,major,Chain Lightning,
+overwatch,Winston,major,Revitalizing Barrier,
 overwatch,Wrecking Ball,minor,Pack Rat,
 overwatch,Wrecking Ball,minor,Multi-Ball,
-overwatch,Wrecking Ball,major,Hang Time,1.0
-overwatch,Wrecking Ball,major,Steamroller,99.0
-overwatch,Wuyang,minor,Overflow,75.0
-overwatch,Wuyang,minor,Balance,25.0
-overwatch,Wuyang,major,Ebb and Flow,14.0
-overwatch,Wuyang,major,Falling Rain,86.0
-overwatch,Zarya,minor,Jump-Ups,77.0
-overwatch,Zarya,minor,Spotter,23.0
-overwatch,Zarya,major,Extra Oomph,94.0
-overwatch,Zarya,major,Energy Lance,6.0
-overwatch,Zenyatta,minor,Discordant Repair,39.0
-overwatch,Zenyatta,minor,Ascendance,61.0
-overwatch,Zenyatta,major,Focused Destruction,36.0
-overwatch,Zenyatta,major,Dual Harmony,64.0
+overwatch,Wrecking Ball,major,Hang Time,
+overwatch,Wrecking Ball,major,Steamroller,
+overwatch,Wuyang,minor,Overflow,
+overwatch,Wuyang,minor,Balance,
+overwatch,Wuyang,major,Ebb and Flow,
+overwatch,Wuyang,major,Falling Rain,
+overwatch,Zarya,minor,Jump-Ups,
+overwatch,Zarya,minor,Spotter,
+overwatch,Zarya,major,Extra Oomph,
+overwatch,Zarya,major,Energy Lance,
+overwatch,Zenyatta,minor,Discordant Repair,
+overwatch,Zenyatta,minor,Ascendance,
+overwatch,Zenyatta,major,Focused Destruction,
+overwatch,Zenyatta,major,Dual Harmony,

@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-26T13:36:42Z",
+ "generated": "2026-12-27T13:49:30Z",
  "summary": {
-  "PASS": 381,
+  "PASS": 389,
   "WARN": 3,
   "FAIL": 2,
   "INFO": 0
@@ -124,14 +124,14 @@
    "area": "heroes",
    "check": "latest day not a partial/empty bucket",
    "status": "PASS",
-   "detail": "latest 135,541 vs 7-day avg 214,064"
+   "detail": "latest 153,008 vs 7-day avg 210,704"
   },
   {
    "game": "deadlock",
    "area": "players",
    "check": "dates unique and sorted",
    "status": "PASS",
-   "detail": "946 days"
+   "detail": "947 days"
   },
   {
    "game": "deadlock",
@@ -159,7 +159,7 @@
    "area": "players",
    "check": "live reading within 3 hours",
    "status": "WARN",
-   "detail": "3.8 h old"
+   "detail": "6.7 h old"
   },
   {
    "game": "deadlock",
@@ -278,7 +278,7 @@
    "area": "heroes",
    "check": "dates sorted and unique",
    "status": "PASS",
-   "detail": "37 dates"
+   "detail": "38 dates"
   },
   {
    "game": "overwatch",
@@ -1353,10 +1353,38 @@
   },
   {
    "game": "overwatch",
+   "area": "heroes",
+   "check": "2026-12-27: win rates plausible (25-75%)",
+   "status": "PASS",
+   "detail": "55 heroes"
+  },
+  {
+   "game": "overwatch",
+   "area": "heroes",
+   "check": "2026-12-27: rates within 0-100%",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "game": "overwatch",
+   "area": "heroes",
+   "check": "2026-12-27: pick-weighted win rate ~50%",
+   "status": "PASS",
+   "detail": "49.49%"
+  },
+  {
+   "game": "overwatch",
+   "area": "heroes",
+   "check": "2026-12-27: pick rates sum to players per match",
+   "status": "PASS",
+   "detail": "sum 500% vs expected 500%"
+  },
+  {
+   "game": "overwatch",
    "area": "players",
    "check": "dates unique and sorted",
    "status": "PASS",
-   "detail": "163 days"
+   "detail": "164 days"
   },
   {
    "game": "overwatch",
@@ -1384,7 +1412,7 @@
    "area": "players",
    "check": "live reading within 3 hours",
    "status": "WARN",
-   "detail": "3.8 h old"
+   "detail": "6.7 h old"
   },
   {
    "game": "overwatch",
@@ -1454,7 +1482,7 @@
    "area": "perks",
    "check": "minor/major perk pick shares sum to 100%",
    "status": "PASS",
-   "detail": "84 pairs checked"
+   "detail": "0 pairs checked"
   },
   {
    "game": "overwatch",
@@ -1510,7 +1538,7 @@
    "area": "heroes",
    "check": "dates sorted and unique",
    "status": "PASS",
-   "detail": "36 dates"
+   "detail": "37 dates"
   },
   {
    "game": "marvel-rivals",
@@ -2557,10 +2585,38 @@
   },
   {
    "game": "marvel-rivals",
+   "area": "heroes",
+   "check": "2026-12-27: win rates plausible (25-75%)",
+   "status": "PASS",
+   "detail": "58 heroes"
+  },
+  {
+   "game": "marvel-rivals",
+   "area": "heroes",
+   "check": "2026-12-27: rates within 0-100%",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "game": "marvel-rivals",
+   "area": "heroes",
+   "check": "2026-12-27: pick-weighted win rate ~50%",
+   "status": "PASS",
+   "detail": "49.61%"
+  },
+  {
+   "game": "marvel-rivals",
+   "area": "heroes",
+   "check": "2026-12-27: pick rates sum to players per match",
+   "status": "PASS",
+   "detail": "sum 600% vs expected 600%"
+  },
+  {
+   "game": "marvel-rivals",
    "area": "players",
    "check": "dates unique and sorted",
    "status": "PASS",
-   "detail": "147 days"
+   "detail": "148 days"
   },
   {
    "game": "marvel-rivals",
@@ -2588,7 +2644,7 @@
    "area": "players",
    "check": "live reading within 3 hours",
    "status": "WARN",
-   "detail": "3.8 h old"
+   "detail": "6.7 h old"
   },
   {
    "game": "marvel-rivals",
@@ -2686,14 +2742,14 @@
    "area": "meta_health",
    "check": "scores within 0-100",
    "status": "PASS",
-   "detail": "37 days"
+   "detail": "38 days"
   },
   {
    "game": "marvel-rivals",
    "area": "meta_health",
    "check": "scores within 0-100",
    "status": "PASS",
-   "detail": "36 days"
+   "detail": "37 days"
   },
   {
    "game": "site",
