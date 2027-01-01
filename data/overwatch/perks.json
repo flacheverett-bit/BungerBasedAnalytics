@@ -1,6 +1,6 @@
 {
   "game": "overwatch",
-  "updated": "2026-12-31T14:48:39Z",
+  "updated": "2027-01-01T15:15:23Z",
   "share_label": "Pick shares among pro players in OWCS matches",
   "sources": {
     "perks": "OverFast API (Blizzard hero data)",
